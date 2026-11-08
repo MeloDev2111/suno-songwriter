@@ -1,0 +1,12 @@
+# Audios originales de referencia: solo para análisis local, nunca al repo
+referencias/*
+!referencias/LEEME.md
+
+# Python / uv
+.venv/
+__pycache__/
+
+# Datos generados de la web (uv run herramientas/build_web.py)
+web/data.js
+web/covers/
+_site/

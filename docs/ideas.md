@@ -1,0 +1,45 @@
+# Banco de ideas
+
+Ideas de temas para futuras canciones. Al usar una, se anota en qué canción.
+
+## 360° · giros de 45 grados (2026-11-08, del usuario)
+
+- **Concepto:** la vida como una sucesión de giros de 45°. Cada uno da la ilusión de un cambio grande al llegar al siguiente ángulo recto (90°, 180°, 270°), pero al completar los 360° vuelves al mismo punto y empiezas de nuevo.
+- **Posibilidades vistas:**
+  - **Estructura = giro:** cada sección es un giro de 45° (8 secciones = 360°). Subir medio tono cada 90° y volver a la tonalidad inicial al final, para que el oyente sienta el regreso.
+  - **Final circular:** la última línea es idéntica a la primera.
+  - **Dos lecturas del regreso:** amarga («todo cambio fue una ilusión») o esperanzada (el punto es el mismo, pero quien llega ya no es la misma persona, como una espiral vista desde arriba). Se puede dejar ambigua.
+  - **Imágenes:** brújula, manecillas del reloj, una noria, girar la llave, una rotonda, la Tierra en un día.
+- **Estado:** usada en `canciones/2026-11-08-vuelta-entera/` (Vuelta entera, bolero en español) y reescrita en `canciones/2026-11-08-nunca-la-mano/` (Nunca la mano).
+
+## La mecha · 導火線 (2026-11-08, propuesta de la IA)
+
+- **Concepto:** las estrofas son una mecha que arde despacio y en silencio (aguantar, callar); el estribillo es la explosión.
+- **Frase ancla:** algo como «¡que estalle!».
+- **Giro:** descubre que la chispa la encendió otra persona, y ahora ella enciende la mecha de alguien más.
+- **Encaje:** rock enérgico. Ojo: imágenes de fuego cercanas a 空を砕いて y a 紅蓮華.
+- **Estado:** sin usar (se eligió ノイズ en su lugar).
+
+## Tu silla (2026-11-08, propuesta de la IA)
+
+- **Concepto:** despecho con dignidad. Ella ya movió los muebles, y la silla donde él se sentaba ahora sirve para otra cosa (las macetas, los libros, ella misma). No hay drama, solo la casa reorganizada sin él.
+- **Sonido:** bolero-chachachá (~110 BPM) con piano de son (montuno), güiro y metales suaves: alegre en el sonido, amarga en la letra.
+- **Frase ancla:** una variante propia de «mejor ya no vuelvas».
+- **Giro:** al final ella se sienta en esa silla y descubre que la vista es mejor desde ahí.
+- **Referencia:** Mejor Ya No Regreses (Laura Itandehui), ver `banco-referencias.md`.
+- **Estado:** sin usar.
+
+## Una Pink Now con mejor letra (2026-11-27, del usuario)
+
+- **Concepto:** repetir la receta de Pink Now, que es la que mejor ha funcionado hasta ahora (shoegaze o dream pop en inglés, voz suave hundida en la mezcla, ~100 BPM, sintetizadores analógicos y fuzz cálido), con una letra mucho mejor. Al usuario le gustó la melodía, no la letra.
+- **Qué cambiar en la letra** (diagnóstico de la IA):
+  - Pink Now cuenta una historia en orden, estrofa por estrofa (moneda → calcetín → mamá → puente con el giro).
+  - **Es la misma plantilla que todas las letras del proyecto:** escena concreta, objeto que vuelve, giro en el puente, estribillo con una palabra cambiada y final circular. Repetida en cada canción, esa receta también suena a fórmula.
+  - Para el shoegaze, probar **un solo momento** en vez de una historia, con fragmentos e imágenes sensoriales que no se expliquen, y vocales abiertas para la voz hundida. Ver la sección de géneros de `oficio-letra.md`.
+- **Estado:** usada en `canciones/2026-11-27-lane-ropes/` (Lane Ropes).
+
+## Ya no sobrepienso (2026-11-27)
+
+- **Semilla:** alguien que sobrepensaba y ya no lo hace tanto.
+- **Posibles ángulos:** orgullo tranquilo, dormir de corrido, la cabeza en silencio por primera vez, o la duda de si es paz o es haber dejado de importar.
+- **Estado:** se mezcló, como puente, en Ring of Its Own, y esa mezcla no funcionó. Usada sola en `canciones/2026-11-27-quiet-now/` (Quiet Now), con el ángulo del alivio. El ángulo de la duda (¿paz o haber dejado de importar?) sigue libre.

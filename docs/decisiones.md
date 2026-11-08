@@ -1,0 +1,186 @@
+# Decisiones
+
+Registro vivo. Lo más reciente, arriba.
+
+## Pendientes (próximos pasos)
+
+1. **Generar Quiet Now y No One's Fault en Suno** (checklists en sus `notas.md`). Prueban el flujo actualizado: una semilla, sentimiento directo en el estribillo, estructura corta y Variety y Personalize por defecto. Quiet Now repite la receta sonora de Lane Ropes; No One's Fault cambia solo la voz (femenina). Copiar en `notas.md` el estilo final que muestre Suno.
+2. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
+3. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
+4. **Verificar el largo máximo de estilo y letra** en v6-mini y corregir `docs/workflows/guia-suno.md` si difiere (los 200 y 3000 caracteres son estimaciones). El estilo de 星の時差 tiene unos 220: ver si Suno lo corta.
+5. **Textos de la web en inglés:** la interfaz está en inglés, pero las notas de cada canción (tema, decisiones, valoraciones) se muestran en español. Si la web se publica, decidir si cada paquete lleva un resumen corto en inglés.
+
+Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-11-27 · Publicación
+
+- **Repo público** [MeloDev2111/suno-songwriter](https://github.com/MeloDev2111/suno-songwriter) con la web en GitHub Pages (`.github/workflows/pages.yml`, que ejecuta `build_web.py --out _site` en cada push a `main`). Lleva etiquetas Open Graph y una imagen para compartir en redes (`web/og.png`).
+- **Antes de publicar:** se reescribe el historial con el email noreply de GitHub; las semillas de las canciones se presentan como temas propuestos, sin atribuirlas a nadie, y se quitan las secciones vacías de las plantillas.
+- **Licencias:** código MIT; letras, traducciones y documentación CC BY-NC 4.0; audio y portadas de Suno, solo uso no comercial (plan gratuito).
+- **Web:** detrás de cada canción va su portada desenfocada y en movimiento lento, y el color base es más sobrio.
+
+## 2026-11-27 · Tercera ronda de la web
+
+- **Proceso:** arriba, un diagrama compacto con las cuatro fases, el paquete, el atajo de «Importar» y el ciclo de vuelta, que cabe en cualquier ancho; al hacer clic en una fase se va a su tarjeta de detalle.
+- **Catálogo:** los títulos de las tarjetas van en Hanken Grotesk; Anybody queda solo para los titulares grandes. El buscador sale de la cabecera y va junto a los filtros. Los géneros con 2 canciones o más son botones y el resto va en «More genres», así que la lista se ajusta sola al crecer.
+- **La tarjeta entera abre la canción y la reproduce.** El botón de play de la portada sigue sirviendo para escuchar sin salir del catálogo.
+- **Letra en japonés en tres niveles:** el interruptor «+ Romaji» añade el romaji bajo el japonés o el hiragana, compatible con la traducción.
+- ***Behind the song* sin repeticiones:** se quita «The sound we aimed for», que repetía el prompt de estilo. Pendiente: revisar qué más es genérico en las notas de cada paquete.
+
+## 2026-11-27 · Segunda versión de la web
+
+- **Rediseño con las reglas de Impeccable**, porque la primera versión repetía errores ya corregidos en otros proyectos: Fraunces e Instrument Sans, rótulos pequeños sobre los títulos, monoespaciado como disfraz y la estética «casi negro con un acento».
+- **Idea nueva: la portada pinta la sala.** Cada canción toma su paleta de la portada (`build_web.py`, con Pillow), y al cambiar de canción los colores se funden.
+- **Tipografías:** Anybody para los títulos, Hanken Grotesk para el texto, y Dela Gothic One y Zen Kaku Gothic New para el japonés. Reglas en `docs/diseno-web.md`.
+- **Canción con menos texto:** letra, input de Suno (con copiar) y referencias a la vista; tema, decisiones, valoración, análisis y lecciones van plegados en *Behind the song*.
+- **Letra:** dos controles claros, la escritura (日本語 · ひらがな · Romaji) y la traducción (Off · English · Spanish). Al cambiarlos solo se actualiza la letra.
+- **Tomas:** un selector en la canción y un menú en la barra, que sirve con dos o con tres tomas. Un botón de micrófono (tecla L) lleva a la letra de lo que suena.
+- **Logo:** un disco cuyos surcos son líneas de texto («un disco hecho de palabras»). La etiqueta toma el color de la canción y el disco gira mientras suena. Sustituye al punto de grabación.
+- **Ajustes tras revisarla:** Anybody pasa a la versión estrecha (la ancha parecía de IA) y la letra va en Hanken Grotesk. Se quita el filtro por idioma, porque el idioma ya se ve en cada canción. El proceso se agrupa en cuatro fases: **Discover** (referencias, charla e importación), **Compose** (tema, ancla, letra y estilo, que terminan en el paquete), **Generate** (Suno y tomas) y **Learn** (escucha, medidas y lecciones, que vuelven a las guías y al banco de ideas). «Importar» no se trata como descubrimiento, porque va directo al paquete, y el paquete es la entrega entre fases, no una fase.
+
+## 2026-11-27 · Web del taller
+
+- **El reproductor pasa a ser una web estática** en `web/` (HTML, CSS y JS como archivos normales, sin compilar ni servidor). `herramientas/build_web.py` solo escribe los datos (`web/data.js`) y las portadas; sustituye a `reproductor.py`. Se descartó un servidor local en Python porque impedía alojarla en GitHub Pages, y una app con React o Vite por pesada para un solo usuario.
+- **Tres vistas:** inicio con filtros por idioma y género, canción (la letra se desplaza en su propio panel, con los idiomas elegidos línea a línea; tomas con su análisis; pestañas de historia, input de Suno con botones de copiar y notas) y proceso (diagrama del flujo, quién hace cada paso y si Suno respeta el tempo pedido).
+- **Barra de reproducción:** silenciar con clic o con M, volumen recordado, ←/→ para avanzar 5 s, T para cambiar de toma en el mismo segundo, N/P para la siguiente o anterior. La barra de progreso dibuja la energía de la toma.
+- **Análisis como datos:** `analizar_audio.py --save` deja un `.analysis.json` junto a cada toma, en vez de que la web lea las tablas de `notas.md`.
+- **Campo Género** en `inspiracion.md`: etiqueta corta en inglés para los filtros.
+- **El código va en inglés** desde ahora; la documentación y los paquetes siguen en español.
+- **Sin valoraciones en la web:** es un escaparate; las valoraciones se siguen dando en la conversación.
+- **Derechos (términos de Suno vigentes desde el 3 de septiembre de 2026):** en el plan gratis las canciones son solo para uso personal y no comercial, y Suno no cede la propiedad (solo la cede en Pro y Premier). El proyecto no tiene fines comerciales.
+
+## 2026-11-27 · Dos canciones para probar el flujo
+
+- **Opciones poco claras de Suno:** se dejan por defecto (regla del usuario). Variety y Personalize se dejan sin tocar.
+- **Quiet Now:** dream pop, con la semilla «ya no sobrepienso» usada sola y el ángulo del alivio. Misma receta sonora que Lane Ropes: solo cambia la letra.
+- **No One's Fault:** indie pop cálido, tema de la IA (una amistad que se apagó sin culpa de nadie), con voz femenina. Es el único cambio de receta, para ver si la voz femenina suena igual de natural.
+
+## 2026-11-27 · Ring of Its Own generada; Variety y Personalize
+
+- **Ring of Its Own:** dos tomas aceptables. El tempo y la duración se respetaron (108 BPM, ~2:37) y es la más oscura del proyecto. El canto mejora mucho; la letra es mejor, pero sigue sin convencer.
+- **Por qué falló la letra:** se mezclaron dos semillas (apego evitativo y sobrepensar) y había demasiadas microescenas, algunas crípticas. Nuevas reglas en `oficio-letra.md`: una sola semilla, y mostrar y decir en equilibrio (un verso de sentimiento directo en cada estribillo).
+- **Variety y Personalize sí están en el plan gratis.** Variety reescribe el estilo de cada toma. Desde ahora se copia en `notas.md` el estilo final que muestra Suno (la plantilla ya lo incluye).
+
+## 2026-11-27 · Ring of Its Own y opciones de Pro en todas las canciones
+
+- **Opciones de Pro:** se había dicho que todas las canciones tenían la sección *Si tienes Pro*, y no era cierto (lo detectó el usuario). Ahora todas la tienen. Weirdness y Style influence salieron de *Opciones avanzadas* y pasaron a esa sección final. De paso se arregló un bloque de letra sin cerrar en 避雷針.
+- **Duración según la energía:** 2:30–2:45 para los géneros muy enérgicos y hasta 3:15 para baladas y dream pop. Acortar mitiga las estrofas flojas, pero no las arregla.
+- **Ring of Its Own:** bedroom pop en inglés, ~2:40, a partir de dos semillas (sentirse solo entre la gente o el apego evitativo, y haber dejado de sobrepensar). Es la primera canción escrita con la elección de tema nueva: tres registros distintos, la prueba de verdad y el ancla.
+
+## 2026-11-27 · Lane Ropes y ajustes al flujo
+
+- **Lane Ropes generada:** casi a la altura de Pink Now, con una letra algo mejor y un estribillo que gustó. Es el brillo más bajo del proyecto (1918 Hz), lo que confirma que el brillo lo ponen los instrumentos.
+- **Canciones más cortas:** de 2:30 a 3:00, con el estribillo antes de los 0:40 y como mucho dos estrofas. Idea del usuario, aceptada: los estribillos son lo mejor de las generaciones, y Lane Ropes rellenó 3:30 con instrumental.
+- **Opciones de Pro al final de cada `suno.md`,** como extra para quien tenga plan de pago. Idea del usuario, aceptada. Los valores no están verificados en una cuenta de pago.
+- **Temas:** lo más flojo es la idea de cada canción. Todos los temas propuestos repetían la misma forma (pareja, escenario curioso, amor callado). Nueva sección en `oficio-letra.md`: tres temas de registros distintos, una prueba de verdad y semillas reales.
+
+## 2026-11-27 · Cierre de sesión: lo aprendido
+
+- **避雷針 generada: «ok, aceptable», algo mejor que las anteriores.** Clavó el tempo (152) y el modo menor por primera vez en una canción de anime: el ánimo y el modo iban al principio del estilo. Salió más brillante que la referencia: el brillo lo ponen los instrumentos, no las palabras de mezcla.
+- **El cuello de botella es la letra** (valoración del usuario). La IA añade un diagnóstico propio: todas las letras del proyecto repiten la misma plantilla (escena, objeto que vuelve, giro en el puente, estribillo con una palabra cambiada, final circular).
+- **`oficio-letra.md` ampliada** con investigación sobre el oficio: el ancla antes de escribir, elegir entre un momento y una historia, técnicas de Pattison y Tweedy, señales de letra hecha por IA con su vocabulario vetado, y notas para el shoegaze.
+- **Pro frente a gratis:** v6 ayudaría con el tempo y la tonalidad, pero no resuelve que suene a IA (la muestra de ノイズ con v6 también se notó). Se sigue con el plan gratis.
+
+## 2026-11-27 · 避雷針 y modo de una sola referencia
+
+- **Nueva variante en `modo-referencias.md`: «Una sola referencia».** Se pide el audio (nivel B) y la referencia es la base de todo, pero se cambian el dominio de las imágenes y el gancho para no copiar. Sus medidas son el objetivo con el que se compara la toma.
+- **避雷針:** rock trance de opening de anime en japonés, a partir de black bullet (fripSide). Él es el pararrayos de ella; el giro es que un pararrayos solo funciona conectado a tierra. Lleva las lecciones de 乗り遅れろ: el ánimo y el modo al principio del estilo, sin *bright*, mezcla saturada de cinta y voz en registro medio.
+- **Toma de 乗り遅れろ:** «aceptable». Tempo bien (172 frente a 168), pero salió en mayor y brillante (3206 Hz).
+
+## 2026-11-27 · 乗り遅れろ y lecciones de Entre pisos
+
+- **Entre pisos salió «lamentable»:** se nota la IA, la letra en español tiene versos sin sentido y el dance-punk inexpresivo está gastado (un creador de TikTok lo popularizó). Lecciones en `guia-suno.md` y `oficio-letra.md`; la plantilla de `suno.md` ya solo trae las opciones que el plan gratis deja tocar (voz y duración).
+- **Pink Now** (shoegaze en inglés) generada: gustó y es la que menos se nota «a IA». Entre pisos no gustó, aunque clavó el tempo y salió oscura: lo que falló fue el género, el idioma y la letra, no lo que se mide.
+- **乗り遅れろ:** rock de opening de anime en japonés, con daze (base) y Brand-new World (rasgo). Trata de perder el último tren a propósito. Tempo pedido 168 BPM (daze va a ~198), para compensar que v6-mini acelera y lo rápido suena más «a IA». Generada: «aceptable». Respetó el tempo (172), pero salió en mayor y brillante; ideas para iterar en su `notas.md`.
+- **Letras:** Uta-Net pidió una verificación de Cloudflare desde Chrome, y no se pasa. Moegirl (zh.moegirl.org.cn) se lee con curl y trae la letra original, salvo en algunas páginas que solo dan la traducción.
+
+## 2026-11-26 · Entre pisos, una canción pensada para no sonar a IA
+
+- **Dance-punk / post-punk lo-fi** (~118 BPM) en español, en modo charla con tema libre: dos vecinos que comparten ascensor sin hablarse, hasta que un apagón los deja atrapados.
+- Es para una persona a la que le choca que se note la IA y a la que le gustan el electro y el punk. El objetivo es que suene lo más natural posible en el plan gratis: voz grave, medio hablada y de registro estrecho; tempo fijo; pocas capas; mezcla seca y lo-fi; sin cambio de tono; y una letra sin clichés de IA.
+- Se descartó el electro con voz vocoder: tapa los artefactos, pero podría sentirse como una trampa.
+
+## 2026-11-08 · Nunca la mano y orden del reproductor
+
+- **Nunca la mano:** paquete propio para la letra nueva de Vuelta entera. Si una reescritura cambia la metáfora y la letra, es otra canción con su título; así cada audio queda con su letra.
+- **Reproductor:** ordena por fecha y, dentro del mismo día, por orden de creación (primer commit de la carpeta; las que aún no tienen commit van primero). Antes, las del mismo día salían en orden alfabético inverso.
+
+## 2026-11-08 · Vuelta entera y Casualidad generadas; oficio de la letra
+
+- **Vuelta entera (v1a, v6-mini):** el estilo gustó bastante y el tempo se respetó (76 BPM). La letra, no: muy literal y narrativa. Se reescribió como canción aparte, **Nunca la mano**: la vuelta de un baile (suelta la cintura, nunca la mano), con el mismo estilo. Vuelta entera conserva su letra v1 y su audio como ejemplo de letra literal.
+- **Casualidad (v1a, v6-mini):** música pasable (acelerada a 112 frente a 80) y letra que no convence. No se itera.
+- **Nueva guía `docs/workflows/oficio-letra.md`:** qué falló, principios (mostrar en vez de contar, la metáfora se vive y no se nombra, imágenes del mundo de la música, subtexto, repetición con variación, escribir para la boca), caja de recursos y una pasada de oficio obligatoria antes de mostrar cualquier borrador.
+
+## 2026-11-08 · Casualidad, primer dúo
+
+- **Bolero a dúo con sonido de los 60** (~80 BPM) a partir de Tenías Que Ser Tú (base) y Mejor Ya No Regreses (rasgo). Dos personas que fingen encontrarse por casualidad y lo confiesan en el puente.
+- Primera canción con dos voces: cada sección lleva `Male Vocal`, `Female Vocal` o `Duet` en la etiqueta.
+- La otra propuesta («Tu silla», despecho en bolero-chachachá) queda en `docs/ideas.md`.
+
+## 2026-11-08 · Vuelta entera, primera canción en español
+
+- **Bolero romántico** a ~76 BPM a partir de Tengo y Yo no Necesito de Mucho (base) y Bésame Mucho (rasgo), con el tema 360° del banco de ideas. El paquete queda listo para generarlo más adelante.
+- Estilo con pocas capas y `warm natural mix`, aplicando la lección de ノイズ.
+- **Referencias de Spotify:** el oEmbed solo da el título; el artista sale de las etiquetas og de la página. Las letras se buscaron en Shazam (allí estaba la de Tengo).
+- **Banco de referencias:** grupos nuevos de bolero, vals peruano y «sin clasificar» (Dani Labbé, sin información pública).
+
+## 2026-11-08 · ノイズ generada y portadas en el reproductor
+
+- **ノイズ en Suno:** tres tomas guardadas (v1a y v1b con v6-mini, v2a con la muestra de v6). El usuario no quedó del todo conforme: todas suenan algo «a IA», sobre todo v1a. No se itera; queda como aprendizaje.
+- **Hipótesis** (detalle en su `notas.md`): v6-mini aceleró hasta 172–185 BPM y cambió a modo mayor; la mezcla densa y muy brillante y la voz siempre al máximo favorecen los artefactos. Lecciones generales añadidas a `guia-suno.md`.
+- **Reproductor estilo plataforma de streaming:** la letra es el contenido principal, con una barra de reproducción fija abajo (anterior, play, siguiente, progreso y volumen), una cabecera con portada y tomas, y el estilo y las referencias en un panel lateral. Barras de desplazamiento y deslizadores con estilo propio.
+- **Portadas:** el reproductor extrae la portada que Suno incrusta en cada MP3 (360×360) y la muestra por toma; sin portada, usa el degradado.
+
+## 2026-11-08 · Reproductor local
+
+- **`herramientas/reproductor.py`** genera `reproductor.html`, una web local (sin servidor ni dependencias) para escuchar las canciones: lista, selector de tomas, letra al lado por idioma (o todo intercalado) y links a las referencias. Se descartó una app de escritorio por pesada.
+- Deliberadamente simple: sin análisis ni detalle de referencias en la interfaz.
+- Las traducciones siguen guardándose por secciones con los idiomas intercalados; el reproductor las muestra por idioma, así que no hace falta cambiar el formato.
+- `reproductor.html` no se versiona: se regenera con `uv run herramientas/reproductor.py`.
+- **Interfaz en inglés**, para que la app sea más universal (los datos de los paquetes siguen en español).
+- **Pensado para cientos de canciones:** buscador (título, traducciones y estilo; tecla `/`), agrupación por mes y, en el móvil, la lista plegada tras un botón *Browse*. Probado con 120 canciones de prueba.
+
+## 2026-11-08 · ノイズ y banco de referencias
+
+- **ノイズ**, segunda canción en modo referencias: opening de anime rock a 160 BPM a partir de 紅蓮華, crossing field y This game (las tres como base). Previsiblemente, la última de estilo japonés por ahora: el usuario quiere explorar otros géneros e idiomas.
+- **Banco de referencias** en `docs/banco-referencias.md`, agrupado por estilo, con todas las referencias revisadas hasta ahora. 革命道中 se descartó por no encajar con el grupo y quedó ahí.
+- **Letras sin Chrome:** UtaTen se dejó leer directamente para las tres referencias.
+- **Banco de ideas:** 360° reservada para un bolero en español; la mecha (導火線) queda como idea sin usar.
+
+## 2026-11-08 · 星の時差 generada en Suno
+
+- **Dos audios guardados:** `v1b.mp3` (v6-mini, 3:32, la favorita de las tomas gratis) y `v2a.mp3` (v6, la muestra de 1 minuto que el plan gratis permite con el modelo Pro). Análisis comparado en su `notas.md`.
+- **Lección:** v6-mini arranca con más energía de la pedida en la intro (pasó también con 空を砕いて); v6 respeta mejor el inicio suave y el tempo.
+- **Convención de nombres:** cada generación es un número y cada toma una letra (`v1a`, `v1b`, `v2a`…); solo se guardan las tomas que el usuario elige.
+
+## 2026-11-08 · Primera canción importada y plan gratis verificado
+
+- **Importada** `canciones/2026-11-04-sora-wo-kudaite/` (空を砕いて): input, traducciones, referencias, audio v1a y su análisis. La letra la escribió una IA a partir de las referencias.
+- **Plan gratis de Suno** (verificado en suno.com/pricing): modelo v6-mini, 50 créditos al día, sin descargas mensuales y sin derechos comerciales. Actualizado en `guia-suno.md`.
+- **Primera canción con el flujo:** 星の時差, en modo referencias. Las letras de las referencias se leen enteras para analizarlas (con Chrome si los sitios bloquean el acceso automático), pero nunca se guardan en el repo.
+- **Banco de ideas** en `docs/ideas.md` para temas que todavía no tienen canción.
+- **Pronunciación en Suno:** reglas nuevas en `guia-suno.md` (hiragana para las lecturas dudosas, sin 「」).
+- **Refinamiento tras la primera ejecución del modo referencias:**
+  - Papeles de las referencias (base o rasgo; todas se analizan).
+  - Tabla *Cómo recuperar* (oEmbed, Uta-Net con Chrome, ChordWiki) y guía *Qué mirar en una letra*.
+  - Temas propuestos con metáfora central, frase ancla y giro.
+  - Borradores con resumen en español.
+  - Commit al cerrar cada canción.
+  - Plantillas con opciones avanzadas de Suno y una lista de qué escuchar.
+  - El import incluye el análisis del audio y la verificación del modelo.
+
+## 2026-11-07 · Inicio del proyecto
+
+- **Objetivo:** flujo repetible para crear canciones originales en Suno, con el input listo para pegar y la letra con traducciones guardada en el repo.
+- **Suno:** plan gratis, uso no comercial. Sin API oficial: se genera a mano en la web y los audios se descargan a `audio/` de cada canción.
+- **Dos modos:** *referencias* (nivel A: links o nombres; nivel B: + audio analizado localmente) y *charla*.
+- **Sin descargador de YouTube** en el repo: el usuario consigue los audios por su cuenta, legalmente.
+- **Copyright:** las letras de las referencias se pueden analizar, pero no se guardan; los audios de referencia no se versionan.
+- **Paquete por canción:** `suno.md` (solo el input), `traducciones.md`, `inspiracion.md`, `notas.md`, `audio/`.
+- **Traducciones:** siempre español + inglés; japonés también con hiragana + romaji; otros alfabetos, con romanización.
+- **Idiomas y géneros:** libres. Los más probables: japonés, inglés, español y portugués.
+- **Análisis de audio:** `herramientas/analizar_audio.py` (librosa, ejecutado con `uv run`, sin instalación previa).
+
+## Futuro (anotado, no activo)
+
+- Explorar licencias, distribución y el lado de las discográficas si el proyecto crece.

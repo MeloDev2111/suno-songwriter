@@ -1,0 +1,66 @@
+# Banco de referencias
+
+Canciones de referencia revisadas, agrupadas por estilo, para reutilizarlas en futuras canciones. Solo datos y notas propias: **nunca letras**.
+
+Los datos marcados con ⚠️ vienen de webs de acordes (ChordWiki, RemyWiki): son orientativos y el BPM puede estar a la mitad o al doble.
+
+## Anime rock enérgico
+Rápido (135–180 BPM), en tonalidad menor, con voz femenina potente, guitarras al frente y estribillos que estallan.
+
+| Canción · artista | Link | Créditos | Datos | Qué tiene | Usada en |
+|---|---|---|---|---|---|
+| カワキヲアメク · 美波 (2019) | [YouTube](https://www.youtube.com/watch?v=0YF8vecQWYs) | letra y música: 美波 · arreglo: WEST GROUND | — | voz desgarrada, contención que estalla en el coro, metáfora que se da la vuelta al final | 空を砕いて, 星の時差 (rasgo) |
+| God knows... · 涼宮ハルヒ (平野綾) (2006) | [YouTube (resubida)](https://www.youtube.com/watch?v=k76j3YROSWQ) | letra: 畑亜貴 · música: 神前暁 | — | empuje, solo de guitarra melódico, puente de «solo quedamos tú y yo» | 空を砕いて, 星の時差 (rasgo) |
+| 紅蓮華 · LiSA (2019, opening de *Kimetsu no Yaiba*) | [YouTube](https://www.youtube.com/watch?v=CwkzK-F0Y00) | letra: LiSA · música: 草野華余子 · arreglo: 江口亮 | ⚠️ 135 BPM · Mi menor | estribillo de órdenes, gancho «Tell me why», sección de preguntas antes del clímax | ノイズ (base) |
+| crossing field · LiSA (2012, opening de *Sword Art Online*) | [YouTube](https://www.youtube.com/watch?v=Y4kfe8R1Iqs) | letra y música: 渡辺翔 | ⚠️ 178 BPM · Re menor | velocidad, estrofas de miedo que se liberan en el estribillo, un «tú» que da sentido | ノイズ (base) |
+| This game · 鈴木このみ (2014, opening de *No Game No Life*) | [YouTube](https://www.youtube.com/watch?v=6CBp4qylX6I) | letra: 深青結希 · música: 若林充 · arreglo: eba | ⚠️ 147 BPM · Do♯ menor | rechazo de encajar, gancho en inglés que abre el estribillo, bravata | ノイズ (base) |
+| daze · じん feat. MARiA (GARNiDELiA) (2014, opening de *Mekakucity Actors*) | [YouTube (resubida)](https://www.youtube.com/watch?v=BYfAYpGxcNY) | letra, música y arreglo: じん | ⚠️ 198 BPM · Si♭ menor (deducido de los acordes) | piano al frente, muchas sílabas, ganchos «Let's...» en inglés, ciudad, invitación a un «tú» perdido | 乗り遅れろ (base) |
+| Brand-new World · 西沢幸奏 (2015, opening 1 de *The Asterisk War*) | [YouTube (resubida)](https://www.youtube.com/watch?v=N96yU8ZJltk) | letra: 西沢幸奏 · música y arreglo: WEST GROUND | — | estribillo que arranca con una orden gritada (cambia en el último), ecos en inglés entre paréntesis, frase ancla en inglés | 乗り遅れろ (rasgo) |
+
+## Anime trance
+Rock con trance: arpegios de sintetizador supersaw, bombo a negras, voz femenina potente, ~150 BPM.
+
+| Canción · artista | Link | Créditos | Datos | Qué tiene | Usada en |
+|---|---|---|---|---|---|
+| black bullet · fripSide (voz: 南條愛乃) (2014, opening de *Black Bullet*) | [YouTube (oficial)](https://www.youtube.com/watch?v=5rKArAGGMwM) | letra, música y arreglo: 八木沼悟志 | 152 BPM medidos (RemyWiki: 155) · ⚠️ La♯ mayor / Sol menor · brillo 2854 Hz | gancho en inglés de color y objeto gritado y cantado al cierre, un «yo» que protege a un «tú», estribillo largo con notas sostenidas | 避雷針 (base única) |
+
+## Balada nostálgica de ending
+Tempo medio (~90–100 BPM), con piano, cuerdas y voces femeninas en grupo; nostalgia y promesa.
+
+| Canción · artista | Link | Créditos | Datos | Qué tiene | Usada en |
+|---|---|---|---|---|---|
+| 不可思議のカルテ · 青春ブタ野郎 ED (2018) | [YouTube](https://youtu.be/mBJNUrU0hCw) | letra: 児玉雨子 · música y arreglo: カワイヒデヒロ | ⚠️ ~96 BPM · Re menor | empieza con el estribillo, frase ancla fija, rima en vocales, piano jazzy, voces en grupo | 星の時差 (base) |
+| secret base ~君がくれたもの~ (10 years after Ver.) · AnoHana ED (2011) | [YouTube](https://youtu.be/SJywJjwqIK8) | letra y música: 町田紀彦 | ⚠️ BPM dudoso | nostalgia, estrofas en pasado con imágenes concretas, estribillo-promesa, final abierto | 星の時差 (base) |
+
+## Groove y voz con carácter
+Funk o baile más que rock directo, donde la interpretación vocal es la protagonista.
+
+| Canción · artista | Link | Créditos | Datos | Qué tiene | Usada en |
+|---|---|---|---|---|---|
+| 革命道中 -On The Way- · アイナ・ジ・エンド (2025, opening de *Dandadan* temporada 2) | [YouTube (THE FIRST TAKE)](https://www.youtube.com/watch?v=XQPBf64jW9E) | letra y música: アイナ・ジ・エンド, Shin Sakiura · arreglo: Shin Sakiura | — | lo que atrae al usuario: el coro, el timbre rasgado y el groove funk | — (guardada para una canción con su propio estilo) |
+
+## Bolero y canción romántica latina
+Lento (~70–80 BPM), acústico e íntimo: guitarra de nailon, requinto, percusión cubana suave, voz femenina cálida y armonía con séptimas.
+
+| Canción · artista | Link | Créditos | Datos | Qué tiene | Usada en |
+|---|---|---|---|---|---|
+| Tengo · Tania Matus (2018) | [Spotify](https://open.spotify.com/track/0yOUq6w4cN037OcxdZDQQP) | letra y música: Tania Matus | ⚠️ 70 BPM (Shazam) · armonía en Do con ii–V–I | anáfora «tengo…», estribillo corto, final con la frase cortada, bolero con jazz | Vuelta entera (base) |
+| Yo no Necesito de Mucho · Laura Itandehui (2021) | [Spotify](https://open.spotify.com/track/6lEr0uF4mJJAODSXfQ6WvR) | Laura Itandehui | — | estructura de bolero con claves, sencillez (letra no encontrada) | Vuelta entera (base) |
+| Tenías Que Ser Tú · Silvana Estrada con Daniel, Me Estás Matando (2018) | [Spotify](https://open.spotify.com/track/2rIKsynpXAj5bHFdY6ESE1) | Silvana Estrada | ⚠️ Mi menor (web de tablaturas) | dúo, bolero con sonido de los 60 («boleroglam»), menor que se abre a mayor, destino aceptado | Casualidad (base) |
+| Mejor Ya No Regreses · Laura Itandehui (2025) | [Spotify](https://open.spotify.com/track/6I0BDnk4IO6QaNLQ8D4BIR) | Laura Itandehui · disco con arreglos de Gustavo Guerrero | — | disco entre danzón, son cubano y bolero-chachachá; letra no encontrada | Casualidad (rasgo); idea «Tu silla» |
+| Bésame Mucho · 小野リサ (Lisa Ono) (2005) | [Spotify](https://open.spotify.com/track/26nkboSGZauLZQJo2Ni1vA) | música y letra: Consuelo Velázquez | — | el bolero clásico, en clave cubana y con canto susurrado | Vuelta entera (rasgo) |
+
+## Vals peruano
+Compás de 3, guitarra criolla y cajón.
+
+| Canción · artista | Link | Créditos | Datos | Qué tiene | Usada en |
+|---|---|---|---|---|---|
+| Queriéndote en Silencio · Laura Itandehui (2021) | [Spotify](https://open.spotify.com/track/3YMogh3HoBCEdTsFANmqrL) | Laura Itandehui | — | querer sin saber si te corresponden; sensual y apasionada | — |
+
+## Sin clasificar
+Referencias que gustaron pero de las que no se encontró información; pendientes de que el usuario describa cómo suenan.
+
+| Canción · artista | Link | Datos | Usada en |
+|---|---|---|---|
+| 17 De Abril · Dani Labbé (2025) | [Spotify](https://open.spotify.com/track/6CY1IYxpODpvU0B3Ipz9ih) | aparecieron junto a las de bolero | — |
+| Corazón De Hielo · Dani Labbé (2023) | [Spotify](https://open.spotify.com/track/5vbpet2a0sUD1wbfhPkod4) | aparecieron junto a las de bolero | — |

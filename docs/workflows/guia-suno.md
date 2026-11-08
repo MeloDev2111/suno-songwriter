@@ -1,0 +1,89 @@
+# Guía para escribir el input de Suno
+
+Reglas prácticas para `suno.md`. Los límites de Suno cambian entre versiones y planes: **verifícalos en la web** y actualiza esta guía si difieren.
+
+## Título
+Corto (1–5 palabras) y en el idioma de la letra, salvo que se decida otra cosa.
+
+## Estilo
+- Describe, no nombres: **nunca nombres de artistas, bandas ni canciones**. Suno los bloquea, y además es lo correcto.
+- Orden sugerido: `género + subgénero, ánimo, instrumentos clave, tempo, voz, producción/época`.
+  - Ejemplo: `melancholic city pop, 80s Japanese, warm electric piano, slap bass, 105 BPM, soft female vocals, glossy analog production`.
+- En inglés: Suno lo interpreta mejor, aunque la letra sea en otro idioma.
+- Breve aunque el campo admita más: unos 200–300 caracteres. Según fuentes no oficiales, v6 admite 1000 en el estilo y 5000 en la letra (HookGenius, 2026-11). Un estilo corto y concreto sale menos «promedio».
+- **Describe la grabación, en positivo:** cómo y dónde se grabó (`close-mic'd vocal`, `small room`, `tape-saturated`, `one-take performance`) en vez de pedir que «suene real». **Nada en negativo dentro del estilo**: con `no autotune`, Suno se queda con *autotune* y pierde el *no*. Lo negativo va en Exclude Styles, solo si el plan lo muestra.
+- 1–2 géneros como mucho, con un instrumento o textura concreta.
+- Si importa el idioma del canto, inclúyelo: `Japanese vocals`, `Spanish lyrics`, `Brazilian Portuguese vocals`.
+
+## Letra
+Antes de escribirla, `oficio-letra.md` (cómo escribir). Esta sección trata de cómo dársela a Suno.
+
+- Etiquetas de estructura entre corchetes: `[Intro]`, `[Verse 1]`, `[Pre-Chorus]`, `[Chorus]`, `[Bridge]`, `[Instrumental]`, `[Outro]`, `[End]`.
+- Se pueden poner indicaciones breves en la etiqueta: `[Chorus - powerful]`, `[Verse 2 - whispered]`. Con moderación.
+- Paréntesis para coros o ecos: `(oh-oh)`.
+- Versos de largo parecido dentro de cada sección ayudan a que la melodía sea estable.
+- Objetivo: menos de 3000 caracteres de letra.
+- **Japonés:** escribir normal (kanji + kana). Si Suno lee mal un kanji, poner esa palabra en hiragana en `suno.md` (la versión con kanji queda en `traducciones.md`).
+- **Pronunciación (sobre todo en el plan gratis, que da menos intentos):**
+  - De entrada, en hiragana los kanji con varias lecturas posibles (何, 端, 方...) y los números.
+  - Sin comillas japonesas 「」 en la letra: integrar el diálogo en la frase.
+  - Versos cortos y con pausas claras (un espacio entre bloques de sentido).
+  - Anotar en `notas.md` las palabras que Suno lea mal, para aprender qué evitar.
+- Nada de texto extra que no deba cantarse (comentarios, traducciones) dentro del bloque de letra.
+
+## Duración y estructura
+Regla del 2026-11-27, tras escuchar las tomas: los estribillos son lo mejor de las generaciones, y las canciones largas se hacen pesadas.
+- **La duración según la energía:** con géneros muy enérgicos (anime rock, trance, punk), **2:30–2:45**: mantener la intensidad mucho rato cansa y multiplica los artefactos. Las baladas y el dream pop aguantan hasta 3:00–3:15.
+- **La duración mitiga, no arregla:** si las estrofas no salen bien, se acorta y se recortan estrofas, pero el problema sigue estando en la letra.
+- **Duración objetivo: 2:30–3:00.** La letra tiene que llenar esa duración. Con una letra corta y 3:30 (Lane Ropes), Suno rellena con instrumental.
+- **El estribillo llega antes de unos 0:40:** una intro breve (o ninguna), una sola estrofa corta antes del primer estribillo y el pre-estribillo opcional.
+- **Abrir con el gancho** (un adelanto del estribillo o una frase ancla) cuando el género lo permita.
+- **Menos estrofas:** dos como máximo, más un puente corto. Las estrofas son lo más flojo de las letras hasta ahora; mejor pocas y buenas.
+- **Estructura base:** `[Intro]` corto → `[Verse 1]` → `[Chorus]` → `[Verse 2]` → `[Chorus]` → `[Bridge]` → `[Chorus]` → `[End]`.
+
+## Plan gratis
+**Opciones que se pueden tocar (lo que ve el usuario, 2026-11-26 y 2026-11-27):** Vocal gender, la duración, **Variety** y **Personalize**, sí. **Weirdness y Style influence, no.** Exclude Styles no le aparece.
+- **Variety** (Normal por defecto; también High, Extra y Max): según la interfaz, deja que cada toma varíe ligeramente el estilo. **Suno reescribe el estilo de cada toma** (Ring of Its Own: la toma A con voz aguda y entrecortada, la B con voz media y ligada) y puede quitar palabras pedidas (quitó el ánimo *wry melancholic*). **Regla (usuario, 2026-11-27): dejarlo por defecto (Normal).**
+- **Personalize:** se enciende o se apaga. Encendido, usa *My Taste*, que según Suno aprende los géneros, ánimos y referencias que te gustan a partir de lo que escuchas y marcas, y se puede ver y editar desde el menú de la cuenta (help.suno.com). El usuario lo ve también como un estilo propio que se puede escribir a mano. **Regla (usuario, 2026-11-27): dejarlo por defecto.** Sin verificar cómo se combina con el estilo escrito.
+- **Regla general:** una opción que no se entiende bien se deja en su valor por defecto. En `suno.md` se anota «por defecto, sin tocar».
+- **Estilo final:** copiar en `notas.md` el estilo que Suno muestra en cada toma. Es lo que de verdad se usó. En `suno.md`, la sección *Opciones avanzadas* solo lleva lo que el plan deja tocar. Si aparece una opción nueva, se confirma con el usuario antes de recomendarla y se anota aquí.
+
+Verificado en suno.com/pricing el 2026-11-08:
+- Modelo: **v6-mini**, el único modelo gratuito desde el 2026-09-09. v6 y v6-wild son de pago (Pro y Premier).
+- **50 créditos al día**, que no se acumulan (unas 10 canciones). Cada generación da 2 versiones.
+- Sin descargas mensuales de canciones en el plan gratis (Pro tiene 20 al mes y Premier 60). Si no se puede descargar, anotarlo en `notas.md` y guardar el link de la canción.
+- Sin derechos comerciales, sin separación de stems y sin comprar créditos extra.
+- **Uso no comercial.** Si algún día se publica o monetiza, hace falta un plan de pago al momento de generar. Ver `docs/decisiones.md`.
+
+## Lecciones de las generaciones
+Lo aprendido canción a canción (detalle en el `notas.md` de cada una).
+- **v6-mini se sale del estilo:** acelera el tempo (星の時差: 99 BPM frente a 90; ノイズ: 172–185 frente a 160) y puede ignorar el modo (ノイズ salió en mayor aunque se pidió menor). v6 respeta mucho mejor el tempo, la tonalidad y el inicio suave.
+- **Lo rápido y denso suena más «a IA».** En ノイズ (J-rock a 160 BPM, guitarras distorsionadas, cuerdas, voz a pleno pulmón) las tres tomas tenían matices artificiales, más cuanto más rápida y brillante era la toma. Para canciones enérgicas:
+  - pedir un tempo algo menor (~140–150) y menos capas de instrumentos;
+  - usar una sola palabra de intensidad en el estilo (no *powerful* + *explosive* + *full power* a la vez);
+  - dejar que las estrofas bajen de verdad antes del estribillo;
+  - probar `warm mix` o `natural vocals`.
+- **Las baladas a tempo medio** (星の時差) salieron más naturales.
+- **Lo lento, corto y con pocas capas funciona.** Vuelta entera (bolero, 76 BPM, 6 instrumentos, `warm natural mix`): v6-mini respetó el tempo y el estilo gustó mucho. Casualidad, con más ingredientes (época, dúo, órgano, trémolo, reverberación), salió acelerada (112 frente a 80) y solo «pasable».
+- **Entre pisos (dance-punk / post-punk con voz inexpresiva y medio hablada, en español) salió «lamentable»** según el usuario (2026-11-26):
+  - **Ese estilo está gastado.** Un creador de TikTok lo popularizó con canciones hechas con IA y todas suenan igual. Evitarlo.
+  - **En español el usuario nota mucho más la IA**, tanto en la voz como en la letra: ahí ve enseguida los versos sin sentido. Si lo que importa es que no se note la IA, mejor japonés o inglés. Según la comunidad, el inglés es el idioma que Suno canta con más naturalidad.
+  - Se recomendaron opciones (Weirdness, Style influence) que el plan gratis no deja tocar. De ahí la sección *Opciones que se pueden tocar*.
+- **Pink Now (shoegaze en inglés, voz suave hundida en la mezcla, 100 BPM) es la que menos se nota «a IA»** hasta ahora (usuario, 2026-11-27). Entre pisos, en cambio, respetó el tempo (117 frente a 118) y salió la más oscura (2525 Hz), y aun así no gustó. **Las medidas no bastan:** lo que más pesa en que se note la IA es el género (gastado o fresco), el idioma, la letra y que la voz no esté expuesta al frente.
+- **乗り遅れろ (anime rock, 168 BPM) salió «aceptable»:** tempo bien (172), pero otra vez **en mayor aunque se pidió menor** (2 de 2 en anime rock con v6-mini), brillante (3206 Hz) y con energía casi plana. Con v6-mini, `minor key` en medio del estilo no basta: ponerlo al principio, junto al ánimo (`dark melancholic`), y evitar *bright*.
+- **避雷針 (rock trance, ánimo y `minor key` al principio del estilo) salió en menor y a tempo exacto** (152, Sol menor), por primera vez en una canción de anime con v6-mini (2026-11-27). **Regla:** el ánimo y el modo van al principio del estilo, no en medio.
+- **El brillo viene de los instrumentos, no de las palabras de mezcla.** Confirmado en Lane Ropes: con solo instrumentos cálidos (fuzz cálido, guitarra limpia con chorus, pads) salió a 1918 Hz, lo más oscuro del proyecto. Con supersaw y guitarras distorsionadas, *tape-saturated* no bajó el brillo (3218 Hz frente a 2854 de la referencia). Si se quiere menos brillo, elegir instrumentos más cálidos (pads, guitarras limpias o con fuzz suave, piano eléctrico) en vez de añadir adjetivos.
+- **Ranking del usuario hasta ahora (2026-11-27):** Pink Now (bien) > 避雷針 (ok, algo mejor) ≥ 乗り遅れろ (aceptable) > ノイズ > Entre pisos (lamentable). Lo que mejor ha funcionado: un género poco gastado, la voz hundida en la mezcla, tempo medio, inglés o japonés.
+- **El plan Pro no es la solución mágica.** v6 respeta mejor el tempo y la tonalidad, pero la muestra de ノイズ con v6 también sonó «a IA». Lo que más mejoró los resultados en el plan gratis fue elegir bien el género y la voz.
+- **Ring of Its Own (bedroom pop, ~2:40, estructura corta) respetó a la vez el tempo (108) y la duración (2:39 / 2:34)** y salió la más oscura del proyecto (1353–1607 Hz). El canto gustó: «mejora mucho». Lo flojo sigue siendo la letra, por el tema (2026-11-27).
+- **El brillo metálico de la voz** es un artefacto del propio modelo, por encima de unos 3 kHz, y no se corrige desde el prompt. En el plan gratis, lo práctico es regenerar. Pedir una producción oscura o saturada como de cinta reduce los agudos donde aparece (opinión de la comunidad, sin verificar).
+- **La letra pesa tanto como el estilo.** Un buen sonido no salva una letra literal: ver `oficio-letra.md`.
+
+## Si tienes Pro (opcional)
+La mayoría usa el plan gratis, así que esto va aparte. Cada `suno.md` lo trae al final, en *Si tienes Pro* (añadido a todas las canciones el 2026-11-27). **Sin verificar en una cuenta de pago:** sale de guías de la comunidad (HookGenius, Jack Righteous, roo.beehiiv) y de las pruebas de ノイズ con v6.
+- **Modelo v6:** respeta mucho mejor el tempo, la tonalidad y el inicio suave que v6-mini (ノイズ, muestra v2a). v6-wild es más experimental.
+- **Weirdness:** 25–40 % para un resultado estable y fiel al género; más alto, más sorpresas y más riesgo de artefactos.
+- **Style influence:** 65–80 % para que siga el estilo pedido; más bajo, más libertad.
+- **Exclude styles:** 2–3 términos como máximo (`autotune, pop`). Es el único lugar para lo negativo: dentro del estilo no funciona.
+- **Variety** (slider de v6): con un estilo detallado, bajo o desactivado, porque reescribe el prompt. Las fuentes se contradicen: hay quien dice que en 0 la voz sale más plana.
+- **Personas:** solo en planes de pago. Sirve para mantener la misma voz entre canciones.

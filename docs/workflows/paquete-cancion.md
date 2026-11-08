@@ -1,0 +1,24 @@
+# Paquete de una canción
+
+Cada canción vive en su propia carpeta:
+
+```
+canciones/AAAA-MM-DD-slug-del-titulo/
+├── suno.md            ← SOLO lo que se pega en Suno: título, estilo, opciones avanzadas, letra
+├── traducciones.md    ← traducción al español y al inglés (+ hiragana/romaji si es japonés)
+├── inspiracion.md     ← referencias, rasgos de estilo, tema, decisiones (sin letras ajenas)
+├── notas.md           ← registro del usuario: qué salió en Suno, ajustes
+└── audio/             ← versiones descargadas de Suno (v1a.mp3, v1b.mp3, v2a.mp3...)
+```
+
+- Se crea copiando `plantillas/` y rellenando los `{{...}}`.
+- El slug va en minúsculas y sin tildes; si el título no es latino, se usa el romaji o la traducción: `2026-11-07-yoru-no-kaze`.
+- `suno.md` debe poder copiarse tal cual: nada de comentarios dentro de los bloques.
+- Si se itera la letra o el estilo, `suno.md` siempre contiene **la versión vigente**; los cambios importantes se anotan en `notas.md`.
+- Las traducciones cubren siempre español e inglés (salvo el idioma original). Para alfabetos no latinos, también la romanización (japonés: hiragana + romaji).
+- Tras guardar audios, analizarlos con `uv run herramientas/analizar_audio.py --save audio/<archivo>` (deja el `.analysis.json` que muestra la web).
+- Tras guardar audios o una canción nueva, regenerar la web: `uv run herramientas/build_web.py`.
+- En `inspiracion.md`, el campo **Género** es una etiqueta corta en inglés (p. ej. `dream pop`): la web la usa para filtrar.
+- Los audios generados en Suno se descargan a mano a `audio/` (Suno no tiene API oficial) y sí se versionan. Mientras esté vacía, `audio/` lleva un `.gitkeep`.
+- Si en `suno.md` una palabra va en hiragana por pronunciación, en `traducciones.md` va con su kanji y una nota al principio.
+- Al crear o importar una canción, se actualizan los pendientes de `docs/decisiones.md` y se hace commit.
