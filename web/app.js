@@ -1,0 +1,755 @@
+"use strict";
+
+/* ---------- Data and helpers ---------- */
+
+const DATA = window.WORKSHOP || { songs: [] };
+const SONGS = DATA.songs;
+const $ = (sel, root = document) => root.querySelector(sel);
+const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
+const audio = $("#audio");
+const view = $("#view");
+const root = document.documentElement;
+
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const norm = (s) => String(s).normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const clock = (t) => (isFinite(t) && t >= 0 ? `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, "0")}` : "0:00");
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const longDate = (d) => `${MONTHS[+d.slice(5, 7) - 1]} ${+d.slice(8, 10)}, ${d.slice(0, 4)}`;
+const LANG_NAME = { ja: "Japanese", es: "Spanish", en: "English", pt: "Portuguese", xx: "Other" };
+const ABOUT_TITLE = { "Tema y ángulo": "Theme and angle", "Rasgos de estilo identificados": "The sound we aimed for", "Decisiones": "Decisions", "Después": "Afterwards" };
+const SCRIPT_NAME = { Original: "日本語", Hiragana: "ひらがな", Romaji: "Romaji" };
+const TRANSLATION_KEYS = { English: "en", "Español": "es" };
+const OPTION_NAME = { "vocal gender": "Vocals", "duración": "Length", "duration": "Length" };
+const NEUTRAL = { bg: "#17161a", raised: "#212024", line: "#34323a", accent: "#f0b15a", muted: "#c9c4bc", faint: "#9d978e" };
+
+const store = {
+  get(key, fallback) { try { const v = localStorage.getItem("workshop:" + key); return v === null ? fallback : JSON.parse(v); } catch { return fallback; } },
+  set(key, value) { try { localStorage.setItem("workshop:" + key, JSON.stringify(value)); } catch { /* storage unavailable */ } },
+};
+
+const svg = (body, cls = "") => `<svg viewBox="0 0 24 24" aria-hidden="true" class="${cls}">${body}</svg>`;
+const ICON = {
+  play: svg('<path class="fill" d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/>'),
+  pause: svg('<rect class="fill" x="6.5" y="5" width="3.8" height="14" rx="1.2"/><rect class="fill" x="13.7" y="5" width="3.8" height="14" rx="1.2"/>'),
+  prev: svg('<path class="fill" d="M17.5 6.2v11.6a.8.8 0 0 1-1.25.66L8.6 13.1V18a1 1 0 0 1-2 0V6a1 1 0 0 1 2 0v4.9l7.65-5.36a.8.8 0 0 1 1.25.66Z"/>'),
+  next: svg('<path class="fill" d="M6.5 6.2v11.6a.8.8 0 0 0 1.25.66l7.65-5.36V18a1 1 0 0 0 2 0V6a1 1 0 0 0-2 0v4.9L7.75 5.54a.8.8 0 0 0-1.25.66Z"/>'),
+  vol: svg('<path class="fill" d="M4 9.5h3l4.4-3.7a.6.6 0 0 1 1 .46v11.48a.6.6 0 0 1-1 .46L7 14.5H4a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1Z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/>'),
+  volLow: svg('<path class="fill" d="M4 9.5h3l4.4-3.7a.6.6 0 0 1 1 .46v11.48a.6.6 0 0 1-1 .46L7 14.5H4a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1Z"/><path d="M15.5 9a4 4 0 0 1 0 6"/>'),
+  mute: svg('<path class="fill" d="M4 9.5h3l4.4-3.7a.6.6 0 0 1 1 .46v11.48a.6.6 0 0 1-1 .46L7 14.5H4a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1Z"/><path d="m16 9.5 5 5m0-5-5 5"/>'),
+  mic: svg('<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21m-3.5 0h7"/>'),
+  copy: svg('<rect x="8.5" y="8.5" width="11" height="11" rx="2.5"/><path d="M15.5 5.5v-.5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7.5a2 2 0 0 0 2 2h.5"/>'),
+  check: svg('<path d="m5 12.5 4.5 4.5L19 7.5"/>'),
+  back: svg('<path d="M19 12H5m6-6-6 6 6 6"/>'),
+  out: svg('<path d="M14 5h5v5m0-5-8 8M17 14v4a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 5 18V8.5A1.5 1.5 0 0 1 6.5 7H10"/>'),
+  chevron: svg('<path d="m7 10 5 5 5-5"/>'),
+  plus: svg('<path d="M12 5v14M5 12h14"/>'),
+};
+
+const songBySlug = (slug) => SONGS.find((s) => s.slug === slug);
+const playable = SONGS.filter((s) => s.takes.length);
+const coverOf = (song, take) => (take && take.cover) || (song.takes.find((t) => t.cover) || {}).cover || "";
+const takeLabel = (t) => "Take " + t.name.replace(/^v/i, "").toUpperCase();
+const takeModel = (t) => {
+  const m = (t.model || "").match(/^([^(]+?)\s*(?:\((.+)\))?$/) || [];
+  const tag = { gratis: "free plan", pro: "Pro preview", deducido: "inferred" }[(m[2] || "").toLowerCase()] || m[2] || "";
+  return { name: (m[1] || t.model || "").trim(), tag };
+};
+const keyName = (a) => `${a.key.note.replace("#", "♯")} ${a.key.mode}`;
+const durationOf = (song) => { const a = song.takes[0] && song.takes[0].analysis; return a ? clock(a.duration) : ""; };
+const requestedBpm = (song) => { const m = song.style.match(/(\d{2,3})\s*BPM/i); return m ? +m[1] : null; };
+const isJa = (song) => song.language === "ja";
+
+function cover(song, take, cls = "") {
+  const src = coverOf(song, take);
+  const c = song.colors;
+  if (src) return `<span class="cover ${cls}"><img src="${esc(src)}" alt="" decoding="async"></span>`;
+  return `<span class="cover ph ${cls}" style="--c-bg:${c.raised}; --c-ac:${c.accent}" aria-hidden="true"><b lang="${esc(song.language)}">${esc(song.title)}</b></span>`;
+}
+
+/* ---------- Room colour: the cover paints the page ---------- */
+
+function paint(colors) {
+  const c = colors || NEUTRAL;
+  for (const k of ["bg", "raised", "line", "accent", "muted", "faint"]) root.style.setProperty(`--${k}`, c[k]);
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", c.bg);
+}
+function paintForRoute() {
+  const r = route();
+  if (r.name === "song" && songBySlug(r.slug)) paint(songBySlug(r.slug).colors);
+  else paint(player.song ? player.song.colors : null);
+}
+
+/* ---------- Player ---------- */
+
+const player = { song: null, take: 0 };
+let queue = playable;
+
+function load(song, takeIndex = 0, { autoplay = true, keepTime = false } = {}) {
+  if (!song || !song.takes.length) return;
+  const at = keepTime ? audio.currentTime : 0;
+  const wasPlaying = !audio.paused;
+  player.song = song;
+  player.take = takeIndex;
+  audio.src = song.takes[takeIndex].src;
+  if (keepTime) {
+    audio.addEventListener("loadedmetadata", () => {
+      audio.currentTime = Math.min(at, audio.duration || at);
+      if (wasPlaying) audio.play().catch(() => {});
+    }, { once: true });
+  } else if (autoplay) {
+    audio.play().catch(() => {});
+  }
+  renderNow(); renderWave(); syncSong(); mediaSession(); paintForRoute();
+}
+
+function toggle() {
+  if (!player.song) { const first = queue[0] || playable[0]; if (first) load(first); return; }
+  audio.paused ? audio.play().catch(() => {}) : audio.pause();
+}
+
+function step(dir) {
+  if (!player.song) return toggle();
+  if (dir < 0 && audio.currentTime > 3) { audio.currentTime = 0; return; }
+  const list = queue.includes(player.song) ? queue : playable;
+  const i = list.indexOf(player.song);
+  const nextSong = list[(i + dir + list.length) % list.length];
+  load(nextSong, 0);
+  if (route().name === "song") go(`#/song/${nextSong.slug}`);
+}
+
+function selectTake(index) {
+  const s = player.song;
+  if (!s || s.takes.length < 2) return;
+  const i = (index ?? player.take + 1) % s.takes.length;
+  if (i === player.take) return;
+  load(s, i, { keepTime: true });
+  toast(`${takeLabel(s.takes[i])} · same moment`);
+}
+
+function renderNow() {
+  const s = player.song, now = $("#now");
+  if (!s) {
+    now.innerHTML = `<span class="cover idle"></span><span class="now-text"><b>Nothing playing</b><small>Pick a song</small></span>`;
+    now.disabled = true;
+  } else {
+    const t = s.takes[player.take];
+    now.disabled = false;
+    now.innerHTML = `${cover(s, t)}<span class="now-text"><b lang="${esc(s.language)}">${esc(s.title)}</b><small>${esc(s.subtitle)}</small></span>`;
+  }
+  const pick = $("#takepick");
+  pick.hidden = !s || s.takes.length < 2;
+  if (s && s.takes.length > 1) {
+    $("#takebtn").innerHTML = `<span>${esc(takeLabel(s.takes[player.take]))}</span>${ICON.chevron}`;
+    $("#takemenu").innerHTML = s.takes.map((t, i) => {
+      const m = takeModel(t), a = t.analysis;
+      return `<button role="menuitemradio" aria-checked="${i === player.take}" data-menu-take="${i}">
+        <b>${esc(takeLabel(t))}</b><small>${esc(m.name)}${a ? ` · ${clock(a.duration)}` : ""}</small></button>`;
+    }).join("");
+  }
+  $("#lyricsbtn").disabled = !s;
+}
+
+function renderWave() {
+  const a = player.song && player.song.takes[player.take].analysis;
+  const values = a ? a.energy : Array(24).fill(0.1);
+  const w = 100 / values.length;
+  const bars = values.map((v, i) => `<rect x="${i * w + w * 0.2}" y="${100 - Math.max(8, v * 100)}" width="${w * 0.6}" height="${Math.max(8, v * 100)}" rx="0.6"/>`).join("");
+  $("#wave").setAttribute("viewBox", "0 0 100 100");
+  $("#wave").innerHTML = `<defs><clipPath id="played"><rect id="playedrect" width="0" height="100"/></clipPath></defs><g class="base">${bars}</g><g class="done" clip-path="url(#played)">${bars}</g>`;
+}
+
+let seeking = false;
+function renderBar() {
+  const d = audio.duration, p = d ? audio.currentTime / d : 0;
+  $("#t0").textContent = clock(audio.currentTime);
+  $("#t1").textContent = clock(d);
+  if (!seeking) $("#seek").value = Math.round(p * 1000);
+  $("#playedrect")?.setAttribute("width", String(p * 100));
+  const playing = !audio.paused;
+  $("#play").innerHTML = playing ? ICON.pause : ICON.play;
+  $("#play").setAttribute("aria-label", playing ? "Pause (Space)" : "Play (Space)");
+  document.body.classList.toggle("is-playing", playing);
+  $("#seek").disabled = !player.song;
+  const big = $("#bigplay", view);
+  if (big) {
+    const mine = player.song && player.song.slug === big.dataset.slug && playing;
+    big.innerHTML = (mine ? ICON.pause : ICON.play) + `<span>${mine ? "Pause" : "Play"}</span>`;
+  }
+}
+
+function renderVolume() {
+  const v = audio.muted ? 0 : audio.volume;
+  $("#mute").innerHTML = v === 0 ? ICON.mute : v < 0.5 ? ICON.volLow : ICON.vol;
+  $("#mute").setAttribute("aria-label", audio.muted ? "Unmute (M)" : "Mute (M)");
+  $("#mute").setAttribute("aria-pressed", String(audio.muted));
+  $("#vol").value = Math.round(v * 100);
+  $("#vol").style.setProperty("--p", `${v * 100}%`);
+}
+
+/* Reflect the current song and take wherever they appear, without re-rendering. */
+function syncSong() {
+  $$("[data-card]").forEach((el) => el.classList.toggle("on", !!player.song && el.dataset.card === player.song.slug));
+  const page = $(".song", view);
+  if (!page) return;
+  const song = songBySlug(page.dataset.slug);
+  const current = player.song === song;
+  const shown = current ? player.take : pageTake;
+  $$("[data-take]", page).forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.take === shown)));
+  const info = $("#takeinfo", page);
+  if (info) info.innerHTML = takeInfo(song.takes[shown]);
+  const art = $(".song-art .cover", page);
+  const src = coverOf(song, song.takes[shown]);
+  const img = art && art.querySelector("img");
+  if (img && src && !img.src.endsWith(src)) {
+    art.classList.add("swap");
+    img.onload = () => art.classList.remove("swap");
+    img.src = src;
+    const ambient = $(".ambient", page);
+    if (ambient) ambient.style.backgroundImage = `url("${src}")`;
+  }
+  renderBar();
+}
+
+function mediaSession() {
+  if (!("mediaSession" in navigator) || !player.song) return;
+  const s = player.song, t = s.takes[player.take], src = coverOf(s, t);
+  navigator.mediaSession.metadata = new MediaMetadata({
+    title: s.title, artist: "Song Workshop", album: `${s.genre} · ${takeLabel(t)}`,
+    artwork: src ? [{ src: new URL(src, location.href).href, sizes: "360x360" }] : [],
+  });
+}
+if ("mediaSession" in navigator) {
+  const ms = navigator.mediaSession;
+  ms.setActionHandler("play", () => audio.play());
+  ms.setActionHandler("pause", () => audio.pause());
+  ms.setActionHandler("previoustrack", () => step(-1));
+  ms.setActionHandler("nexttrack", () => step(1));
+}
+
+/* ---------- Router ---------- */
+
+function route() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (h.startsWith("/song/")) return { name: "song", slug: h.slice(6) };
+  if (h === "/process") return { name: "process" };
+  if (h && !h.startsWith("/") && songBySlug(h)) return { name: "song", slug: h }; // links from the old player
+  return { name: "home" };
+}
+const go = (hash) => { if (location.hash !== hash) location.hash = hash; else render(); };
+
+let lastKey = "";
+function render() {
+  const r = route();
+  const key = r.name + (r.slug || "");
+  if (key === lastKey) return;
+  $$("[data-nav]").forEach((a) => a.toggleAttribute("aria-current", a.dataset.nav === (r.name === "song" ? "home" : r.name)));
+  document.body.dataset.view = r.name;
+  closeMenu();
+  if (r.name === "song") renderSong(songBySlug(r.slug));
+  else if (r.name === "process") renderProcess();
+  else renderHome();
+  paintForRoute();
+  view.scrollTop = 0; window.scrollTo(0, 0);
+  if (lastKey) view.focus({ preventScroll: true });
+  lastKey = key;
+  syncSong();
+}
+
+/* ---------- Home ---------- */
+
+const filters = { genre: "all", q: "" };
+
+function genreGroups() {
+  const count = {};
+  SONGS.forEach((s) => { if (s.genre) count[s.genre] = (count[s.genre] || 0) + 1; });
+  const all = Object.keys(count).sort((a, b) => count[b] - count[a] || a.localeCompare(b));
+  return { count, main: all.filter((g) => count[g] > 1), rest: all.filter((g) => count[g] === 1).sort() };
+}
+
+function renderHome() {
+  const { count, main, rest } = genreGroups();
+  view.innerHTML = `
+  <section class="home">
+    <header class="home-head">
+      <h1>Songs written with Claude, sung by&nbsp;Suno.</h1>
+      <p>Lyrics in every language, the takes, and the prompt behind each one.</p>
+      <button class="btn primary" id="playall">${ICON.play}<span>Play all</span></button>
+    </header>
+    <div class="filters">
+      <label class="search">
+        ${svg('<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>')}
+        <input id="search" type="search" placeholder="Search songs" autocomplete="off" value="${esc(filters.q)}" aria-label="Search titles, translations, genres or styles">
+        <kbd aria-hidden="true">/</kbd>
+      </label>
+      <div class="chips" role="radiogroup" aria-label="Genre">
+        <button class="chip" role="radio" data-genre="all">All</button>
+        ${main.map((g) => `<button class="chip" role="radio" data-genre="${esc(g)}">${esc(g)}<span>${count[g]}</span></button>`).join("")}
+        ${rest.length ? `<label class="select more"><span class="sr">More genres</span>
+          <select id="moregenre"><option value="">More genres</option>${rest.map((g) => `<option value="${esc(g)}">${esc(g)}</option>`).join("")}</select>${ICON.chevron}</label>` : ""}
+      </div>
+      <p class="count" id="count" aria-live="polite"></p>
+    </div>
+    <ol class="grid">${SONGS.map(card).join("")}</ol>
+    <p class="empty" id="empty" hidden>No songs match. <button class="link" id="clear">Clear filters</button></p>
+  </section>`;
+
+  $$("[data-genre]", view).forEach((b) => b.onclick = () => { filters.genre = b.dataset.genre; applyFilters(); });
+  $("#moregenre", view)?.addEventListener("change", (e) => { filters.genre = e.target.value || "all"; applyFilters(); });
+  $("#search", view).addEventListener("input", (e) => { filters.q = e.target.value; applyFilters(); });
+  $("#playall", view).onclick = () => { if (queue[0]) load(queue[0]); };
+  $("#clear", view).onclick = () => { filters.genre = "all"; filters.q = ""; $("#search", view).value = ""; applyFilters(); };
+  $$("[data-quickplay]", view).forEach((b) => b.onclick = (e) => {
+    e.preventDefault(); e.stopPropagation();
+    const s = songBySlug(b.dataset.quickplay);
+    if (player.song === s) toggle(); else load(s);
+  });
+  /* The whole card means "listen to this": open the song and start it. */
+  $$(".card-link", view).forEach((a) => a.addEventListener("click", () => {
+    const s = songBySlug(a.dataset.card);
+    if (!s.takes.length) return;
+    if (player.song !== s) load(s);
+    else if (audio.paused) audio.play().catch(() => {});
+  }));
+  applyFilters();
+}
+
+/* Filtering hides cards in place, so nothing re-renders or re-animates. */
+function applyFilters() {
+  const q = norm(filters.q.trim());
+  const visible = SONGS.filter((s) =>
+    (filters.genre === "all" || s.genre === filters.genre) &&
+    (!q || norm([s.title, s.subtitle, s.reading, ...s.title_parts, s.genre, s.style, LANG_NAME[s.language]].join(" ")).includes(q)));
+  queue = visible.filter((s) => s.takes.length);
+  if (route().name !== "home") return;
+  $$("[data-genre]", view).forEach((b) => b.setAttribute("aria-checked", String(b.dataset.genre === filters.genre)));
+  const more = $("#moregenre", view);
+  if (more) {
+    const inRest = [...more.options].some((o) => o.value && o.value === filters.genre);
+    more.value = inRest ? filters.genre : "";
+    more.parentElement.classList.toggle("active", inRest);
+  }
+  $$(".card", view).forEach((li) => { li.hidden = !visible.some((s) => s.slug === li.dataset.slug); });
+  $("#count", view).textContent = visible.length === SONGS.length ? `${SONGS.length} songs` : `${visible.length} of ${SONGS.length}`;
+  $("#empty", view).hidden = visible.length > 0;
+}
+
+function card(s) {
+  const has = s.takes.length > 0;
+  return `<li class="card" data-slug="${esc(s.slug)}" style="--c-ac:${s.colors.accent}">
+    <a href="#/song/${esc(s.slug)}" class="card-link" data-card="${esc(s.slug)}">
+      <span class="card-art">
+        ${cover(s, s.takes[0])}
+        ${has ? `<button class="quick" data-quickplay="${esc(s.slug)}" aria-label="Play ${esc(s.title)}">${ICON.play}<span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button>`
+              : `<span class="badge">In the studio</span>`}
+      </span>
+      <span class="card-title" lang="${esc(s.language)}">${esc(s.title)}</span>
+      <span class="card-sub">${esc(s.subtitle)}</span>
+      <span class="card-meta">${esc(s.genre)} · ${LANG_NAME[s.language]}${has ? ` · <span class="num">${durationOf(s)}</span>` : ""}</span>
+    </a>
+  </li>`;
+}
+
+/* ---------- Song ---------- */
+
+let pageTake = 0;
+
+function lyricOptions(song) {
+  const has = (k) => song.sections.some((sec) => sec.lines[k]);
+  const scripts = isJa(song) ? ["Original", "Hiragana", "Romaji"].filter(has) : [];
+  const translations = Object.keys(TRANSLATION_KEYS).filter((k) => TRANSLATION_KEYS[k] !== song.language && has(k));
+  let script = store.get("script", "Original");
+  if (!scripts.includes(script)) script = "Original";
+  let translation = store.get("translation:" + song.language, song.language === "en" ? "off" : "English");
+  if (translation !== "off" && !translations.includes(translation)) translation = translations[0] || "off";
+  const romajiAvailable = isJa(song) && script !== "Romaji" && has("Romaji");
+  const romaji = romajiAvailable && store.get("romaji", false);
+  return { scripts, translations, script, translation, romajiAvailable, romaji };
+}
+
+function lyricsHtml(song) {
+  const { script, translation, romaji } = lyricOptions(song);
+  const mainLang = { Original: song.language, Hiragana: "ja", Romaji: "ja-Latn" }[script];
+  const body = song.sections.map((sec) => {
+    const main = sec.lines[script] || sec.lines.Original || [];
+    const tr = translation !== "off" ? sec.lines[translation] || [] : [];
+    const rom = romaji ? sec.lines.Romaji || [] : [];
+    const rows = main.map((line, i) => `<p class="line"><span class="l-main" lang="${mainLang}">${esc(line)}</span>${rom[i] ? `<span class="l-rom" lang="ja-Latn">${esc(rom[i])}</span>` : ""}${tr[i] ? `<span class="l-tr" lang="${TRANSLATION_KEYS[translation]}">${esc(tr[i])}</span>` : ""}</p>`).join("");
+    return `<section class="stanza"><h3>${esc(sec.label)}</h3>${rows || `<p class="instrumental">Instrumental</p>`}</section>`;
+  }).join("");
+  return body;
+}
+
+function takeInfo(t) {
+  if (!t) return "";
+  const m = takeModel(t), a = t.analysis;
+  return [m.name && `Suno ${esc(m.name)}${m.tag ? ` <em>${esc(m.tag)}</em>` : ""}`, a && clock(a.duration), a && `${a.bpm} BPM`, a && keyName(a)]
+    .filter(Boolean).map((x) => `<span>${x}</span>`).join("");
+}
+
+function renderSong(song) {
+  if (!song) { view.innerHTML = `<section class="missing"><h1>Song not found</h1><a class="btn" href="#/">Back to songs</a></section>`; return; }
+  pageTake = player.song === song ? player.take : 0;
+  const { scripts, translations, script, translation, romajiAvailable, romaji } = lyricOptions(song);
+  const has = song.takes.length > 0;
+  const options = song.options.filter((o) => OPTION_NAME[o.label.toLowerCase()]);
+  view.innerHTML = `
+  <article class="song" data-slug="${esc(song.slug)}">
+    <div class="ambient ${coverOf(song) ? "" : "flat"}" aria-hidden="true" style="${coverOf(song) ? `background-image:url('${esc(coverOf(song, song.takes[pageTake]))}')` : `--c-ac:${song.colors.accent}`}"></div>
+    <div class="song-side">
+      <a class="back" href="#/">${ICON.back}<span>Songs</span></a>
+      <div class="song-art">${cover(song, song.takes[pageTake], "big")}</div>
+      <header class="song-titles">
+        <h1 lang="${esc(song.language)}">${esc(song.title)}</h1>
+        ${song.reading ? `<p class="reading" lang="ja-Latn">${esc(song.reading)}</p>` : ""}
+        <p class="subtitle">${esc(song.subtitle)}</p>
+        <p class="meta">${esc(song.genre)} · ${LANG_NAME[song.language]} · ${longDate(song.date)}</p>
+      </header>
+
+      ${has ? `
+      <div class="transport">
+        <button class="btn primary" id="bigplay" data-slug="${esc(song.slug)}">${ICON.play}<span>Play</span></button>
+        ${song.takes.length > 1 ? `<div class="seg takes" role="group" aria-label="Takes">${song.takes.map((t, i) =>
+          `<button data-take="${i}" aria-pressed="${i === pageTake}">${esc(t.name.replace(/^v/i, "").toUpperCase())}</button>`).join("")}</div>` : ""}
+      </div>
+      <p class="takeinfo" id="takeinfo">${takeInfo(song.takes[pageTake])}</p>
+      ${song.takes.length > 1 ? `<p class="hint">Takes are Suno's alternatives. Switching keeps the same moment, so you can compare.</p>` : ""}`
+      : `<p class="studio">In the studio. Written, not generated yet.</p>`}
+
+      <section class="block">
+        <div class="block-head"><h2>Suno prompt</h2><button class="copy" data-copy="style">${ICON.copy}<span>Copy</span></button></div>
+        <p class="prompt" id="copy-style">${esc(song.style)}</p>
+        ${options.length ? `<p class="opts">${options.map((o) => `<span>${OPTION_NAME[o.label.toLowerCase()]}: ${o.value}</span>`).join("")}</p>` : ""}
+        <button class="link-btn" data-copy="lyrics">${ICON.copy}<span>Copy the lyrics as pasted into Suno</span></button>
+        <pre hidden id="copy-lyrics">${esc(song.suno_lyrics)}</pre>
+      </section>
+
+      ${song.references.length ? `
+      <section class="block">
+        <h2>${song.mode === "conversation" ? "Starting point" : "References"}</h2>
+        <ul class="refs">${song.references.map((r) => `<li>${r.url
+          ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)}${ICON.out}</a>`
+          : `<span>${esc(r.name)}</span>`}</li>`).join("")}</ul>
+      </section>` : ""}
+
+      <details class="behind">
+        <summary>${ICON.plus}<span>Behind the song</span><small>in Spanish</small></summary>
+        <div class="behind-body" lang="es">${behindHtml(song)}</div>
+      </details>
+    </div>
+
+    <section class="lyrics" aria-label="Lyrics">
+      <div class="lyrics-bar">
+        ${scripts.length > 1 ? `<div class="seg" role="radiogroup" aria-label="Script">${scripts.map((k) =>
+          `<button role="radio" data-script="${k}" aria-checked="${k === script}" lang="${k === "Romaji" ? "en" : "ja"}">${SCRIPT_NAME[k]}</button>`).join("")}</div>
+          <button class="toggle" data-romaji aria-pressed="${romaji}" ${romajiAvailable ? "" : "hidden"}>${ICON.plus}<span>Romaji</span></button>` : ""}
+        ${translations.length ? `<div class="seg" role="radiogroup" aria-label="Translation">
+          <span class="seg-label" aria-hidden="true">Translation</span>
+          <button role="radio" data-translation="off" aria-checked="${translation === "off"}">Off</button>
+          ${translations.map((k) => `<button role="radio" data-translation="${k}" aria-checked="${k === translation}">${k === "Español" ? "Spanish" : k}</button>`).join("")}
+        </div>` : ""}
+      </div>
+      <div class="lyrics-scroll" id="lyrics" tabindex="0" aria-label="Lyrics of ${esc(song.title)}">
+        <div class="lyrics-body" id="lyricsbody">${lyricsHtml(song)}</div>
+      </div>
+    </section>
+  </article>`;
+
+  $("#bigplay", view)?.addEventListener("click", () => {
+    if (player.song === song) {
+      if (player.take !== pageTake) load(song, pageTake); else toggle();
+    } else load(song, pageTake);
+  });
+  $$("[data-take]", view).forEach((b) => b.onclick = () => {
+    const i = +b.dataset.take;
+    pageTake = i;
+    if (player.song === song) selectTake(i); else syncSong();
+  });
+  $$("[data-script]", view).forEach((b) => b.onclick = () => { store.set("script", b.dataset.script); refreshLyrics(song); });
+  $$("[data-translation]", view).forEach((b) => b.onclick = () => { store.set("translation:" + song.language, b.dataset.translation); refreshLyrics(song); });
+  $("[data-romaji]", view)?.addEventListener("click", (e) => { store.set("romaji", e.currentTarget.getAttribute("aria-pressed") !== "true"); refreshLyrics(song); });
+  $$("[data-copy]", view).forEach((b) => b.onclick = () => copy(b, $("#copy-" + b.dataset.copy, view).textContent));
+}
+
+/* Only the lyrics change: keep the reading position and cross-fade the text. */
+function refreshLyrics(song) {
+  const { script, translation, romajiAvailable, romaji } = lyricOptions(song);
+  const toggle = $("[data-romaji]", view);
+  if (toggle) { toggle.hidden = !romajiAvailable; toggle.setAttribute("aria-pressed", String(romaji)); }
+  $$("[data-script]", view).forEach((b) => b.setAttribute("aria-checked", String(b.dataset.script === script)));
+  $$("[data-translation]", view).forEach((b) => b.setAttribute("aria-checked", String(b.dataset.translation === translation)));
+  const scroller = $("#lyrics", view), bodyEl = $("#lyricsbody", view);
+  const mobile = matchMedia("(max-width: 820px)").matches;
+  const before = mobile ? window.scrollY : scroller.scrollTop;
+  const ratio = mobile ? 0 : before / Math.max(1, scroller.scrollHeight - scroller.clientHeight);
+  bodyEl.classList.add("fading");
+  setTimeout(() => {
+    bodyEl.innerHTML = lyricsHtml(song);
+    if (!mobile) scroller.scrollTop = ratio * (scroller.scrollHeight - scroller.clientHeight);
+    bodyEl.classList.remove("fading");
+  }, 140);
+}
+
+function behindHtml(song) {
+  const withAnalysis = song.takes.filter((t) => t.analysis);
+  const parts = [];
+  if (song.verdict) parts.push(`<div class="b-item"><h3>Listener verdict</h3><blockquote>${song.verdict}</blockquote></div>`);
+  for (const s of song.about.filter((a) => a.title !== "Rasgos de estilo identificados")) parts.push(`<div class="b-item prose"><h3 lang="en">${esc(ABOUT_TITLE[s.title] || s.title)}</h3>${s.html}</div>`);
+  if (withAnalysis.length) parts.push(`<div class="b-item"><h3 lang="en">Measured in each take</h3>
+    <table lang="en"><thead><tr><th>Take</th><th>Model</th><th>Length</th><th>Tempo</th><th>Key</th><th>Brightness</th></tr></thead><tbody>
+    ${withAnalysis.map((t) => { const a = t.analysis; return `<tr><td>${esc(takeLabel(t))}</td><td>${esc(takeModel(t).name)}</td><td class="num">${clock(a.duration)}</td><td class="num">${a.bpm} BPM</td><td>${keyName(a)}</td><td class="num">${a.brightness_hz} Hz</td></tr>`; }).join("")}
+    </tbody></table><p class="fine" lang="en">Estimated by analizar_audio.py. Tempo can read as half or double.</p></div>`);
+  if (song.references.some((r) => r.role)) parts.push(`<div class="b-item"><h3 lang="en">What we took from each reference</h3><ul>${song.references.filter((r) => r.role).map((r) => `<li><strong>${esc(r.name)}</strong>: ${r.role}</li>`).join("")}</ul></div>`);
+  if (song.lessons) parts.push(`<div class="b-item prose"><h3 lang="en">Lessons</h3>${song.lessons}</div>`);
+  if (song.lyrics_note) parts.push(`<div class="b-item prose"><h3 lang="en">About the lyrics</h3>${song.lyrics_note}</div>`);
+  return parts.join("");
+}
+
+async function copy(button, text) {
+  try { await navigator.clipboard.writeText(text); }
+  catch {
+    const ta = document.createElement("textarea"); ta.value = text; document.body.append(ta); ta.select();
+    document.execCommand("copy"); ta.remove();
+  }
+  const original = button.innerHTML;
+  button.classList.add("done");
+  button.innerHTML = `${ICON.check}<span>Copied</span>`;
+  setTimeout(() => { button.classList.remove("done"); button.innerHTML = original; }, 1600);
+}
+
+/* ---------- Process ---------- */
+
+const WHO = { you: "Me", claude: "Claude", suno: "Suno" };
+const PHASES = [
+  { name: "Discover", goal: "Find the seed.", who: ["you", "claude"], files: "modo-referencias.md · modo-charla.md · importar-cancion.md", moves: [
+    ["References", ["you", "claude"], "Songs I like: links, titles or audio. Claude reads them and measures the audio."],
+    ["Conversation", ["you", "claude"], "A topic or a memory, talked through until one idea is left."],
+    ["Import", ["you"], "A song already made in Suno. It skips straight to the package."],
+  ] },
+  { name: "Compose", goal: "Write the song.", who: ["claude", "you"], files: "oficio-letra.md · guia-suno.md", moves: [
+    ["Theme", ["claude", "you"], "Two or three options in different registers. I pick one."],
+    ["Anchor", ["claude"], "Who speaks, where, what changed, and what stays unsaid."],
+    ["Lyrics", ["claude"], "Written against a craft guide, with a final craft pass. I get a Spanish summary."],
+    ["Style prompt", ["claude"], "Mood first, then genre, tempo and voice. No artist names."],
+  ], output: ["The package", "suno.md · traducciones.md · inspiracion.md · notas.md"] },
+  { name: "Generate", goal: "Make it sound.", who: ["you", "suno"], moves: [
+    ["Paste into Suno", ["you"], "By hand, on the free plan. There is no API."],
+    ["Takes", ["suno"], "Each run gives two takes, each with its cover."],
+    ["Keep", ["you"], "The good takes go into the song's folder."],
+  ] },
+  { name: "Learn", goal: "Hear what worked.", who: ["you", "claude"], files: "decisiones.md · guia-suno.md · ideas.md", moves: [
+    ["Listen", ["you"], "My verdict, as a listener."],
+    ["Measure", ["claude"], "Claude can't hear, so it measures tempo, key and energy against the prompt."],
+    ["Lessons", ["claude"], "Written into the guides and the idea bank for the next song."],
+  ] },
+];
+
+function renderProcess() {
+  const tempo = SONGS.flatMap((s) => {
+    const req = requestedBpm(s);
+    return s.takes.filter((t) => t.analysis && req).map((t) => ({ song: s, take: t, req, got: t.analysis.bpm }));
+  });
+  const dots = (who) => who.map((w) => `<i class="dot who-${w}" title="${WHO[w]}"></i>`).join("");
+  view.innerHTML = `
+  <article class="process">
+    <header class="process-head">
+      <h1>One loop, three hands.</h1>
+      <p>Four phases. I bring the seed and the ear, Claude writes, Suno sings, and every take teaches the next song.</p>
+      <ul class="legend" aria-label="Who does what">
+        <li class="who-you">Me, the listener</li><li class="who-claude">Claude</li><li class="who-suno">Suno</li>
+      </ul>
+    </header>
+
+    <figure class="rail" aria-label="The four phases at a glance">
+      <ol class="rail-nodes">${PHASES.map((ph) => `
+        <li><button class="rail-node" data-phase="${ph.name.toLowerCase()}">
+          <b>${ph.name}</b><span class="dots">${ph.who.map((w) => `<i class="dot who-${w}"></i>`).join("")}</span><small>${ph.goal}</small>
+        </button></li>`).join("")}
+      </ol>
+      <span class="rail-package">package</span>
+      <div class="rail-import" aria-hidden="true"><span>import skips ahead</span><i class="tip-down"></i></div>
+      <div class="rail-loop" aria-hidden="true"><i class="tip-up up-1"></i><i class="tip-up up-2"></i><span class="tick"></span><span class="loop-label">lessons feed back</span></div>
+      <figcaption class="sr">Discover, Compose, Generate and Learn, in order. Compose ends in the song package. An imported song skips straight to the package. Learn feeds back into Compose and Discover.</figcaption>
+    </figure>
+
+    <div class="board">
+      <ol class="phases">${PHASES.map((ph) => `
+        <li class="phase" id="phase-${ph.name.toLowerCase()}">
+          <header>
+            <h2>${ph.name}</h2>
+            <p class="who">${ph.who.map((w) => `<span class="who-${w}">${WHO[w]}</span>`).join("")}</p>
+          </header>
+          <p class="goal">${ph.goal}</p>
+          <ul class="moves">${ph.moves.map(([t, who, text]) => `
+            <li><span class="dots" aria-label="${who.map((w) => WHO[w]).join(" and ")}">${dots(who)}</span><b>${t}</b><span class="move-text">${text}</span></li>`).join("")}
+          </ul>
+          ${ph.output ? `<div class="output"><b>${ph.output[0]}</b><span>${ph.output[1]}</span></div>` : ""}
+          ${ph.files ? `<p class="files">${ph.files}</p>` : ""}
+        </li>`).join("")}
+      </ol>
+    </div>
+
+    ${tempo.length ? `
+    <section class="tempo">
+      <h2>Does Suno keep the tempo?</h2>
+      <p>Each prompt asks for a tempo. Each row compares it with the tempo measured in the take. Beat tracking can land on half or double time, so read it as an estimate.</p>
+      ${tempoChart(tempo)}
+      <details class="table-view"><summary>Show as a table</summary>
+        <table><thead><tr><th>Song</th><th>Take</th><th>Asked</th><th>Measured</th><th>Difference</th></tr></thead>
+        <tbody>${tempo.map((r) => `<tr><td lang="${esc(r.song.language)}">${esc(r.song.title)}</td><td>${esc(takeLabel(r.take))}</td><td class="num">${r.req}</td><td class="num">${r.got}</td><td class="num">${r.got - r.req > 0 ? "+" : ""}${r.got - r.req}</td></tr>`).join("")}</tbody></table>
+      </details>
+    </section>` : ""}
+  </article>`;
+  $$("[data-phase]", view).forEach((b) => b.onclick = () => {
+    const card = $("#phase-" + b.dataset.phase, view);
+    card.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
+    card.classList.remove("flash"); void card.offsetWidth; card.classList.add("flash");
+  });
+  bindTempo();
+}
+
+function tempoChart(rows) {
+  const lo = 60, hi = 200, ticks = [60, 80, 100, 120, 140, 160, 180, 200];
+  const pct = (v) => ((Math.min(hi, Math.max(lo, v)) - lo) / (hi - lo)) * 100;
+  return `<div class="tempo-chart">
+    <ul class="chart-legend"><li><i class="ring"></i>Asked in the prompt</li><li><i class="dot"></i>Measured in the take</li></ul>
+    <div class="trows" role="img" aria-label="Requested versus measured tempo per take. The table below has the values.">
+      <div class="trow-axis" aria-hidden="true"><span></span><div class="track">${ticks.map((t) => `<b style="left:${pct(t)}%">${t}</b>`).join("")}</div></div>
+      ${rows.map((r) => {
+        const d = r.got - r.req, a = pct(r.req), b = pct(r.got);
+        return `<div class="trow" tabindex="0" data-tip="${esc(`${r.song.title}, ${takeLabel(r.take)}: asked ${r.req}, measured ${r.got} BPM (${d === 0 ? "exact" : (d > 0 ? "+" : "") + d})`)}">
+          <span class="tname" lang="${esc(r.song.language)}">${esc(r.song.title)}${r.song.takes.length > 1 ? ` <em>${esc(r.take.name.replace(/^v/i, "").toUpperCase())}</em>` : ""}</span>
+          <div class="track">${ticks.map((t) => `<i class="grid" style="left:${pct(t)}%"></i>`).join("")}
+            <i class="stem" style="left:${Math.min(a, b)}%; width:${Math.abs(b - a)}%"></i>
+            <i class="dot" style="left:${b}%"></i><i class="ring" style="left:${a}%"></i>
+          </div>
+        </div>`;
+      }).join("")}
+    </div>
+    <div class="tip" id="tip" role="tooltip" hidden></div>
+  </div>`;
+}
+
+function bindTempo() {
+  const tip = $("#tip", view);
+  if (!tip) return;
+  const box = $(".tempo-chart", view);
+  const show = (g, ev) => {
+    tip.textContent = g.dataset.tip; tip.hidden = false;
+    const b = box.getBoundingClientRect(), row = g.getBoundingClientRect();
+    const x = ev && ev.clientX ? ev.clientX : row.left + row.width / 2;
+    tip.style.left = `${Math.min(b.width - tip.offsetWidth - 8, Math.max(8, x - b.left - tip.offsetWidth / 2))}px`;
+    tip.style.top = `${row.top - b.top - tip.offsetHeight - 6}px`;
+  };
+  $$(".trow", view).forEach((g) => {
+    g.addEventListener("pointermove", (e) => show(g, e));
+    g.addEventListener("focus", () => show(g));
+    g.addEventListener("pointerleave", () => { tip.hidden = true; });
+    g.addEventListener("blur", () => { tip.hidden = true; });
+  });
+}
+
+/* ---------- Take menu ---------- */
+
+function openMenu() {
+  $("#takemenu").hidden = false;
+  $("#takebtn").setAttribute("aria-expanded", "true");
+  ($('#takemenu [aria-checked="true"]') || $("#takemenu button"))?.focus();
+}
+function closeMenu() {
+  if ($("#takemenu").hidden) return;
+  $("#takemenu").hidden = true;
+  $("#takebtn").setAttribute("aria-expanded", "false");
+}
+$("#takebtn").onclick = (e) => { e.stopPropagation(); $("#takemenu").hidden ? openMenu() : closeMenu(); };
+$("#takemenu").addEventListener("click", (e) => {
+  const b = e.target.closest("[data-menu-take]");
+  if (!b) return;
+  pageTake = +b.dataset.menuTake;
+  selectTake(+b.dataset.menuTake);
+  closeMenu(); $("#takebtn").focus();
+});
+$("#takemenu").addEventListener("keydown", (e) => {
+  const items = $$("#takemenu button"), i = items.indexOf(document.activeElement);
+  if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); items[(i + (e.key === "ArrowDown" ? 1 : -1) + items.length) % items.length].focus(); }
+  if (e.key === "Escape") { closeMenu(); $("#takebtn").focus(); }
+});
+document.addEventListener("click", (e) => { if (!e.target.closest("#takepick")) closeMenu(); });
+
+/* ---------- Toast ---------- */
+
+let toastTimer;
+function toast(msg) {
+  const t = $("#toast");
+  t.textContent = msg; t.classList.add("show");
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("show"), 1500);
+}
+
+/* ---------- Wiring ---------- */
+
+function showLyrics() {
+  if (!player.song) return;
+  const target = `#/song/${player.song.slug}`;
+  const focus = () => {
+    const l = $("#lyrics", view);
+    if (!l) return;
+    if (matchMedia("(max-width: 820px)").matches) $(".lyrics", view).scrollIntoView({ behavior: "smooth" });
+    l.focus({ preventScroll: true });
+  };
+  if (location.hash === target) focus();
+  else { window.addEventListener("hashchange", () => requestAnimationFrame(focus), { once: true }); go(target); }
+}
+
+$("#play").onclick = toggle;
+$("#prev").innerHTML = ICON.prev; $("#prev").onclick = () => step(-1);
+$("#next").innerHTML = ICON.next; $("#next").onclick = () => step(1);
+$("#lyricsbtn").innerHTML = ICON.mic; $("#lyricsbtn").onclick = showLyrics;
+$("#now").onclick = () => player.song && go(`#/song/${player.song.slug}`);
+$("#seek").addEventListener("input", (e) => { seeking = true; if (audio.duration) audio.currentTime = (e.target.value / 1000) * audio.duration; renderBar(); });
+$("#seek").addEventListener("change", () => { seeking = false; });
+
+audio.volume = store.get("volume", 1);
+audio.muted = store.get("muted", false);
+let volumeBeforeMute = audio.volume || 1;
+$("#vol").addEventListener("input", (e) => {
+  const v = e.target.value / 100;
+  audio.volume = v; audio.muted = v === 0;
+  if (v > 0) volumeBeforeMute = v;
+});
+$("#mute").onclick = () => {
+  if (audio.muted || audio.volume === 0) { audio.muted = false; if (audio.volume === 0) audio.volume = volumeBeforeMute; }
+  else audio.muted = true;
+};
+audio.addEventListener("volumechange", () => { store.set("volume", audio.volume); store.set("muted", audio.muted); renderVolume(); });
+["timeupdate", "loadedmetadata", "play", "pause", "emptied", "durationchange"].forEach((e) => audio.addEventListener(e, renderBar));
+audio.addEventListener("ended", () => step(1));
+audio.addEventListener("error", () => { if (player.song) toast("This take could not be loaded"); });
+
+document.addEventListener("keydown", (e) => {
+  if (e.target.matches("input[type=search], select, textarea")) {
+    if (e.key === "Escape" && e.target.matches("input[type=search]")) { e.target.value = ""; filters.q = ""; e.target.blur(); applyFilters(); }
+    return;
+  }
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  const onControl = e.target.matches("button, a, summary, input[type=range]");
+  const k = e.key.toLowerCase();
+  if (e.code === "Space" && !onControl) { e.preventDefault(); toggle(); }
+  else if (k === "/") {
+    e.preventDefault();
+    if (route().name === "home") $("#search", view).focus();
+    else { window.addEventListener("hashchange", () => requestAnimationFrame(() => $("#search", view)?.focus()), { once: true }); go("#/"); }
+  }
+  else if (k === "m") $("#mute").click();
+  else if (k === "t") { pageTake = (player.take + 1) % (player.song?.takes.length || 1); selectTake(); }
+  else if (k === "l") showLyrics();
+  else if (k === "n") step(1);
+  else if (k === "p") step(-1);
+  else if ((e.key === "ArrowRight" || e.key === "ArrowLeft") && !e.target.matches("input[type=range]") && player.song) {
+    e.preventDefault(); audio.currentTime = Math.max(0, audio.currentTime + (e.key === "ArrowRight" ? 5 : -5));
+  }
+});
+
+window.addEventListener("hashchange", render);
+paint(null);
+renderNow(); renderWave(); renderBar(); renderVolume();
+if (!SONGS.length) view.innerHTML = `<section class="missing"><h1>No songs yet</h1><p>Run <code>uv run herramientas/build_web.py</code> to build the data.</p></section>`;
+else render();

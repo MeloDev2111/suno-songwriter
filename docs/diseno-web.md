@@ -1,0 +1,36 @@
+# Diseño de la web del taller
+
+Dirección vigente de `web/`. Leer antes de tocar la interfaz.
+
+## Idea
+
+**La portada pinta la sala.** Es un escaparate (modo *Experience*): manda el contenido (portadas, letras, audio) y la interfaz se aparta. Cada canción toma su paleta de la portada que genera Suno: `build_web.py` saca el color dominante y deriva fondo, superficie, línea, acento y textos secundarios en OKLCH. Detrás de la canción va su portada muy desenfocada y en deriva lenta (46 s), con un velo oscuro bajo el texto para mantener el contraste. Al cambiar de canción, los colores se funden en 0,8 s.
+
+## Tipografía
+
+- **Títulos:** Anybody **estrecha** (75–82 % de ancho, peso 780–850), con voz de cartel de concierto. Solo en titulares grandes: marca, H1, nombre de la canción en su página y nombres de fase. En el catálogo, los títulos van en Hanken Grotesk. La versión ancha y muy pesada se descartó porque parecía el típico *landing* generado por IA.
+- **Texto:** Hanken Grotesk, también en la letra de las canciones y en los subtítulos pequeños.
+- **Japonés:** Dela Gothic One solo en los títulos grandes; Zen Kaku Gothic New en la letra y en los títulos pequeños.
+- **Prohibidas** (fuentes por defecto de la IA, según Impeccable): Fraunces, Playfair, Cormorant, Lora, Crimson, Newsreader, Syne, Space Grotesk, Space Mono, IBM Plex, Inter como titular, DM Sans o DM Serif, Outfit, Plus Jakarta Sans e Instrument Sans.
+
+## Reglas
+
+- Nada de rótulos pequeños sobre un título (*eyebrow*), números de sección decorativos ni plantillas de cifras grandes con etiquetas.
+- El monoespaciado no se usa como disfraz técnico. Las cifras van con `tabular-nums` en la fuente de texto.
+- Nada de *sparklines* en las tarjetas ni de desenfoque o efecto cristal decorativo.
+- Los iconos son SVG propios con un mismo trazo; nada de emojis ni glifos Unicode como iconos.
+- Las superficies propias del navegador (selección, cursor, barras de desplazamiento y foco) se tiñen con la paleta.
+- Al cambiar idioma, toma o filtro solo se actualiza lo que cambia; la página no se vuelve a pintar entera.
+- **Canción:** primero la letra, el input de Suno y las referencias. El resto va plegado en *Behind the song*.
+- Interfaz en inglés; las notas de los paquetes se muestran en español, marcadas como tal.
+
+## Imagen para redes
+
+`web/og.png` (1200×630) se genera con una captura de `web/og-card.html` a ese tamaño, servida desde la raíz del repo. Regenerarla si cambian la identidad o las portadas destacadas.
+
+## Revisión
+
+Antes de dar algo por terminado:
+1. Ejecutar el detector de Impeccable sobre `web/`.
+2. Revisar capturas a 1440 px y 390 px.
+3. Probar la reproducción con un servidor que acepte peticiones de rango, o abriendo el archivo directamente: `python -m http.server` no las acepta y el salto en el audio falla.
