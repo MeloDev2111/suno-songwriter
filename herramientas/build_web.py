@@ -149,7 +149,10 @@ def parse_translations(md: str) -> dict:
     note = "\n".join(l for l in intro.splitlines()[1:]
                      if l.strip() and not l.startswith(("**Título", "Idioma original", "#")))
     parts = []
-    for heading, body in sections(md).items():
+    # not sections(): a repeated heading ([Chorus] twice) must keep every occurrence
+    for chunk in re.split(r"^## ", md, flags=re.M)[1:]:
+        heading, _, body = chunk.partition("\n")
+        heading = heading.strip()
         if not heading.startswith("["):
             continue
         langs: dict[str, list[str]] = {}
