@@ -4,7 +4,7 @@ Registro vivo. Lo más reciente, arriba.
 
 ## Pendientes (próximos pasos)
 
-1. **Generar No One's Fault en Suno** (lista en su `notas.md`). Solo cambia la voz (femenina) respecto a la receta. Copiar en `notas.md` el estilo final que muestre Suno.
+1. **Valorar No One's Fault de oído** (v1a y v1b generadas; lista en su `notas.md`). Es el primer cambio de género tras la receta de dream pop y la primera voz femenina con las reglas nuevas de letra. v1a va medio hablada; v1b lleva coros y gritos en grupo en el estribillo.
 2. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
 3. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
 4. **Verificar el largo máximo de estilo y letra** en v6-mini y corregir `docs/workflows/guia-suno.md` si difiere (los 200 y 3000 caracteres son estimaciones). El estilo de 星の時差 tiene unos 220: ver si Suno lo corta.
