@@ -4,14 +4,21 @@ Registro vivo. Lo más reciente, arriba.
 
 ## Pendientes (próximos pasos)
 
-1. **Valorar Quiet Now de oído** (v1a y v1b generadas; lista en su `notas.md`). v1a respeta la voz hundida; v1b la saca al frente con fraseo entrecortado: decir cuál funciona mejor y si la letra se entiende.
-2. **Generar No One's Fault en Suno** (lista en su `notas.md`). Solo cambia la voz (femenina) respecto a la receta. Copiar en `notas.md` el estilo final que muestre Suno.
-3. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
-4. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
-5. **Verificar el largo máximo de estilo y letra** en v6-mini y corregir `docs/workflows/guia-suno.md` si difiere (los 200 y 3000 caracteres son estimaciones). El estilo de 星の時差 tiene unos 220: ver si Suno lo corta.
+1. **Generar No One's Fault en Suno** (lista en su `notas.md`). Solo cambia la voz (femenina) respecto a la receta. Copiar en `notas.md` el estilo final que muestre Suno.
+2. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
+3. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
+4. **Verificar el largo máximo de estilo y letra** en v6-mini y corregir `docs/workflows/guia-suno.md` si difiere (los 200 y 3000 caracteres son estimaciones). El estilo de 星の時差 tiene unos 220: ver si Suno lo corta.
+5. **Cambiar de género en la próxima canción nueva:** la receta de dream pop o shoegaze con voz hundida ya cansa (Pink Now, Lane Ropes, Quiet Now). Mantener lo que funcionó en la letra (una sola semilla, mostrar y decir en equilibrio) y probarlo en otro estilo.
 6. **Textos de la web en inglés:** la interfaz está en inglés, pero las notas de cada canción (tema, decisiones, valoraciones) se muestran en español. Si la web se publica, decidir si cada paquete lleva un resumen corto en inglés.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-11-27 · Quiet Now valorada
+
+- **Favorita: v1a** (voz hundida, como pedía el prompt), frente a v1b (voz al frente y entrecortada). Resultado aceptable: la letra mejoró bastante y se nota que es una canción, con melodía y género claros. Las reglas de una sola semilla y de mostrar y decir en equilibrio funcionan.
+- **La duración se respetó** (~2:50 pedidos) en las dos tomas.
+- **Fatiga de estilo:** es la tercera canción seguida con la misma receta, y eso ya pesa al escuchar. La próxima canción nueva cambia de género.
+- Todavía hay margen de mejora en el flujo.
 
 ## 2026-11-27 · Publicación
 

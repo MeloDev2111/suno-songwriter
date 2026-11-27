@@ -4,8 +4,10 @@ Registro de lo que pasó en Suno. Los audios descargados van en `audio/`.
 
 | Fecha | Archivo en audio/ | Modelo de Suno | Cambios respecto a suno.md | ¿Qué tal? |
 |---|---|---|---|---|
-| 2026-11-27 | v1a.mp3 | v6-mini (gratis) | — | pendiente de escuchar; la más fiel a la receta (voz hundida) |
-| 2026-11-27 | v1b.mp3 | v6-mini (gratis) | — | pendiente de escuchar; Suno sacó la voz al frente y la cantó entrecortada |
+| 2026-11-27 | v1a.mp3 | v6-mini (gratis) | — | **la favorita**: aceptable; letra mejor que en las anteriores |
+| 2026-11-27 | v1b.mp3 | v6-mini (gratis) | — | menos lograda que v1a (voz al frente, fraseo entrecortado) |
+
+**Valoración del usuario (2026-11-27):** prefiere v1a. Aceptable: la letra mejoró bastante y se nota que es una canción, con melodía y género claros. Pero el estilo ya cansa: es la tercera canción seguida con la receta de dream pop o shoegaze y voz hundida. Todavía hay margen de mejora en el flujo.
 
 **Estilo final que mostró Suno** (Suno lo reescribe en cada toma):
 - v1a: Dream pop with warm fuzz guitars, chorus-drenched clean guitar, analog synth pads, and a slow drum machine; 92 BPM, unhurried pulse; tape-saturated small-room mix, vocal low in the mix; soft, breathy low male vocal, close-mic'd one-take, call-and-response backing voices and doubled hooks
