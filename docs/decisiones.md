@@ -4,11 +4,12 @@ Registro vivo. Lo más reciente, arriba.
 
 ## Pendientes (próximos pasos)
 
-1. **Generar Quiet Now y No One's Fault en Suno** (checklists en sus `notas.md`). Prueban el flujo actualizado: una semilla, sentimiento directo en el estribillo, estructura corta y Variety y Personalize por defecto. Quiet Now repite la receta sonora de Lane Ropes; No One's Fault cambia solo la voz (femenina). Copiar en `notas.md` el estilo final que muestre Suno.
-2. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
-3. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
-4. **Verificar el largo máximo de estilo y letra** en v6-mini y corregir `docs/workflows/guia-suno.md` si difiere (los 200 y 3000 caracteres son estimaciones). El estilo de 星の時差 tiene unos 220: ver si Suno lo corta.
-5. **Textos de la web en inglés:** la interfaz está en inglés, pero las notas de cada canción (tema, decisiones, valoraciones) se muestran en español. Si la web se publica, decidir si cada paquete lleva un resumen corto en inglés.
+1. **Valorar Quiet Now de oído** (v1a y v1b generadas; lista en su `notas.md`). v1a respeta la voz hundida; v1b la saca al frente con fraseo entrecortado: decir cuál funciona mejor y si la letra se entiende.
+2. **Generar No One's Fault en Suno** (lista en su `notas.md`). Solo cambia la voz (femenina) respecto a la receta. Copiar en `notas.md` el estilo final que muestre Suno.
+3. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
+4. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
+5. **Verificar el largo máximo de estilo y letra** en v6-mini y corregir `docs/workflows/guia-suno.md` si difiere (los 200 y 3000 caracteres son estimaciones). El estilo de 星の時差 tiene unos 220: ver si Suno lo corta.
+6. **Textos de la web en inglés:** la interfaz está en inglés, pero las notas de cada canción (tema, decisiones, valoraciones) se muestran en español. Si la web se publica, decidir si cada paquete lleva un resumen corto en inglés.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
 
