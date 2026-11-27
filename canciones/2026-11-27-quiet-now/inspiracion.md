@@ -18,7 +18,7 @@
 - Estructura corta: una estrofa de 3 versos y el estribillo hacia los 0:30.
 
 ## Tema y ángulo
-- **Una sola semilla:** el usuario sobrepensaba y ya casi no lo hace.
+- **Una sola semilla:** alguien que sobrepensaba y ya casi no lo hace.
 - **Tres ángulos considerados:**
   1. **Alivio, con la extrañeza del silencio nuevo.** **Elegido.**
   2. Orgullo de haberlo superado: descartado, sonaría a autoayuda.

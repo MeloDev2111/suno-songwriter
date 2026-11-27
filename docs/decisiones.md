@@ -4,14 +4,19 @@ Registro vivo. Lo más reciente, arriba.
 
 ## Pendientes (próximos pasos)
 
-1. **Valorar No One's Fault de oído** (v1a y v1b generadas; lista en su `notas.md`). Es el primer cambio de género tras la receta de dream pop y la primera voz femenina con las reglas nuevas de letra. v1a va medio hablada; v1b lleva coros y gritos en grupo en el estribillo.
+1. **Generar Call It Even en Suno** (soul de los 70; lista en su `notas.md`). Prueba a la vez un género nuevo, la voz al frente y la letra en inglés coloquial. Copiar en `notas.md` el estilo final que muestre Suno.
 2. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
 3. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
 4. **Verificar el largo máximo de estilo y letra** en v6-mini y corregir `docs/workflows/guia-suno.md` si difiere (los 200 y 3000 caracteres son estimaciones). El estilo de 星の時差 tiene unos 220: ver si Suno lo corta.
-5. **Cambiar de género en la próxima canción nueva:** la receta de dream pop o shoegaze con voz hundida ya cansa (Pink Now, Lane Ropes, Quiet Now). Mantener lo que funcionó en la letra (una sola semilla, mostrar y decir en equilibrio) y probarlo en otro estilo.
-6. **Textos de la web en inglés:** la interfaz está en inglés, pero las notas de cada canción (tema, decisiones, valoraciones) se muestran en español. Si la web se publica, decidir si cada paquete lleva un resumen corto en inglés.
+5. **Textos de la web en inglés:** la interfaz está en inglés, pero las notas de cada canción (tema, decisiones, valoraciones) se muestran en español. Si la web se publica, decidir si cada paquete lleva un resumen corto en inglés.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-11-27 · No One's Fault valorada y Call It Even
+
+- **No One's Fault: favorita v1a**; las dos tomas son aceptables y se va en buena dirección. La letra tiene partes demasiado sofisticadas. Nueva sección en `oficio-letra.md`: *Lenguaje de canción, no de poema* (inglés de calle, una idea por verso).
+- **Tempo y duración** respetados en las dos tomas (103 frente a 104 BPM; unos 2:45).
+- **Call It Even:** primera canción tras dejar la receta de dream pop. Soul de los 70, voz masculina al frente con coros góspel, 90 BPM y ~2:50. El tema lo propone la IA (culpa tierna con humor: la deuda que no se paga para no perder el vínculo), con la letra escrita en inglés coloquial.
 
 ## 2026-11-27 · Quiet Now valorada
 

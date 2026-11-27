@@ -58,6 +58,12 @@ Corrección del 2026-11-27: al aplicar «mostrar, no contar», las letras se lle
 - **Nada críptico:** un verso que solo entiende quien conoce la escena («cuento las puertas», «por si vuelvo a ser yo») se cambia por uno que se entienda solo.
 - **Prueba:** leer solo el estribillo, sin las estrofas. ¿Se entiende qué siente la persona?
 
+## Lenguaje de canción, no de poema
+Valoración de No One's Fault (2026-11-27): partes de la letra sonaban demasiado sofisticadas. Una canción, y más en inglés, se canta con el idioma de la calle:
+- **Frases que la gente dice tal cual** (*don't make it weird*, *call it even*), con contracciones y giros coloquiales del género (*ain't* en el soul).
+- **Una idea por verso**, sin oraciones subordinadas largas ni palabras de diccionario.
+- **Prueba:** ¿lo diría alguien en voz alta, en una conversación? Si suena a texto escrito, se simplifica.
+
 ## Técnicas de oficio profesional
 Fuentes: Pat Pattison (*Writing Better Lyrics*, vía Sound On Sound y Berklee) y Jeff Tweedy (*How to Write One Song*, vía Rolling Stone).
 - **Escribir sobre un objeto con siete sentidos (*object writing*):** los cinco de siempre, más el cuerpo por dentro (pulso, estómago) y el movimiento y el equilibrio. Se hace un borrador así antes de la letra y se rescatan las imágenes.
@@ -104,4 +110,5 @@ Usar al menos tres a propósito en cada letra y decir cuáles al presentar el bo
 - [ ] Verbos de acción. La estrofa y el estribillo tienen temperatura distinta.
 - [ ] Las sílabas tónicas caen en los tiempos fuertes y las notas largas van en vocales abiertas. En japonés, contar las moras por frase.
 - [ ] Shoegaze: si solo se entendieran tres palabras, ¿sostendrían la canción?
+- [ ] Cada verso se podría decir en una conversación: nada de lenguaje literario.
 - [ ] Al presentar: una línea por sección con qué dice y qué recurso usa.

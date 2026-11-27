@@ -4,8 +4,10 @@ Registro de lo que pasó en Suno. Los audios descargados van en `audio/`.
 
 | Fecha | Archivo en audio/ | Modelo de Suno | Cambios respecto a suno.md | ¿Qué tal? |
 |---|---|---|---|---|
-| 2026-11-27 | v1a.mp3 | v6-mini (gratis) | — | pendiente de escuchar; voz seca al frente, medio hablada |
-| 2026-11-27 | v1b.mp3 | v6-mini (gratis) | — | pendiente de escuchar; coros de respuesta y gritos en grupo en el estribillo |
+| 2026-11-27 | v1a.mp3 | v6-mini (gratis) | — | **la favorita**: aceptable |
+| 2026-11-27 | v1b.mp3 | v6-mini (gratis) | — | aceptable, por detrás de v1a |
+
+**Valoración del usuario (2026-11-27):** prefiere v1a; las dos son aceptables y se va en buena dirección. La letra tiene partes demasiado complejas para una canción: lenguaje muy sofisticado. En inglés, una canción pide un idioma más de calle, frases comunes y una idea por verso.
 
 **Estilo final que mostró Suno** (Suno lo reescribe en cada toma):
 - v1a: Indie pop, small-room tape saturation and a close-mic'd, dry one-take vocal up front; fingerpicked acoustic guitar, warm clean electric guitar, soft brushed drums and round bass; 104 BPM easy pulse; soft female warm-midrange half-spoken talk-sing
