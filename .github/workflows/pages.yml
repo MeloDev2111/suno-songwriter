@@ -26,7 +26,7 @@ jobs:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0 # build_web.py orders same-day songs by their first commit
-      - uses: astral-sh/setup-uv@v10
+      - uses: astral-sh/setup-uv@v10.4.0
       - name: Build the site
         run: uv run herramientas/build_web.py --out _site
       - uses: actions/configure-pages@v6
