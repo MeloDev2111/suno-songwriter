@@ -65,7 +65,7 @@ Lo aprendido canción a canción (detalle en el `notas.md` de cada una).
   - probar `warm mix` o `natural vocals`.
 - **Las baladas a tempo medio** (星の時差) salieron más naturales.
 - **Lo lento, corto y con pocas capas funciona.** Vuelta entera (bolero, 76 BPM, 6 instrumentos, `warm natural mix`): v6-mini respetó el tempo y el estilo gustó mucho. Casualidad, con más ingredientes (época, dúo, órgano, trémolo, reverberación), salió acelerada (112 frente a 80) y solo «pasable».
-- **Entre pisos (dance-punk / post-punk con voz inexpresiva y medio hablada, en español) salió «lamentable»** según el usuario (2026-11-26):
+- **Entre pisos (dance-punk / post-punk con voz inexpresiva y medio hablada, en español) salió «lamentable»** según el usuario (2026-11-26; la canción se retiró del repo el 2026-11-28, la lección queda):
   - **Ese estilo está gastado.** Un creador de TikTok lo popularizó con canciones hechas con IA y todas suenan igual. Evitarlo.
   - **En español el usuario nota mucho más la IA**, tanto en la voz como en la letra: ahí ve enseguida los versos sin sentido. Si lo que importa es que no se note la IA, mejor japonés o inglés. Según la comunidad, el inglés es el idioma que Suno canta con más naturalidad.
   - Se recomendaron opciones (Weirdness, Style influence) que el plan gratis no deja tocar. De ahí la sección *Opciones que se pueden tocar*.
