@@ -21,8 +21,8 @@ Dirección vigente de `web/`. Leer antes de tocar la interfaz.
 - Los iconos son SVG propios con un mismo trazo; nada de emojis ni glifos Unicode como iconos.
 - Las superficies propias del navegador (selección, cursor, barras de desplazamiento y foco) se tiñen con la paleta.
 - Al cambiar idioma, toma o filtro solo se actualiza lo que cambia; la página no se vuelve a pintar entera.
-- **Canción:** primero la letra, el input de Suno y las referencias. El resto va plegado en *Behind the song*.
-- Interfaz en inglés; las notas de los paquetes se muestran en español, marcadas como tal.
+- **Canción:** primero la letra, el input de Suno y las referencias. *Behind the song*, plegado, solo muestra las medidas de cada toma.
+- Todo en inglés. Las notas de los paquetes (tema, decisiones, lecciones, nota de la letra) no se publican, así no hay que traducirlas.
 - **Las valoraciones del usuario no salen en la web:** `build_web.py` no exporta la *Valoración del usuario* ni la columna *¿Qué tal?* de `notas.md` (2026-11-28).
 - **Recomendadas:** bloque *Start with these* arriba del inicio, con las canciones que llevan `- **Recomendada:** N · toma` en `inspiracion.md`, en ese orden. Cada tarjeta suena con esa toma. El bloque se aparta mientras se filtra o se busca.
 

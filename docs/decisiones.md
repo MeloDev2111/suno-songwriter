@@ -4,12 +4,23 @@ Registro vivo. Lo más reciente, arriba.
 
 ## Pendientes (próximos pasos)
 
+0. **Generar Always Good en Suno** (trip-hop, voz femenina grave dentro de la mezcla) y valorarla. Qué escuchar, en su `notas.md`.
 1. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
 2. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
-3. **Verificar el largo máximo de estilo y letra** en v6-mini y corregir `docs/workflows/guia-suno.md` si difiere (los 200 y 3000 caracteres son estimaciones). El estilo de 星の時差 tiene unos 220: ver si Suno lo corta.
-4. **Textos de la web en inglés:** la interfaz está en inglés, pero las notas de cada canción (tema, decisiones, valoraciones) se muestran en español. Si la web se publica, decidir si cada paquete lleva un resumen corto en inglés.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-11-28 · Always Good
+
+- **Propuesta libre de la IA**, a pedido del usuario: trip-hop en inglés sobre la persona fuerte a la que nadie le pregunta cómo está. Es un género nuevo en el proyecto, que cumple casi de serie la receta (lento, menor, cálido, voz hundida), y la primera voz femenina en inglés.
+- **Receta vigente** al inicio de `guia-suno.md`: las lecciones de las generaciones, resumidas en nueve puntos para revisar antes de entregar el paquete.
+- **Las semillas del usuario son ideas, no vivencias suyas:** en el repo y en la web no se presentan como sentimientos propios (`oficio-letra.md`).
+- **Pink Now, revalorada:** la letra se entiende y funciona; al principio no se entendió por el inglés. Sigue siendo la mejor del proyecto, aunque la letra es mejorable.
+
+## 2026-11-28 · La web sin notas en español; topes de largo
+
+- **La web ya no muestra las notas de los paquetes** (tema, decisiones, lecciones, nota de la letra, lo que se tomó de cada referencia): estaban en español en una interfaz en inglés, y traducirlas no compensa. *Behind the song* queda solo con las medidas de cada toma. Los paquetes no cambian.
+- **Topes de largo:** estilo de 300 caracteres como máximo y letra de 3000 como máximo. El límite real de v6-mini sigue sin verificar, pero queda muy lejos: ninguna canción pasa de 289 en el estilo ni de unos 1700 en la letra.
 
 ## 2026-11-28 · Recomendadas y valoraciones fuera de la web
 

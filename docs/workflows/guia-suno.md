@@ -2,6 +2,18 @@
 
 Reglas prácticas para `suno.md`. Los límites de Suno cambian entre versiones y planes: **verifícalos en la web** y actualiza esta guía si difieren.
 
+## Receta vigente (revisar antes de entregar el paquete)
+Lo que han dejado las 16 canciones hasta el 2026-11-28, resumido. El detalle y el porqué, en *Lecciones de las generaciones*.
+- [ ] **Género poco gastado** por la música hecha con IA (no dance-punk de voz hablada).
+- [ ] **El ánimo y `minor key` (si va en menor) al principio del estilo**, nunca en medio. Sin *bright*.
+- [ ] **Género enérgico: pedir unos 10 BPM menos** de lo que se quiere (v6-mini acelera) y una sola palabra de intensidad.
+- [ ] **La voz dentro de la mezcla y en registro medio**, no expuesta al frente ni subiendo a notas altas.
+- [ ] **Instrumentos cálidos** si se quiere menos brillo (pads, guitarra limpia, fuzz suave, piano eléctrico): los adjetivos de mezcla no bastan.
+- [ ] **Idioma:** inglés o japonés por defecto. En español la IA se nota más; si va en español, voz media y producción oscura.
+- [ ] **Estructura corta:** estribillo antes de 0:40, dos estrofas como máximo, 2:30–3:00 (2:30–2:45 si es enérgica).
+- [ ] **Estilo de 300 caracteres como máximo**, sin nada en negativo; letra de 3000 como máximo.
+- [ ] **Opciones del plan gratis por defecto** (Variety y Personalize sin tocar).
+
 ## Título
 Corto (1–5 palabras) y en el idioma de la letra, salvo que se decida otra cosa.
 
@@ -10,7 +22,7 @@ Corto (1–5 palabras) y en el idioma de la letra, salvo que se decida otra cosa
 - Orden sugerido: `género + subgénero, ánimo, instrumentos clave, tempo, voz, producción/época`.
   - Ejemplo: `melancholic city pop, 80s Japanese, warm electric piano, slap bass, 105 BPM, soft female vocals, glossy analog production`.
 - En inglés: Suno lo interpreta mejor, aunque la letra sea en otro idioma.
-- Breve aunque el campo admita más: unos 200–300 caracteres. Según fuentes no oficiales, v6 admite 1000 en el estilo y 5000 en la letra (HookGenius, 2026-11). Un estilo corto y concreto sale menos «promedio».
+- **Máximo 300 caracteres.** Según fuentes no oficiales, v6 admite 1000 en el estilo y 5000 en la letra (HookGenius, 2026-11); el límite exacto de v6-mini no está verificado, pero con 300 y 3000 hay margen de sobra (las 16 canciones hasta el 2026-11-28: estilos de 190–289, letras por debajo de 1700). Un estilo corto y concreto sale menos «promedio».
 - **Describe la grabación, en positivo:** cómo y dónde se grabó (`close-mic'd vocal`, `small room`, `tape-saturated`, `one-take performance`) en vez de pedir que «suene real». **Nada en negativo dentro del estilo**: con `no autotune`, Suno se queda con *autotune* y pierde el *no*. Lo negativo va en Exclude Styles, solo si el plan lo muestra.
 - 1–2 géneros como mucho, con un instrumento o textura concreta.
 - Si importa el idioma del canto, inclúyelo: `Japanese vocals`, `Spanish lyrics`, `Brazilian Portuguese vocals`.
@@ -22,7 +34,7 @@ Antes de escribirla, `oficio-letra.md` (cómo escribir). Esta sección trata de 
 - Se pueden poner indicaciones breves en la etiqueta: `[Chorus - powerful]`, `[Verse 2 - whispered]`. Con moderación.
 - Paréntesis para coros o ecos: `(oh-oh)`.
 - Versos de largo parecido dentro de cada sección ayudan a que la melodía sea estable.
-- Objetivo: menos de 3000 caracteres de letra.
+- **Máximo 3000 caracteres de letra** (con la duración objetivo, una letra suele quedarse en 1000–1700).
 - **Japonés:** escribir normal (kanji + kana). Si Suno lee mal un kanji, poner esa palabra en hiragana en `suno.md` (la versión con kanji queda en `traducciones.md`).
 - **Pronunciación (sobre todo en el plan gratis, que da menos intentos):**
   - De entrada, en hiragana los kanji con varias lecturas posibles (何, 端, 方...) y los números.

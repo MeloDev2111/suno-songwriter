@@ -41,7 +41,6 @@ AUDIO_EXT = {".mp3", ".wav", ".m4a", ".ogg", ".flac"}
 NUL = b"\x00"
 LANGUAGES = {"japonés": "ja", "español": "es", "inglés": "en", "portugués": "pt"}
 MODES = {"referencias": "references", "charla": "conversation", "importada": "imported"}
-ABOUT_SECTIONS = ("Tema y ángulo", "Rasgos de estilo identificados", "Decisiones", "Después")
 
 
 # ---------- Markdown ----------
@@ -181,7 +180,6 @@ def parse_references(md: str) -> list[dict]:
         refs.append({
             "name": name,
             "url": link.group(1) if link else "",
-            "role": inline(cells[-1]) if len(cells) > 2 else "",
         })
     return refs
 
@@ -363,12 +361,9 @@ def load_song(folder: Path) -> dict:
             **info.get(f.name, {"model": ""}),
         })
 
-    insp = sections(inspiration)
     suno_sections = sections(suno)
     mode_raw = field(inspiration, "Modo")
     mode = next((v for k, v in MODES.items() if mode_raw.lower().startswith(k)), "conversation")
-    note_sections = sections(notes)
-    lessons = "".join(to_html(body) for h, body in note_sections.items() if h.startswith("Lecciones"))
     # subtitle: the English title, or the Spanish one when the song is already in English
     subtitle = parts[1] if tr["language"] == "en" and len(parts) > 1 else (parts[-1] if len(parts) > 1 else "")
     rank, pick = recommended(inspiration, takes)
@@ -389,11 +384,8 @@ def load_song(folder: Path) -> dict:
         "options": parse_options(suno_sections.get("Opciones avanzadas", "")),
         "pro_options": parse_options(suno_sections.get("Si tienes Pro (opcional)", "")),
         "suno_lyrics": lyrics,
-        "lyrics_note": tr["note"],
         "sections": tr["sections"],
-        "about": [{"title": h, "html": to_html(insp[h])} for h in ABOUT_SECTIONS if insp.get(h)],
         "references": parse_references(inspiration),
-        "lessons": lessons,
         "takes": takes,
         "colors": palette(*cover_colour(WEB / cover)) if (cover := next((t["cover"] for t in takes if t["cover"]), "")) else None,
     }

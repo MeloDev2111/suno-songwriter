@@ -16,7 +16,6 @@ const clock = (t) => (isFinite(t) && t >= 0 ? `${Math.floor(t / 60)}:${String(Ma
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const longDate = (d) => `${MONTHS[+d.slice(5, 7) - 1]} ${+d.slice(8, 10)}, ${d.slice(0, 4)}`;
 const LANG_NAME = { ja: "Japanese", es: "Spanish", en: "English", pt: "Portuguese", xx: "Other" };
-const ABOUT_TITLE = { "Tema y ángulo": "Theme and angle", "Rasgos de estilo identificados": "The sound we aimed for", "Decisiones": "Decisions", "Después": "Afterwards" };
 const SCRIPT_NAME = { Original: "日本語", Hiragana: "ひらがな", Romaji: "Romaji" };
 const TRANSLATION_KEYS = { English: "en", "Español": "es" };
 const OPTION_NAME = { "vocal gender": "Vocals", "duración": "Length", "duration": "Length" };
@@ -439,10 +438,11 @@ function renderSong(song) {
           : `<span>${esc(r.name)}</span>`}</li>`).join("")}</ul>
       </section>` : ""}
 
+      ${song.takes.some((t) => t.analysis) ? `
       <details class="behind">
-        <summary>${ICON.plus}<span>Behind the song</span><small>in Spanish</small></summary>
-        <div class="behind-body" lang="es">${behindHtml(song)}</div>
-      </details>
+        <summary>${ICON.plus}<span>Behind the song</span></summary>
+        <div class="behind-body">${behindHtml(song)}</div>
+      </details>` : ""}
     </div>
 
     <section class="lyrics" aria-label="Lyrics">
@@ -500,14 +500,10 @@ function refreshLyrics(song) {
 function behindHtml(song) {
   const withAnalysis = song.takes.filter((t) => t.analysis);
   const parts = [];
-  for (const s of song.about.filter((a) => a.title !== "Rasgos de estilo identificados")) parts.push(`<div class="b-item prose"><h3 lang="en">${esc(ABOUT_TITLE[s.title] || s.title)}</h3>${s.html}</div>`);
   if (withAnalysis.length) parts.push(`<div class="b-item"><h3 lang="en">Measured in each take</h3>
     <table lang="en"><thead><tr><th>Take</th><th>Model</th><th>Length</th><th>Tempo</th><th>Key</th><th>Brightness</th></tr></thead><tbody>
     ${withAnalysis.map((t) => { const a = t.analysis; return `<tr><td>${esc(takeLabel(t))}</td><td>${esc(takeModel(t).name)}</td><td class="num">${clock(a.duration)}</td><td class="num">${a.bpm} BPM</td><td>${keyName(a)}</td><td class="num">${a.brightness_hz} Hz</td></tr>`; }).join("")}
     </tbody></table><p class="fine" lang="en">Estimated by analizar_audio.py. Tempo can read as half or double.</p></div>`);
-  if (song.references.some((r) => r.role)) parts.push(`<div class="b-item"><h3 lang="en">What we took from each reference</h3><ul>${song.references.filter((r) => r.role).map((r) => `<li><strong>${esc(r.name)}</strong>: ${r.role}</li>`).join("")}</ul></div>`);
-  if (song.lessons) parts.push(`<div class="b-item prose"><h3 lang="en">Lessons</h3>${song.lessons}</div>`);
-  if (song.lyrics_note) parts.push(`<div class="b-item prose"><h3 lang="en">About the lyrics</h3>${song.lyrics_note}</div>`);
   return parts.join("");
 }
 
