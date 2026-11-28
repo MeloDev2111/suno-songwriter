@@ -5,6 +5,7 @@
 - **Modo:** charla (tema libre)
 - **Género:** shoegaze
 - **Fecha:** 2026-11-26
+- **Recomendada:** 1 · v1a
 
 ## Referencias
 | Canción · artista (año; créditos) | Fuente | Qué se pudo recuperar | Papel y qué tomamos |

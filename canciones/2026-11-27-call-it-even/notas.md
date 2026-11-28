@@ -7,7 +7,7 @@ Registro de lo que pasó en Suno. Los audios descargados van en `audio/`.
 | 2026-11-27 | v1a.mp3 | v6-mini (gratis) | — | el estilo, bien; el tema, fallido |
 | 2026-11-27 | v1b.mp3 | v6-mini (gratis) | — | el estilo, bien; el tema, fallido |
 
-**Valoración del usuario (2026-11-28):** le gustó experimentar con otro estilo, pero el tema y la letra no funcionan: «¿quién hace una canción sobre *todavía te debo*?». Una canción sin sentido. No eligió toma favorita.
+**Valoración del usuario (2026-11-28):** le gustó experimentar con otro estilo, pero el tema y la letra no funcionan: una deuda pendiente no le pareció un tema de canción, y el conjunto no tiene sentido. No eligió toma favorita.
 
 **Diagnóstico de la IA:** el tema salió de un juego de palabras (*call it even*) y no de un sentimiento. Lo que se oye es una anécdota de dinero; el sentimiento de fondo (miedo a perder a alguien) queda enterrado debajo y casi nadie lo reconoce como suyo. Pasó la prueba del tema en el papel, pero solo porque era ingenioso. Además, la IA eligió el tema sola, sin preguntar por una semilla real ni dejar que el usuario eligiera entre los tres.
 

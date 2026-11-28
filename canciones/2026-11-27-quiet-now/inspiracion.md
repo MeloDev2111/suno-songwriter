@@ -5,6 +5,7 @@
 - **Modo:** charla, con una semilla del banco de ideas (`docs/ideas.md`: «Ya no sobrepienso»)
 - **Género:** dream pop
 - **Fecha:** 2026-11-27
+- **Recomendada:** 2 · v1a
 
 ## Referencias
 | Canción · artista (año; créditos) | Fuente | Qué se pudo recuperar | Papel y qué tomamos |

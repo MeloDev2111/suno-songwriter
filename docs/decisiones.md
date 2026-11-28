@@ -11,9 +11,14 @@ Registro vivo. Lo más reciente, arriba.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
 
+## 2026-11-28 · Recomendadas y valoraciones fuera de la web
+
+- **Recomendadas en el inicio:** 1. Pink Now (elegida por el usuario), 2. Quiet Now (elegida por la IA: la letra más lograda según `oficio-letra.md`, tempo exacto y la voz menos expuesta) y 3. Pinch Me (v1a). Se marcan con un campo en `inspiracion.md`.
+- **Las valoraciones del usuario ya no se muestran en la web** ni se exportan a `data.js`, y en el repo se escriben parafraseadas, sin citas literales. Se reescribieron las que había.
+
 ## 2026-11-28 · Esta noche no valorada
 
-- **Solo se guarda v1b**: v1a se descartó porque la voz se notaba mucho a IA. v1b, «no tan bien como esperaba»: también se nota, aunque menos.
+- **Solo se guarda v1b**: v1a se descartó porque la voz se notaba mucho a IA. v1b quedó por debajo de lo esperado: también se nota, aunque menos.
 - **Hipótesis:** voz femenina al frente, en español y subiendo a notas altas, con la mezcla más brillante en mucho tiempo (3013 Hz). Lección en `guia-suno.md`.
 - **Pinch Me: favorita v1a.**
 - Entre pisos se queda en el historial de git; solo se retira de la web y del repo actual.
@@ -39,7 +44,7 @@ Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
 
 ## 2026-11-28 · Call It Even valorada; el tema lo valida el usuario
 
-- **Call It Even:** el cambio de estilo gustó; el tema y la letra, no («una canción sin sentido»). Las dos tomas respetan tempo y duración.
+- **Call It Even:** el cambio de estilo gustó; el tema y la letra, no: el conjunto no tenía sentido. Las dos tomas respetan tempo y duración.
 - **Causa:** el tema salió de un juego de palabras y no de un sentimiento reconocible. Era una anécdota (una deuda que no se paga) con la emoción enterrada debajo.
 - **Reglas nuevas en `oficio-letra.md`:** *el sentimiento primero* (si el tema se resume como una situación curiosa o un juego de palabras, se descarta) y **el usuario elige el tema** entre los tres antes de escribir. Es un paso de una línea y evita escribir y generar una canción entera sobre una idea que no le dice nada.
 - **Web:** volumen por defecto al 60 % (las tomas de Suno vienen muy fuertes). El orden de las canciones se comprobó: es el mismo en local y en Pages.
@@ -121,7 +126,7 @@ Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
 
 ## 2026-11-27 · Cierre de sesión: lo aprendido
 
-- **避雷針 generada: «ok, aceptable», algo mejor que las anteriores.** Clavó el tempo (152) y el modo menor por primera vez en una canción de anime: el ánimo y el modo iban al principio del estilo. Salió más brillante que la referencia: el brillo lo ponen los instrumentos, no las palabras de mezcla.
+- **避雷針 generada: aceptable, algo mejor que las anteriores.** Clavó el tempo (152) y el modo menor por primera vez en una canción de anime: el ánimo y el modo iban al principio del estilo. Salió más brillante que la referencia: el brillo lo ponen los instrumentos, no las palabras de mezcla.
 - **El cuello de botella es la letra** (valoración del usuario). La IA añade un diagnóstico propio: todas las letras del proyecto repiten la misma plantilla (escena, objeto que vuelve, giro en el puente, estribillo con una palabra cambiada, final circular).
 - **`oficio-letra.md` ampliada** con investigación sobre el oficio: el ancla antes de escribir, elegir entre un momento y una historia, técnicas de Pattison y Tweedy, señales de letra hecha por IA con su vocabulario vetado, y notas para el shoegaze.
 - **Pro frente a gratis:** v6 ayudaría con el tempo y la tonalidad, pero no resuelve que suene a IA (la muestra de ノイズ con v6 también se notó). Se sigue con el plan gratis.
@@ -134,7 +139,7 @@ Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
 
 ## 2026-11-27 · 乗り遅れろ y lecciones de Entre pisos
 
-- **Entre pisos salió «lamentable»:** se nota la IA, la letra en español tiene versos sin sentido y el dance-punk inexpresivo está gastado (un creador de TikTok lo popularizó). Lecciones en `guia-suno.md` y `oficio-letra.md`; la plantilla de `suno.md` ya solo trae las opciones que el plan gratis deja tocar (voz y duración).
+- **Entre pisos salió muy mal:** se nota la IA, la letra en español tiene versos sin sentido y el dance-punk inexpresivo está gastado (un creador de TikTok lo popularizó). Lecciones en `guia-suno.md` y `oficio-letra.md`; la plantilla de `suno.md` ya solo trae las opciones que el plan gratis deja tocar (voz y duración).
 - **Pink Now** (shoegaze en inglés) generada: gustó y es la que menos se nota «a IA». Entre pisos no gustó, aunque clavó el tempo y salió oscura: lo que falló fue el género, el idioma y la letra, no lo que se mide.
 - **乗り遅れろ:** rock de opening de anime en japonés, con daze (base) y Brand-new World (rasgo). Trata de perder el último tren a propósito. Tempo pedido 168 BPM (daze va a ~198), para compensar que v6-mini acelera y lo rápido suena más «a IA». Generada: «aceptable». Respetó el tempo (172), pero salió en mayor y brillante; ideas para iterar en su `notas.md`.
 - **Letras:** Uta-Net pidió una verificación de Cloudflare desde Chrome, y no se pasa. Moegirl (zh.moegirl.org.cn) se lee con curl y trae la letra original, salvo en algunas páginas que solo dan la traducción.

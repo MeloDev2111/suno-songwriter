@@ -9,7 +9,7 @@ Registro de lo que pasó en Suno. Los audios descargados van en `audio/`.
 
 **Valoración del usuario (2026-11-27):**
 - **Melodía y canto:** mejoran mucho y suenan más naturales.
-- **Letra:** bastante mejor que antes, pero todavía con «cosas medio raras». La causa principal fue el tema: se mezclaron dos semillas distintas (apego evitativo o soledad entre la gente, y el sobrepensar) cuando bastaba una. Además, la letra le pareció demasiado contextual, con muchas situaciones concretas.
+- **Letra:** bastante mejor que antes, pero todavía con versos que suenan raros. La causa principal fue el tema: se mezclaron dos semillas distintas (apego evitativo o soledad entre la gente, y el sobrepensar) cuando bastaba una. Además, la letra le pareció demasiado contextual, con muchas situaciones concretas.
 - **Tomas:** en otras se cantaba mal en algunos tramos; se guardaron las dos más aceptables.
 
 **Estilo final que mostró Suno** (con Variety, Suno reescribe el estilo en cada toma):

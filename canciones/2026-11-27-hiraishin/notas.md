@@ -4,7 +4,7 @@ Registro de lo que pasó en Suno. Los audios descargados van en `audio/`.
 
 | Fecha | Archivo en audio/ | Modelo de Suno | Cambios respecto a suno.md | ¿Qué tal? |
 |---|---|---|---|---|
-| 2026-11-27 | v1a.mp3 | v6-mini (gratis) | — | «ok, aceptable»: algo mejor que las anteriores; el margen está sobre todo en la letra |
+| 2026-11-27 | v1a.mp3 | v6-mini (gratis) | — | aceptable: algo mejor que las anteriores; el margen está sobre todo en la letra |
 
 **Valoración del usuario (2026-11-27):** ok, aceptable; se mejoró un poco. El mayor margen está en la letra, que pesa en cómo se percibe la canción.
 

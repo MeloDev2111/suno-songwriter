@@ -116,6 +116,11 @@ body.is-playing .mark { animation: spin 3.2s linear infinite; }
 .home-head h1 { font: 780 clamp(30px, 3vw, 42px)/1.02 var(--display); font-stretch: 80%; letter-spacing: 0; max-width: 30ch; text-wrap: balance; }
 .home-head p { grid-column: 1; color: var(--muted); font-size: 18px; }
 .home-head .btn { grid-column: 2; grid-row: 1 / span 2; align-self: end; }
+.picks { margin-bottom: 44px; padding-bottom: 40px; border-bottom: 1px solid var(--line); }
+.picks[hidden] { display: none; }
+.picks h2 { font: 700 20px/1.2 var(--body); letter-spacing: -.01em; margin-bottom: 18px; }
+.picks-row { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; max-width: 1040px; }
+.picks-row .card-title { font-size: 21px; }
 .filters { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin-bottom: 28px; }
 .chips { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .chip { display: inline-flex; align-items: center; gap: 7px; height: 36px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); font-size: 14px; font-weight: 550; transition: color .2s, background .2s, border-color .2s; }
@@ -406,6 +411,10 @@ body[data-view="song"] .view { overflow: hidden; }
   .filters .seg { max-width: 100%; overflow-x: auto; scrollbar-width: none; }
   .count { margin-left: 0; width: 100%; }
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 14px; }
+  .picks { margin-bottom: 28px; padding-bottom: 28px; }
+  .picks-row { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 68%; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 16px; scrollbar-width: none; margin: 0 -16px; padding: 0 16px; }
+  .picks-row .card { scroll-snap-align: start; }
+  .picks-row .card-title { font-size: 18px; }
   .quick { opacity: 1; transform: none; width: 42px; height: 42px; }
   .card-title { font-size: 17px; }
   .song { display: flex; flex-direction: column; height: auto; }

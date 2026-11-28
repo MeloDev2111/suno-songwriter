@@ -268,6 +268,7 @@ function genreGroups() {
 
 function renderHome() {
   const { count, main, rest } = genreGroups();
+  const picks = SONGS.filter((s) => s.recommended && s.takes.length).sort((a, b) => a.recommended - b.recommended);
   view.innerHTML = `
   <section class="home">
     <header class="home-head">
@@ -275,6 +276,10 @@ function renderHome() {
       <p>Lyrics in every language, the takes, and the prompt behind each one.</p>
       <button class="btn primary" id="playall">${ICON.play}<span>Play all</span></button>
     </header>
+    ${picks.length ? `<section class="picks" id="picks" aria-labelledby="picks-title">
+      <h2 id="picks-title">Start with these</h2>
+      <ol class="picks-row">${picks.map((s) => card(s)).join("")}</ol>
+    </section>` : ""}
     <div class="filters">
       <label class="search">
         ${svg('<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>')}
@@ -289,7 +294,7 @@ function renderHome() {
       </div>
       <p class="count" id="count" aria-live="polite"></p>
     </div>
-    <ol class="grid">${SONGS.map(card).join("")}</ol>
+    <ol class="grid">${SONGS.map((s) => card(s)).join("")}</ol>
     <p class="empty" id="empty" hidden>No songs match. <button class="link" id="clear">Clear filters</button></p>
   </section>`;
 
@@ -301,13 +306,13 @@ function renderHome() {
   $$("[data-quickplay]", view).forEach((b) => b.onclick = (e) => {
     e.preventDefault(); e.stopPropagation();
     const s = songBySlug(b.dataset.quickplay);
-    if (player.song === s) toggle(); else load(s);
+    if (player.song === s) toggle(); else load(s, s.pick);
   });
   /* The whole card means "listen to this": open the song and start it. */
   $$(".card-link", view).forEach((a) => a.addEventListener("click", () => {
     const s = songBySlug(a.dataset.card);
     if (!s.takes.length) return;
-    if (player.song !== s) load(s);
+    if (player.song !== s) load(s, s.pick);
     else if (audio.paused) audio.play().catch(() => {});
   }));
   applyFilters();
@@ -328,7 +333,10 @@ function applyFilters() {
     more.value = inRest ? filters.genre : "";
     more.parentElement.classList.toggle("active", inRest);
   }
-  $$(".card", view).forEach((li) => { li.hidden = !visible.some((s) => s.slug === li.dataset.slug); });
+  $$(".grid .card", view).forEach((li) => { li.hidden = !visible.some((s) => s.slug === li.dataset.slug); });
+  /* The picks are a way in, not a search result: they step aside while filtering. */
+  const picks = $("#picks", view);
+  if (picks) picks.hidden = filters.genre !== "all" || q !== "";
   $("#count", view).textContent = visible.length === SONGS.length ? `${SONGS.length} songs` : `${visible.length} of ${SONGS.length}`;
   $("#empty", view).hidden = visible.length > 0;
 }
@@ -338,7 +346,7 @@ function card(s) {
   return `<li class="card" data-slug="${esc(s.slug)}" style="--c-ac:${s.colors.accent}">
     <a href="#/song/${esc(s.slug)}" class="card-link" data-card="${esc(s.slug)}">
       <span class="card-art">
-        ${cover(s, s.takes[0])}
+        ${cover(s, s.takes[s.pick])}
         ${has ? `<button class="quick" data-quickplay="${esc(s.slug)}" aria-label="Play ${esc(s.title)}">${ICON.play}<span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button>`
               : `<span class="badge">In the studio</span>`}
       </span>
@@ -492,7 +500,6 @@ function refreshLyrics(song) {
 function behindHtml(song) {
   const withAnalysis = song.takes.filter((t) => t.analysis);
   const parts = [];
-  if (song.verdict) parts.push(`<div class="b-item"><h3>Listener verdict</h3><blockquote>${song.verdict}</blockquote></div>`);
   for (const s of song.about.filter((a) => a.title !== "Rasgos de estilo identificados")) parts.push(`<div class="b-item prose"><h3 lang="en">${esc(ABOUT_TITLE[s.title] || s.title)}</h3>${s.html}</div>`);
   if (withAnalysis.length) parts.push(`<div class="b-item"><h3 lang="en">Measured in each take</h3>
     <table lang="en"><thead><tr><th>Take</th><th>Model</th><th>Length</th><th>Tempo</th><th>Key</th><th>Brightness</th></tr></thead><tbody>

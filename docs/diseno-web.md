@@ -23,6 +23,8 @@ Dirección vigente de `web/`. Leer antes de tocar la interfaz.
 - Al cambiar idioma, toma o filtro solo se actualiza lo que cambia; la página no se vuelve a pintar entera.
 - **Canción:** primero la letra, el input de Suno y las referencias. El resto va plegado en *Behind the song*.
 - Interfaz en inglés; las notas de los paquetes se muestran en español, marcadas como tal.
+- **Las valoraciones del usuario no salen en la web:** `build_web.py` no exporta la *Valoración del usuario* ni la columna *¿Qué tal?* de `notas.md` (2026-11-28).
+- **Recomendadas:** bloque *Start with these* arriba del inicio, con las canciones que llevan `- **Recomendada:** N · toma` en `inspiracion.md`, en ese orden. Cada tarjeta suena con esa toma. El bloque se aparta mientras se filtra o se busca.
 
 ## Imagen para redes
 

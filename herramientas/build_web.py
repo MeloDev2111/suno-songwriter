@@ -197,16 +197,18 @@ def takes_info(md: str) -> dict[str, dict]:
         cells = [c.strip() for c in row.strip().strip("|").split("|")]
         for i, c in enumerate(cells):
             if Path(c).suffix.lower() in AUDIO_EXT:
-                info[c] = {
-                    "model": cells[i + 1] if i + 1 < len(cells) else "",
-                    "note": inline(cells[-1]) if len(cells) > i + 2 else "",
-                }
+                # only the model: the last column is the listener's verdict, which stays out of the site
+                info[c] = {"model": cells[i + 1] if i + 1 < len(cells) else ""}
     return info
 
 
-def verdict(md: str) -> str:
-    m = re.search(r"^\*\*Valoración del usuario[^*]*\*\*\s*(.+)$", md, re.M)
-    return inline(m.group(1)) if m else ""
+def recommended(inspiration: str, takes: list[dict]) -> tuple[int, int]:
+    """`- **Recomendada:** 2 · v1a` -> (rank, index of that take). Rank 0 means not recommended."""
+    m = re.match(r"(\d+)(?:\s*·\s*(\S+))?", field(inspiration, "Recomendada"))
+    if not m:
+        return 0, 0
+    names = [t["name"] for t in takes]
+    return int(m.group(1)), names.index(m.group(2)) if m.group(2) in names else 0
 
 
 # ---------- Covers (ID3v2 APIC) ----------
@@ -358,7 +360,7 @@ def load_song(folder: Path) -> dict:
             "src": Path("..", f.relative_to(ROOT)).as_posix(),
             "cover": extract_cover(f, folder.name),
             "analysis": json.loads(analysis.read_text(encoding="utf-8")) if analysis.exists() else None,
-            **info.get(f.name, {"model": "", "note": ""}),
+            **info.get(f.name, {"model": ""}),
         })
 
     insp = sections(inspiration)
@@ -369,8 +371,11 @@ def load_song(folder: Path) -> dict:
     lessons = "".join(to_html(body) for h, body in note_sections.items() if h.startswith("Lecciones"))
     # subtitle: the English title, or the Spanish one when the song is already in English
     subtitle = parts[1] if tr["language"] == "en" and len(parts) > 1 else (parts[-1] if len(parts) > 1 else "")
+    rank, pick = recommended(inspiration, takes)
     return {
         "slug": folder.name,
+        "recommended": rank,
+        "pick": pick,
         "date": folder.name[:10],
         "title": title,
         "subtitle": subtitle,
@@ -388,7 +393,6 @@ def load_song(folder: Path) -> dict:
         "sections": tr["sections"],
         "about": [{"title": h, "html": to_html(insp[h])} for h in ABOUT_SECTIONS if insp.get(h)],
         "references": parse_references(inspiration),
-        "verdict": verdict(notes),
         "lessons": lessons,
         "takes": takes,
         "colors": palette(*cover_colour(WEB / cover)) if (cover := next((t["cover"] for t in takes if t["cover"]), "")) else None,

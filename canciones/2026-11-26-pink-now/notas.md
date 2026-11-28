@@ -4,9 +4,9 @@ Registro de lo que pasó en Suno. Los audios descargados van en `audio/`.
 
 | Fecha | Archivo en audio/ | Modelo de Suno | Cambios respecto a suno.md | ¿Qué tal? |
 |---|---|---|---|---|
-| 2026-11-27 | v1a.mp3 | v6-mini (gratis) | — | «bien, buen trabajo»: se nota mucho menos la IA |
+| 2026-11-27 | v1a.mp3 | v6-mini (gratis) | — | buena: se nota mucho menos la IA |
 
-**Valoración del usuario (2026-11-27):** bien, se nota mucho menos que es IA, y el género es algo nuevo respecto a lo hecho antes. «No es tu mejor trabajo, pero bien.» No se itera por ahora.
+**Valoración del usuario (2026-11-27):** bien, se nota mucho menos que es IA, y el género es algo nuevo respecto a lo hecho antes. Buen resultado, aunque con margen de mejora. No se itera por ahora.
 
 ## Qué escuchar en la primera generación
 - **¿Suena a IA?** Voz (brillo metálico, desafinación) y agudos de las guitarras.

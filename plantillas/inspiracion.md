@@ -5,6 +5,7 @@
 - **Modo:** referencias (nivel A / B) · charla · importada
 - **Género:** {{etiqueta corta en inglés, p. ej. dream pop; la web la usa para filtrar}}
 - **Fecha:** {{AAAA-MM-DD}}
+<!-- Opcional, solo para las recomendadas de la web: puesto y toma que suena, p. ej. «- **Recomendada:** 1 · v1a» -->
 
 ## Referencias
 | Canción · artista (año; créditos) | Fuente | Qué se pudo recuperar | Papel y qué tomamos |

@@ -5,7 +5,7 @@ Registro de lo que pasó en Suno. Los audios descargados van en `audio/`.
 | Fecha | Archivo en audio/ | Modelo de Suno | Cambios respecto a suno.md | ¿Qué tal? |
 |---|---|---|---|---|
 | 2026-11-28 | v1a.mp3 (no guardada) | v6-mini (gratis) | — | descartada: la voz se notaba mucho a IA |
-| 2026-11-28 | v1b.mp3 | v6-mini (gratis) | — | **la que queda**: «no tan bien como esperaba»; la voz también suena a IA, aunque menos |
+| 2026-11-28 | v1b.mp3 | v6-mini (gratis) | — | **la que queda**: por debajo de lo esperado; la voz también suena a IA, aunque menos |
 
 **Valoración del usuario (2026-11-28):** resultado por debajo de lo esperado. En las dos tomas se nota que la voz es IA; en v1b, menos. Lo atribuye a varios factores, entre ellos el estilo.
 
