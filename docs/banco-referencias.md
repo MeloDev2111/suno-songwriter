@@ -57,6 +57,13 @@ Compás de 3, guitarra criolla y cajón.
 |---|---|---|---|---|---|
 | Queriéndote en Silencio · Laura Itandehui (2021) | [Spotify](https://open.spotify.com/track/3YMogh3HoBCEdTsFANmqrL) | Laura Itandehui | — | querer sin saber si te corresponden; sensual y apasionada | — |
 
+## Pop rock latino de los 2000
+Guitarras de acordes potentes con sintetizador y cuerdas, estribillos de himno en tonalidad menor, voz femenina al frente con armonías masculinas, letras directas en español.
+
+| Canción · artista | Link | Créditos | Datos | Qué tiene | Usada en |
+|---|---|---|---|---|---|
+| Kudai (la banda en general: *Vuelo*, 2004; *Sobrevive*, 2006; *Nadha*, 2008) | [Wikipedia](https://en.wikipedia.org/wiki/Kudai) | — | — (sin audio ni BPM verificado) | voz femenina con armonías masculinas, estrofa contenida y estribillo de himno, imperativos y un «tú» | Esta noche no (base) |
+
 ## Sin clasificar
 Referencias que gustaron pero de las que no se encontró información; pendientes de que el usuario describa cómo suenan.
 

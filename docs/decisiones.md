@@ -5,12 +5,19 @@ Registro vivo. Lo más reciente, arriba.
 ## Pendientes (próximos pasos)
 
 1. **Generar Pinch Me en Suno** (emo punk psicodélico; lista en su `notas.md`). Es el primer tema elegido por el usuario con la regla nueva. Copiar en `notas.md` el estilo final que muestre Suno.
-2. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
-3. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
-4. **Verificar el largo máximo de estilo y letra** en v6-mini y corregir `docs/workflows/guia-suno.md` si difiere (los 200 y 3000 caracteres son estimaciones). El estilo de 星の時差 tiene unos 220: ver si Suno lo corta.
-5. **Textos de la web en inglés:** la interfaz está en inglés, pero las notas de cada canción (tema, decisiones, valoraciones) se muestran en español. Si la web se publica, decidir si cada paquete lleva un resumen corto en inglés.
+2. **Generar Esta noche no en Suno** (pop rock latino de los 2000 a partir de Kudai; lista en su `notas.md`). Voz femenina al frente y en español: el riesgo es que se note la IA. Copiar en `notas.md` el estilo final que muestre Suno.
+3. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
+4. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
+5. **Verificar el largo máximo de estilo y letra** en v6-mini y corregir `docs/workflows/guia-suno.md` si difiere (los 200 y 3000 caracteres son estimaciones). El estilo de 星の時差 tiene unos 220: ver si Suno lo corta.
+6. **Textos de la web en inglés:** la interfaz está en inglés, pero las notas de cada canción (tema, decisiones, valoraciones) se muestran en español. Si la web se publica, decidir si cada paquete lleva un resumen corto en inglés.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-11-28 · Esta noche no
+
+- **Referencia:** Kudai, la banda en general (nivel A, sin audio). Se toma el sonido: pop rock latino de los 2000, voz femenina con armonías masculinas y estribillo de himno.
+- **Tema elegido por el usuario** entre tres: orgullo contra ganas, la primera noche sin escribirle al ex. En español.
+- **Riesgo asumido:** la voz va al frente y en español, lo que más delata la IA; sin eso no suena a la referencia.
 
 ## 2026-11-28 · Pinch Me
 
