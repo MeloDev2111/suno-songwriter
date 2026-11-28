@@ -4,10 +4,10 @@ Registro de lo que pasó en Suno. Los audios descargados van en `audio/`.
 
 | Fecha | Archivo en audio/ | Modelo de Suno | Cambios respecto a suno.md | ¿Qué tal? |
 |---|---|---|---|---|
-| 2026-11-28 | v1a.mp3 | v6-mini (gratis) | — | gustó; voz que sube a notas altas |
+| 2026-11-28 | v1a.mp3 | v6-mini (gratis) | — | **la favorita**; voz que sube a notas altas |
 | 2026-11-28 | v1b.mp3 | v6-mini (gratis) | — | gustó; voz aguda y ligera, alterna versos con los coros |
 
-**Valoración del usuario (2026-11-28):** le gustó. Es la primera canción con el tema elegido por él (regla *el sentimiento primero*). No eligió toma favorita.
+**Valoración del usuario (2026-11-28):** le gustó. Es la primera canción con el tema elegido por él (regla *el sentimiento primero*). **Favorita: v1a** (la voz que sube a notas altas).
 
 **Estilo final que mostró Suno** (Suno lo reescribe en cada toma):
 - v1a: Emo punk, small-room tape-saturated recording with a psychedelic edge from phaser and tape delay; twinkly clean guitars into fuzz on the chorus, melodic bass and driving live drums; strained male vocals hushed and close-mic, climbing through a wide range into top notes while sitting in the mix, with gang shouts on the hook; restless bittersweet minor-key drive at 140 BPM

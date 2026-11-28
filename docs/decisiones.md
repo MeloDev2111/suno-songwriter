@@ -4,13 +4,19 @@ Registro vivo. Lo más reciente, arriba.
 
 ## Pendientes (próximos pasos)
 
-1. **Valorar Esta noche no** cuando lleguen las tomas (generada; al usuario le pareció «más o menos»). Guardar las tomas con su estilo final y su análisis.
-2. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
-3. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
-4. **Verificar el largo máximo de estilo y letra** en v6-mini y corregir `docs/workflows/guia-suno.md` si difiere (los 200 y 3000 caracteres son estimaciones). El estilo de 星の時差 tiene unos 220: ver si Suno lo corta.
-5. **Textos de la web en inglés:** la interfaz está en inglés, pero las notas de cada canción (tema, decisiones, valoraciones) se muestran en español. Si la web se publica, decidir si cada paquete lleva un resumen corto en inglés.
+1. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
+2. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
+3. **Verificar el largo máximo de estilo y letra** en v6-mini y corregir `docs/workflows/guia-suno.md` si difiere (los 200 y 3000 caracteres son estimaciones). El estilo de 星の時差 tiene unos 220: ver si Suno lo corta.
+4. **Textos de la web en inglés:** la interfaz está en inglés, pero las notas de cada canción (tema, decisiones, valoraciones) se muestran en español. Si la web se publica, decidir si cada paquete lleva un resumen corto en inglés.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-11-28 · Esta noche no valorada
+
+- **Solo se guarda v1b**: v1a se descartó porque la voz se notaba mucho a IA. v1b, «no tan bien como esperaba»: también se nota, aunque menos.
+- **Hipótesis:** voz femenina al frente, en español y subiendo a notas altas, con la mezcla más brillante en mucho tiempo (3013 Hz). Lección en `guia-suno.md`.
+- **Pinch Me: favorita v1a.**
+- Entre pisos se queda en el historial de git; solo se retira de la web y del repo actual.
 
 ## 2026-11-28 · Pinch Me valorada; Entre pisos retirada
 
