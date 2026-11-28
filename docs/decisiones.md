@@ -4,13 +4,19 @@ Registro vivo. Lo más reciente, arriba.
 
 ## Pendientes (próximos pasos)
 
-1. **Próxima canción nueva:** otra vez un género distinto (el soul funcionó como cambio). El tema lo elige el usuario entre tres o sale de una semilla real, con la regla nueva de `oficio-letra.md` (*el sentimiento primero*).
+1. **Generar Pinch Me en Suno** (emo punk psicodélico; lista en su `notas.md`). Es el primer tema elegido por el usuario con la regla nueva. Copiar en `notas.md` el estilo final que muestre Suno.
 2. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
 3. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
 4. **Verificar el largo máximo de estilo y letra** en v6-mini y corregir `docs/workflows/guia-suno.md` si difiere (los 200 y 3000 caracteres son estimaciones). El estilo de 星の時差 tiene unos 220: ver si Suno lo corta.
 5. **Textos de la web en inglés:** la interfaz está en inglés, pero las notas de cada canción (tema, decisiones, valoraciones) se muestran en español. Si la web se publica, decidir si cada paquete lleva un resumen corto en inglés.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-11-28 · Pinch Me
+
+- **Estilo pedido por el usuario:** psicodélico y emo punk. **Tema elegido por él** entre tres: la rabia por no sentir nada (en una fiesta te ves la vida desde fuera). Inglés.
+- **140 BPM**, por debajo del emo punk habitual, y la voz dentro de la mezcla: lo rápido, denso y con voz expuesta es lo que más ha sonado «a IA».
+- Un solo momento, sin historia; el puente es la parte psicodélica (verse desde el techo).
 
 ## 2026-11-28 · Call It Even valorada; el tema lo valida el usuario
 
