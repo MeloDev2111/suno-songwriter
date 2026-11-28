@@ -707,9 +707,11 @@ $("#now").onclick = () => player.song && go(`#/song/${player.song.slug}`);
 $("#seek").addEventListener("input", (e) => { seeking = true; if (audio.duration) audio.currentTime = (e.target.value / 1000) * audio.duration; renderBar(); });
 $("#seek").addEventListener("change", () => { seeking = false; });
 
-audio.volume = store.get("volume", 1);
+// Suno masters are loud: start at 60%. The key changed from "volume" so earlier visits, saved at 100%, start there too.
+const DEFAULT_VOLUME = 0.6;
+audio.volume = store.get("vol", DEFAULT_VOLUME);
 audio.muted = store.get("muted", false);
-let volumeBeforeMute = audio.volume || 1;
+let volumeBeforeMute = audio.volume || DEFAULT_VOLUME;
 $("#vol").addEventListener("input", (e) => {
   const v = e.target.value / 100;
   audio.volume = v; audio.muted = v === 0;
@@ -719,7 +721,7 @@ $("#mute").onclick = () => {
   if (audio.muted || audio.volume === 0) { audio.muted = false; if (audio.volume === 0) audio.volume = volumeBeforeMute; }
   else audio.muted = true;
 };
-audio.addEventListener("volumechange", () => { store.set("volume", audio.volume); store.set("muted", audio.muted); renderVolume(); });
+audio.addEventListener("volumechange", () => { store.set("vol", audio.volume); store.set("muted", audio.muted); renderVolume(); });
 ["timeupdate", "loadedmetadata", "play", "pause", "emptied", "durationchange"].forEach((e) => audio.addEventListener(e, renderBar));
 audio.addEventListener("ended", () => step(1));
 audio.addEventListener("error", () => { if (player.song) toast("This take could not be loaded"); });

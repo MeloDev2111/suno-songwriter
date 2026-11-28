@@ -4,13 +4,20 @@ Registro vivo. Lo más reciente, arriba.
 
 ## Pendientes (próximos pasos)
 
-1. **Generar Call It Even en Suno** (soul de los 70; lista en su `notas.md`). Prueba a la vez un género nuevo, la voz al frente y la letra en inglés coloquial. Copiar en `notas.md` el estilo final que muestre Suno.
+1. **Próxima canción nueva:** otra vez un género distinto (el soul funcionó como cambio). El tema lo elige el usuario entre tres o sale de una semilla real, con la regla nueva de `oficio-letra.md` (*el sentimiento primero*).
 2. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
 3. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
 4. **Verificar el largo máximo de estilo y letra** en v6-mini y corregir `docs/workflows/guia-suno.md` si difiere (los 200 y 3000 caracteres son estimaciones). El estilo de 星の時差 tiene unos 220: ver si Suno lo corta.
 5. **Textos de la web en inglés:** la interfaz está en inglés, pero las notas de cada canción (tema, decisiones, valoraciones) se muestran en español. Si la web se publica, decidir si cada paquete lleva un resumen corto en inglés.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-11-28 · Call It Even valorada; el tema lo valida el usuario
+
+- **Call It Even:** el cambio de estilo gustó; el tema y la letra, no («una canción sin sentido»). Las dos tomas respetan tempo y duración.
+- **Causa:** el tema salió de un juego de palabras y no de un sentimiento reconocible. Era una anécdota (una deuda que no se paga) con la emoción enterrada debajo.
+- **Reglas nuevas en `oficio-letra.md`:** *el sentimiento primero* (si el tema se resume como una situación curiosa o un juego de palabras, se descarta) y **el usuario elige el tema** entre los tres antes de escribir. Es un paso de una línea y evita escribir y generar una canción entera sobre una idea que no le dice nada.
+- **Web:** volumen por defecto al 60 % (las tomas de Suno vienen muy fuertes). El orden de las canciones se comprobó: es el mismo en local y en Pages.
 
 ## 2026-11-27 · No One's Fault valorada y Call It Even
 
