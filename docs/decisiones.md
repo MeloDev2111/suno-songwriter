@@ -4,13 +4,20 @@ Registro vivo. Lo más reciente, arriba.
 
 ## Pendientes (próximos pasos)
 
-1. **Generar Llegaste tarde en Suno** (cumbia del norte, de despecho con orgullo, con guitarra y sintetizador en vez de metales) y valorarla. Lista en su `notas.md`.
-2. **Probar la letra sincronizada en japonés** (`suno.md` lleva hiragana donde la web muestra kanji, y el emparejamiento cae al orden de las líneas).
-3. **Generar へたくそ en Suno** (rock indie japonés, voz masculina ronca dentro de la mezcla) y valorarla. Es la prueba complementaria de Always Good.
-4. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
-5. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
+1. **Generar Dime con quién en Suno** (celos, con el estilo de Llegaste tarde) y valorarla. Lista en su `notas.md`.
+2. **Recibir las tomas de Llegaste tarde** (ya generada; la instrumental gustó), guardarlas en `audio/` y analizarlas.
+3. **Probar la letra sincronizada en japonés** (`suno.md` lleva hiragana donde la web muestra kanji, y el emparejamiento cae al orden de las líneas).
+4. **Generar へたくそ en Suno** (rock indie japonés, voz masculina ronca dentro de la mezcla) y valorarla. Es la prueba complementaria de Always Good.
+5. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
+6. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-11-29 · Dime con quién; la instrumental de Llegaste tarde gustó
+
+- **Llegaste tarde generada:** la instrumental gustó y su estilo se reutiliza tal cual. Las tomas, el usuario las pasa más adelante.
+- **Lección:** el pedido de «más sentimiento», con la imagen de alguien engañado tres veces, era para la voz y el estilo, no para la letra. La IA reescribió la letra sin que hiciera falta. Desde ahora, una imagen así ajusta solo el estilo.
+- **Dime con quién:** los celos sin prueba, con el mismo estilo. Es la primera cumbia del proyecto sobre algo que todavía se tiene, no sobre lo ya perdido.
 
 ## 2026-11-29 · Llegaste tarde y descarga de tomas
 
