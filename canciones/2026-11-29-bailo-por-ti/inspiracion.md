@@ -16,8 +16,8 @@ Lo que se dice del sonido viene del conocimiento general de la IA, sin audio.
 ## Rasgos de estilo identificados
 - Género: festejo afroperuano, alegre y en mayor. Es la primera canción alegre del proyecto, después de cuatro cumbias de despecho.
 - **Instrumentos propios del género**, nombrados uno por uno (cajón, quijada, cajita, cencerro, guitarra criolla de nailon), para que Suno no lo lleve a la salsa ni a la rumba cubana.
-- Tempo: 112 BPM, un supuesto sin medida de la referencia. Algo contenido, porque v6-mini acelera los géneros enérgicos.
-- **Voz:** femenina, potente y terrosa, en registro medio-grave, como lo que gusta de la referencia. No aguda: en español, la voz expuesta y aguda delata la IA.
+- Tempo: 96 BPM con vaivén relajado (v2). La v1 iba a 112, un supuesto sin medida, y al usuario le pareció muy rápida para la referencia.
+- **Voz:** contralto grave y ronca, madura y terrosa (v2). La v1 pedía *powerful … low-mid* y salió aguda.
 - **Coro que responde** (*call-and-response*), entre paréntesis en la letra. En el festejo no se puede evitar: es lo que le gusta al usuario. Los coros salen bien en unas tomas y mal en otras, así que la toma se elige de oído.
 - Ánimo al principio: *joyful bittersweet*. Alegre por fuera, con el duelo por debajo.
 - Duración ~2:45, por ser enérgica.

@@ -9,7 +9,7 @@ Bailo por ti
 
 ## Estilo
 ```
-joyful bittersweet Afro-Peruvian festejo, major key, 112 BPM, cajón, quijada jawbone rattle, cajita, cowbell, strummed nylon criollo guitar, round acoustic bass, powerful earthy female lead vocals in low-mid register, call-and-response group chorus, Spanish lyrics, live band, warm natural mix
+bittersweet joyful Afro-Peruvian festejo, major key, relaxed mid-tempo sway, 96 BPM, deep husky contralto female lead vocals in low register, mature and earthy, call-and-response group chorus, cajón, quijada jawbone rattle, nylon criollo guitar, acoustic bass, Spanish lyrics, warm live mix
 ```
 
 ## Opciones avanzadas
@@ -55,7 +55,7 @@ bailan igualito a ti,
 y el más chiquito se ríe
 con tu risa... ¡mírala ahí!
 
-[Chorus - full voice]
+[Chorus]
 Bailamos por ti, abuela, (¡bailamos por ti!)
 con tus caderas y tu son, (¡bailamos por ti!)
 y si me miras los ojos,
