@@ -5,6 +5,7 @@
 - **Modo:** charla. El usuario pidió otra cumbia peruana con lo aprendido de Mentira; el sentimiento lo eligió la IA (uno de los tres propuestos para Mentira, que quedó sin usar)
 - **Género:** cumbia
 - **Fecha:** 2026-11-29
+- **Recomendada:** 3 · v1b
 
 ## Referencias
 | Canción · artista (año; créditos) | Fuente | Qué se pudo recuperar | Papel y qué tomamos |

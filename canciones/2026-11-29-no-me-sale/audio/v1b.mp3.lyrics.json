@@ -1,0 +1,156 @@
+{
+ "model": "whisper-small",
+ "language": "es",
+ "lines": [
+  {
+   "text": "Me dijeron que te vieron",
+   "start": 23.7,
+   "end": 25.48
+  },
+  {
+   "text": "caminando con él,",
+   "start": 26.16,
+   "end": 28.24
+  },
+  {
+   "text": "que te ves muy contenta,",
+   "start": 28.7,
+   "end": 31.2
+  },
+  {
+   "text": "que te queda bien.",
+   "start": 31.2,
+   "end": 35.52
+  },
+  {
+   "text": "Quiero odiarte y no me sale,",
+   "start": 35.52,
+   "end": 38.38
+  },
+  {
+   "text": "quiero olvidarte y no puedo,",
+   "start": 38.38,
+   "end": 41.0
+  },
+  {
+   "text": "le pido a Dios que te vaya mal",
+   "start": 41.0,
+   "end": 42.96
+  },
+  {
+   "text": "y al ratito me arrepiento,",
+   "start": 43.24,
+   "end": 45.92
+  },
+  {
+   "text": "porque si tú lloras, mi amor,",
+   "start": 46.14,
+   "end": 50.26
+  },
+  {
+   "text": "el que se muere soy yo.",
+   "start": 50.5,
+   "end": 55.24
+  },
+  {
+   "text": "Tu cepillo sigue en el baño,",
+   "start": 77.38,
+   "end": 79.56
+  },
+  {
+   "text": "no me animo a botarlo,",
+   "start": 79.56,
+   "end": 82.3
+  },
+  {
+   "text": "le grito a tu foto cosas feas",
+   "start": 82.32,
+   "end": 83.94
+  },
+  {
+   "text": "y después la estoy besando.",
+   "start": 84.52,
+   "end": 88.86
+  },
+  {
+   "text": "Quiero odiarte y no me sale,",
+   "start": 89.54,
+   "end": 92.14
+  },
+  {
+   "text": "quiero olvidarte y no puedo,",
+   "start": 92.28,
+   "end": 94.6
+  },
+  {
+   "text": "le pido a Dios que te vaya mal",
+   "start": 94.68,
+   "end": 96.78
+  },
+  {
+   "text": "y al ratito me arrepiento,",
+   "start": 96.86,
+   "end": 99.5
+  },
+  {
+   "text": "porque si tú lloras, mi amor,",
+   "start": 99.76,
+   "end": 103.86
+  },
+  {
+   "text": "el que se muere soy yo.",
+   "start": 104.14,
+   "end": 108.16
+  },
+  {
+   "text": "Ojalá que él te falle,",
+   "start": 108.2,
+   "end": 112.78
+  },
+  {
+   "text": "que te haga llorar...",
+   "start": 112.88,
+   "end": 114.52
+  },
+  {
+   "text": "no, mejor que te cuide",
+   "start": 116.14,
+   "end": 120.4
+  },
+  {
+   "text": "como yo no supe cuidar.",
+   "start": 120.58,
+   "end": 124.88
+  },
+  {
+   "text": "Quiero odiarte y no me sale,",
+   "start": 124.88,
+   "end": 128.26
+  },
+  {
+   "text": "quiero olvidarte y no puedo,",
+   "start": 128.46,
+   "end": 130.74
+  },
+  {
+   "text": "le pido a Dios que te vaya mal",
+   "start": 130.74,
+   "end": 132.7
+  },
+  {
+   "text": "y al ratito me arrepiento,",
+   "start": 133.0,
+   "end": 135.9
+  },
+  {
+   "text": "que te vaya bien, mi amor,",
+   "start": 135.9,
+   "end": 140.08
+  },
+  {
+   "text": "aunque me muera yo.",
+   "start": 140.3,
+   "end": 144.42
+  }
+ ]
+}

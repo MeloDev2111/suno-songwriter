@@ -12,8 +12,8 @@ Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
 
 ## 2026-11-29 · Nuevo top 3 y cierre de la web
 
-- **Recomendadas:** 1. Pink Now, 2. Pinch Me (sube, a pedido del usuario) y 3. Mentira v1a (elegida por la IA: la toma nueva que más sorprendió al usuario, y suma el español). Quiet Now sale del top. Se mantiene en tres porque el bloque es una fila de tres columnas.
-- **Letra sincronizada de Mentira** (v1a y v1b): primera prueba en español, con tiempos coherentes. Quiet Now conserva la suya.
+- **Recomendadas:** 1. Pink Now, 2. Pinch Me (sube, a pedido del usuario) y 3. No me sale v1b (elegida por el usuario frente a Mentira, que propuso la IA). Quiet Now sale del top. Se mantiene en tres porque el bloque es una fila de tres columnas.
+- **Letra sincronizada también en Mentira y No me sale** (las dos tomas de cada una): primera prueba en español, con tiempos coherentes. Quiet Now y Mentira la conservan aunque no estén en el top.
 - **Web:** vista propia para la letra sincronizada (como se canta, más grande y con la traducción debajo), modo *Lyrics only* centrado, sin barra de desplazamiento en la letra y botón para volver a la línea que suena.
 
 ## 2026-11-29 · Aleatorio, repetición y letra sincronizada
