@@ -231,6 +231,14 @@ body[data-view="song"] .view { overflow: hidden; }
 .lyrics { position: relative; display: grid; grid-template-rows: auto minmax(0, 1fr); min-height: 0; background: rgb(0 0 0 / .26); }
 .song.focus .lyrics-bar, .song.focus .lyrics-scroll { padding-inline: max(40px, calc((100% - 900px) / 2)); }
 .song.focus .sung .l-main { font-size: clamp(32px, 3vw, 46px); }
+/* Karaoke: the lyrics centred on the page, the controls above them too. */
+.song.focus .lyrics-bar { justify-content: center; }
+.song.focus .lyrics-body { text-align: center; }
+.song.focus .line { justify-items: center; transform-origin: center; }
+.song.focus .l-main { text-wrap: balance; }
+/* The lyrics scroll by wheel, touch or keys; the bar adds nothing there. */
+.lyrics-scroll { scrollbar-width: none; }
+.lyrics-scroll::-webkit-scrollbar { display: none; }
 .song.focus .sung .l-tr { font-size: 16px; }
 /* Back to the sung line: appears once the listener scrolls away by hand. */
 .resync { position: absolute; left: 50%; bottom: 28px; z-index: 2; display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 18px 0 14px; border-radius: 999px; background: var(--text); color: var(--ink); font-size: 14px; font-weight: 650; white-space: nowrap; box-shadow: 0 16px 32px -14px rgb(0 0 0 / .85); opacity: 0; pointer-events: none; transform: translate(-50%, 12px); transition: opacity .25s, transform .35s var(--out); }
