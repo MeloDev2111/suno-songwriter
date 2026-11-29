@@ -52,12 +52,17 @@ Lento (~70–80 BPM), acústico e íntimo: guitarra de nailon, requinto, percusi
 | Bésame Mucho · 小野リサ (Lisa Ono) (2005) | [Spotify](https://open.spotify.com/track/26nkboSGZauLZQJo2Ni1vA) | música y letra: Consuelo Velázquez | — | el bolero clásico, en clave cubana y con canto susurrado | Vuelta entera (rasgo) |
 
 ## Cumbia peruana sentimental
-Cumbia sufrida, de despecho, en tonalidad menor (~96 BPM en las tomas propias), con voz masculina con emoción. Dos sonidos: la orquesta con metales y el del norte, con guitarra y sintetizador.
+Cumbia sufrida, de despecho, en tonalidad menor (~96 BPM en las tomas propias), con voz masculina con emoción. Las orquestas del norte (Armonía 10, Grupo 5, Agua Marina) definieron un sonido de temas románticos, tempo medio, teclados melódicos y riffs de metales para salones grandes ([Melodigging](https://www.melodigging.com/genre/cumbia-nortena-peruana); trompeta y trombón: [tesis PUCP](https://tesis.pucp.edu.pe/repositorio/handle/20.500.12404/29318)). **La guitarra eléctrica al frente no funcionó** (Llegaste tarde y Dime con quién, 2026-11-29): al usuario le faltó cumbia peruana. La guitarra protagonista es más propia de la chicha y la cumbia amazónica de los setenta.
+
+**Temas del género:** no solo despecho. La canción más escuchada de Grupo 5, *Motor y motivo*, es una declaración de amor. Los temas pícaros y de doble sentido no le gustan al usuario: no se toman.
 
 | Canción · artista | Link | Créditos | Datos | Qué tiene | Usada en |
 |---|---|---|---|---|---|
 | Grupo 5 · Hermanos Yaipén (sin canción concreta) | — | — | — (sin audio) | cumbia de orquesta sufrida, con metales que responden a la voz; sin doble sentido | Mentira, No me sale (rasgo) |
 | Agua Marina (artista; éxitos según la prensa: Tu amor fue una mentira, Tu traición se acabó, Paloma ajena) | [RPP](https://rpp.pe/peru/actualidad/agua-marina-por-que-es-uno-de-los-grupos-de-cumbia-mas-queridos-del-pais-y-cuales-son-sus-canciones-mas-escuchadas-noticia-1658767) | orquesta de Sechura (Piura), 1976, de los hermanos Quiroga | — (sin audio) | cumbia del norte, pionera en meter guitarra, piano y sintetizador | Llegaste tarde (base) |
+| Grupo 5 (Monsefú, 1973; éxitos: Motor y motivo, Te vas, Amor de mis amores, Quién cura, Puro corazón) | [El Popular](https://elpopular.pe/espectaculos/nacionales/2024/03/29/grupo-5-canciones-mas-iconicas-de-la-orquesta-de-cumbia-christian-yaipen-666826), [Peru.info](https://peru.info/en-us/talent/news/6/25/grupo-5--the-most-listened-to-peruvian-cumbia-band-worldwide-on-spotify) | — | *Motor y motivo*: ~31 M de reproducciones en Spotify (2023) | la banda de cumbia peruana más escuchada; también canta al amor correspondido | Te quedaste (tema) |
+| Armonía 10 (Piura, 1972; clásicos: Quiero recordar, Alitas quebradas, Dónde están tus promesas, El cervecero) | [El Popular](https://elpopular.pe/espectaculos/nacionales/2024/04/02/armonia-10-canciones-antiguas-top-15-de-sus-clasicos-de-oro-y-en-que-plataformas-escucharlas-gratis-151054) | — | — (sin audio) | trompeta y trombón en el sonido norteño | Te quedaste (sonido) |
+| Hermanos Yaipén (Lárgate) · Corazón Serrano (Tu ausencia) | [El Comercio](https://elcomercio.pe/redes-sociales/youtube/5-cumbias-peruanas-millones-vistas-youtube-videos-205445-noticia) | — | *Tu ausencia*: 15 M de vistas en YouTube | despecho y ausencia, el registro más común | — |
 | Tony Rosado (sin canción concreta) | [musica.com](https://www.musica.com/tony-rosado/biografia) | — | — (sin audio) | voz sufrida y orgullosa; en vivo mete saludos y partes habladas, que no se toman | Llegaste tarde (rasgo) |
 
 ## Música afroperuana: festejo

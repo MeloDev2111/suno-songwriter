@@ -43,3 +43,11 @@ Ideas de temas para futuras canciones. Al usar una, se anota en qué canción.
 - **Semilla:** alguien que sobrepensaba y ya no lo hace tanto.
 - **Posibles ángulos:** orgullo tranquilo, dormir de corrido, la cabeza en silencio por primera vez, o la duda de si es paz o es haber dejado de importar.
 - **Estado:** se mezcló, como puente, en Ring of Its Own, y esa mezcla no funcionó. Usada sola en `canciones/2026-11-27-quiet-now/` (Quiet Now), con el ángulo del alivio. El ángulo de la duda (¿paz o haber dejado de importar?) sigue libre.
+
+## Dos cumbias alegres (2026-11-29, propuesta de la IA)
+
+Descartadas al elegir *Te quedaste*. Las dos, sin doble sentido.
+
+- **Te quiero y se me nota:** el enamorado que no sabe disimular; todos se dan cuenta menos ella. Alegre, pero hay que encontrarle una verdad que no sea obvia.
+- **Quédate:** la súplica antes de que ella se vaya. Es otra vez despecho, como Mentira y No me sale: solo si el catálogo pierde alguna de las dos.
+- **Estado:** sin usar.

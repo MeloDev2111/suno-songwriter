@@ -5,6 +5,7 @@
 - **Modo:** referencias, nivel A (solo nombres, sin canciones concretas ni audio). El usuario aceptó el reparto de papeles que propuso la IA y delegó el tema
 - **Género:** cumbia
 - **Fecha:** 2026-11-29
+- **Estado:** archivo. Al usuario le faltó cumbia peruana (sobra guitarra eléctrica) y la voz sonó muy procesada; la sustituye Te quedaste
 
 ## Referencias
 | Canción · artista (año; créditos) | Fuente | Qué se pudo recuperar | Papel y qué tomamos |

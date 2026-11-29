@@ -5,7 +5,7 @@
 - **Modo:** charla. El usuario pidió otra canción con la dirección instrumental de Llegaste tarde y otro tema; el tema lo eligió la IA
 - **Género:** cumbia
 - **Fecha:** 2026-11-29
-- **Estado:** archivo. El catálogo ya tiene varias cumbias; Llegaste tarde ocupa su lugar
+- **Estado:** archivo. El catálogo ya tiene varias cumbias, y al usuario le faltó cumbia peruana (sobra guitarra eléctrica); la sustituye Te quedaste
 
 ## Referencias
 | Canción · artista (año; créditos) | Fuente | Qué se pudo recuperar | Papel y qué tomamos |

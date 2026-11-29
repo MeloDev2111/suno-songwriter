@@ -5,15 +5,22 @@ Registro vivo. Lo más reciente, arriba.
 ## Pendientes (próximos pasos)
 
 1. **Generar Bailo por ti en Suno** (festejo afroperuano, voz femenina terrosa y coro que responde) y valorarla. Lista en su `notas.md`.
-2. **Recibir la toma de Llegaste tarde** (gustó la instrumental), guardarla, analizarla y sincronizar su letra. Va al catálogo, en lugar de Dime con quién.
+2. **Generar Te quedaste en Suno** (cumbia peruana alegre: teclado y metales al frente, sin guitarra; voz de tenor seca) y valorarla. Si funciona, entra al catálogo, sincronizada. Lista en su `notas.md`.
 3. **Escuchar la letra sincronizada de 空を砕いて:** el puente no se alineó (sus dos líneas caen pegadas al segundo estribillo). Si molesta, borrar su `v1a.mp3.lyrics.json`.
 4. **Generar へたくそ en Suno** (rock indie japonés, voz masculina ronca dentro de la mezcla) y valorarla. Es la prueba complementaria de Always Good.
 5. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
 6. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
-7. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Por ahora solo está Entre pisos.
-8. **Sincronizar la letra de las tomas nuevas** (Llegaste tarde, Bailo por ti, へたくそ) al guardarlas.
+7. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Ya están Entre pisos, Dime con quién y Llegaste tarde.
+8. **Sincronizar la letra de las tomas nuevas** (Te quedaste, Bailo por ti, へたくそ) al guardarlas, salvo las que vayan al archivo.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-11-29 · Llegaste tarde, al archivo; Te quedaste, lista
+
+- **Llegaste tarde:** se guardaron las dos tomas (favorita v1a). Va al archivo junto a Dime con quién. Al usuario le faltó cumbia peruana: sobra guitarra eléctrica y la voz sonó procesada, casi a canción evangélica. Puede cambiar de opinión entre las dos al revisarlas.
+- **Diagnóstico:** el estilo pedía la guitarra eléctrica al frente, y Suno añadió por su cuenta adornos de balada a la voz (eco, *legato*, *pads* de coro). Las medidas casi no cambian entre tomas: el problema es de arreglo y timbre.
+- **Investigación del género:** las orquestas del norte suenan con teclados melódicos y metales, y la canción más escuchada de Grupo 5 es de amor, no de despecho. Va en `banco-referencias.md`. El artículo académico que compara Agua Marina, Grupo 5 y Armonía 10 no se pudo leer (el servidor rechazó la conexión).
+- **Te quedaste:** gratitud a la pareja que se quedó en la mala racha. Es la primera cumbia alegre: mayor, 104 BPM, teclado y metales, voz de tenor seca. Sin temas pícaros ni de doble sentido, a pedido del usuario. El tema lo eligió la IA entre tres, porque el usuario pidió dejar la propuesta lista. Los otros dos van a `docs/ideas.md`.
 
 ## 2026-11-29 · Dime con quién, al archivo
 
