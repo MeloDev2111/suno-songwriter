@@ -366,6 +366,9 @@ def load_song(folder: Path) -> dict:
     mode = next((v for k, v in MODES.items() if mode_raw.lower().startswith(k)), "conversation")
     # subtitle: the English title, or the Spanish one when the song is already in English
     subtitle = parts[1] if tr["language"] == "en" and len(parts) > 1 else (parts[-1] if len(parts) > 1 else "")
+    # the listener's favourite (`**Favorita: v1b**` in notas.md) plays first
+    fav = re.search(r"Favorita:\s*(\w+)", notes)
+    takes.sort(key=lambda t: t["name"] != (fav.group(1) if fav else ""))
     rank, pick = recommended(inspiration, takes)
     return {
         "slug": folder.name,

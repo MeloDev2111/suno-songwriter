@@ -6,12 +6,17 @@ Registro vivo. Lo más reciente, arriba.
 
 1. **Generar Always Good en Suno** (trip-hop, voz femenina grave dentro de la mezcla) y valorarla. Qué escuchar, en su `notas.md`.
 2. **Generar へたくそ en Suno** (rock indie japonés, voz masculina ronca dentro de la mezcla) y valorarla. Es la prueba complementaria de Always Good.
-3. **Generar Que no pase nada en Suno** (bolero íntimo al estilo de José y el Toro, voz masculina en registro medio) y valorarla. Lleva una sola voz, sin coros (lección de Mentira).
-4. **Generar No me sale en Suno** (cumbia peruana sufrida, una sola voz sin coros) y valorarla: ¿sin coros se nota menos la IA que en Mentira?
-5. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
-6. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
+3. **Generar No me sale en Suno** (cumbia peruana sufrida, una sola voz sin coros) y valorarla: ¿sin coros se nota menos la IA que en Mentira?
+4. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
+5. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-11-29 · Que no pase nada valorada; la favorita va primero en la web
+
+- **Favorita: v1b**, con la voz suave y sedosa. Se aleja un poco de la referencia, pero el resultado es mejor. v1a: instrumental bien, pero la voz ronca no encaja y hay un bucle de instrumentos que sobran.
+- **Tempo, duración y mezcla oscura respetados** (unos 72 BPM frente a 74 pedidos, 2:49, 1825 Hz).
+- **La web pone primero la toma favorita:** `build_web.py` lee `**Favorita: vXX**` en `notas.md`. Los archivos conservan la etiqueta de Suno (A = v1a, B = v1b).
 
 ## 2026-11-29 · No me sale
 
