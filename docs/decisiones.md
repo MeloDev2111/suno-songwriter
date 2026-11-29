@@ -6,10 +6,17 @@ Registro vivo. Lo más reciente, arriba.
 
 1. **Generar Always Good en Suno** (trip-hop, voz femenina grave dentro de la mezcla) y valorarla. Qué escuchar, en su `notas.md`.
 2. **Generar へたくそ en Suno** (rock indie japonés, voz masculina ronca dentro de la mezcla) y valorarla. Es la prueba complementaria de Always Good.
-3. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
-4. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
+3. **Generar Un rato más en Suno** (cumbia peruana sentimental, voz masculina en registro medio) y valorarla.
+4. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
+5. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-11-29 · Un rato más; Tu silla descartada
+
+- **Tu silla se descartó antes de generarla:** el usuario la vio repetida (el despecho ya está en Esta noche no y en Pink Now). Se borró del repo y queda descartada en `docs/ideas.md`.
+- **Gustos del usuario en español:** cumbia peruana sentimental (Grupo 5, Hermanos Yaipén), nada de cumbias pícaras ni de doble sentido. Reguetón desaconsejado por la IA: es el género más gastado por la música hecha con IA.
+- **Un rato más:** cumbia peruana sentimental sobre el que se fue a trabajar al extranjero y la videollamada de los domingos. Los metales llevan la melodía y la voz va en registro medio, para que en español se note menos la IA.
 
 ## 2026-11-29 · へたくそ
 

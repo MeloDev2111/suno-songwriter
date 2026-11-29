@@ -27,7 +27,7 @@ Ideas de temas para futuras canciones. Al usar una, se anota en qué canción.
 - **Frase ancla:** una variante propia de «mejor ya no vuelvas».
 - **Giro:** al final ella se sienta en esa silla y descubre que la vista es mejor desde ahí.
 - **Referencia:** Mejor Ya No Regreses (Laura Itandehui), ver `banco-referencias.md`.
-- **Estado:** sin usar.
+- **Estado:** descartada (2026-11-29). El usuario la rechazó por repetida: el despecho ya está en Esta noche no y en Pink Now. No volver a proponerla.
 
 ## Una Pink Now con mejor letra (2026-11-27, del usuario)
 
