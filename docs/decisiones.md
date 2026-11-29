@@ -7,10 +7,16 @@ Registro vivo. Lo más reciente, arriba.
 1. **Generar Always Good en Suno** (trip-hop, voz femenina grave dentro de la mezcla) y valorarla. Qué escuchar, en su `notas.md`.
 2. **Generar へたくそ en Suno** (rock indie japonés, voz masculina ronca dentro de la mezcla) y valorarla. Es la prueba complementaria de Always Good.
 3. **Generar Mentira en Suno** (cumbia peruana sufrida, voz masculina en registro medio, coro que responde) y valorarla.
-4. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
-5. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
+4. **Generar Que no pase nada en Suno** (bolero íntimo al estilo de José y el Toro, voz masculina en registro medio) y valorarla.
+5. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
+6. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-11-29 · Que no pase nada
+
+- **Referencia del usuario: José y el Toro** (bolero moderno, íntimo y casero). Nivel A: solo dos entrevistas, sin canciones concretas ni audio.
+- **Tema elegido por el usuario** entre tres propuestos: el amor tranquilo de un domingo sin planes. Contrasta con lo sufrido de Mentira. Guitarra de nailon y requinto, pocas capas y voz masculina en registro medio, por la receta de Vuelta entera.
 
 ## 2026-11-29 · Mentira; Tu silla y Un rato más descartadas
 

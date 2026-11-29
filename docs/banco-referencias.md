@@ -44,6 +44,7 @@ Lento (~70–80 BPM), acústico e íntimo: guitarra de nailon, requinto, percusi
 
 | Canción · artista | Link | Créditos | Datos | Qué tiene | Usada en |
 |---|---|---|---|---|---|
+| José y el Toro (artista; éxitos según la prensa: Cuando Cuando, Reloj Ingrato, Mi cielo) | [Rolling Stone en Español](https://es.rollingstone.com/artistas-que-debes-conocer-jose-y-el-toro/) · [Crónica](https://www.cronica.com.mx/escenario/jose-toro-llega-mi-cielo-sopita-pollo-alma.html) | William José Casique | — (sin audio) | bolero moderno, íntimo y casero, con guitarra y sonido de madera; romantiza lo cotidiano, consuela, sin cursilería | Que no pase nada (base) |
 | Tengo · Tania Matus (2018) | [Spotify](https://open.spotify.com/track/0yOUq6w4cN037OcxdZDQQP) | letra y música: Tania Matus | ⚠️ 70 BPM (Shazam) · armonía en Do con ii–V–I | anáfora «tengo…», estribillo corto, final con la frase cortada, bolero con jazz | Vuelta entera (base) |
 | Yo no Necesito de Mucho · Laura Itandehui (2021) | [Spotify](https://open.spotify.com/track/6lEr0uF4mJJAODSXfQ6WvR) | Laura Itandehui | — | estructura de bolero con claves, sencillez (letra no encontrada) | Vuelta entera (base) |
 | Tenías Que Ser Tú · Silvana Estrada con Daniel, Me Estás Matando (2018) | [Spotify](https://open.spotify.com/track/2rIKsynpXAj5bHFdY6ESE1) | Silvana Estrada | ⚠️ Mi menor (web de tablaturas) | dúo, bolero con sonido de los 60 («boleroglam»), menor que se abre a mayor, destino aceptado | Casualidad (base) |
