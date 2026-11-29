@@ -42,6 +42,8 @@ const ICON = {
   out: svg('<path d="M14 5h5v5m0-5-8 8M17 14v4a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 5 18V8.5A1.5 1.5 0 0 1 6.5 7H10"/>'),
   chevron: svg('<path d="m7 10 5 5 5-5"/>'),
   plus: svg('<path d="M12 5v14M5 12h14"/>'),
+  panel: svg('<rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M9.5 4.5v15"/>'),
+  arrowDown: svg('<path d="M12 5v14m-6-6 6 6 6-6"/>'),
   shuffle: svg('<path d="M3.5 7H7c1.9 0 3 .9 4.1 2.6l2.3 4.8C14.5 16.1 15.6 17 17.5 17h3M3.5 17H7c1.3 0 2.2-.4 3-1.2M14 8.2c.8-.8 1.7-1.2 3-1.2h3.5"/><path d="m18 4.5 2.5 2.5L18 9.5m0 5 2.5 2.5-2.5 2.5"/>'),
   repeat: svg('<path d="M4.5 11.5v-1A3.5 3.5 0 0 1 8 7h11.5"/><path d="m16.5 4 3 3-3 3"/><path d="M19.5 12.5v1A3.5 3.5 0 0 1 16 17H4.5"/><path d="m7.5 20-3-3 3-3"/>'),
   repeatOne: svg('<path d="M4.5 11.5v-1A3.5 3.5 0 0 1 8 7h11.5"/><path d="m16.5 4 3 3-3 3"/><path d="M19.5 12.5v1A3.5 3.5 0 0 1 16 17H4.5"/><path d="m7.5 20-3-3 3-3"/><path d="M11 11l1.3-.9v4.4"/>'),
@@ -97,6 +99,7 @@ function load(song, takeIndex = 0, { autoplay = true, keepTime = false } = {}) {
   player.song = song;
   player.take = takeIndex;
   played.add(song.slug);
+  if (!keepTime) following = true; // a new song starts followed; a take switch keeps the reader's place
   audio.src = song.takes[takeIndex].src;
   if (keepTime) {
     audio.addEventListener("loadedmetadata", () => {
@@ -478,7 +481,10 @@ function lyricsHtml(song) {
    and end, from sincronizar_letra.py. The page may show a chorus once, so each sung line is
    matched to the next shown line with the same text, wrapping back for repeats. */
 
-let lyricMap = null, activeLine = null, followPausedUntil = 0;
+let lyricMap = null, activeLine = null;
+/* The lyrics follow the song until the listener scrolls them by hand; then they stay put and
+   a button offers the way back to the sung line. */
+let following = true, autoScrollUntil = 0;
 const normLine = (s) => s.toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 
 function buildLyricMap(song, take) {
@@ -522,7 +528,7 @@ function syncLyrics() {
     }
   }
   const on = body && take && take.sync && page.dataset.slug === s.slug;
-  if (!on) { if (activeLine) { activeLine.classList.remove("sung-now"); activeLine = null; } body?.classList.remove("synced"); return; }
+  if (!on) { if (activeLine) { activeLine.classList.remove("sung-now"); activeLine = null; } body?.classList.remove("synced"); renderResync(); return; }
   if (!lyricMap || lyricMap.body !== body || lyricMap.key !== `${s.slug}:${player.take}`) {
     activeLine?.classList.remove("sung-now"); activeLine = null;
     lyricMap = buildLyricMap(s, take);
@@ -531,22 +537,71 @@ function syncLyrics() {
   const hit = lyricMap.items.find((x) => t >= x.start && t < x.until);
   const el = hit ? hit.el : null;
   body.classList.toggle("synced", !!el);
-  if (el === activeLine) return;
-  activeLine?.classList.remove("sung-now");
-  activeLine = el;
-  if (!el) return;
-  el.classList.add("sung-now");
-  if (Date.now() < followPausedUntil || audio.paused) return;
+  if (el !== activeLine) {
+    activeLine?.classList.remove("sung-now");
+    activeLine = el;
+    if (el) {
+      el.classList.add("sung-now");
+      if (following && !audio.paused) scrollToLine(el, page);
+    }
+  }
+  renderResync();
+}
+
+const mobileLayout = () => matchMedia("(max-width: 820px)").matches;
+
+function scrollToLine(el, page, { force = false } = {}) {
   const smooth = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
   const r = el.getBoundingClientRect();
-  if (matchMedia("(max-width: 820px)").matches) {
+  autoScrollUntil = Date.now() + 900; // our own scroll is not the listener's
+  if (mobileLayout()) {
     // the page itself scrolls: follow only while the lyrics are on screen
     const lyr = $(".lyrics", page).getBoundingClientRect();
-    if (lyr.top < innerHeight && lyr.bottom > 0) window.scrollBy({ top: r.top - innerHeight * 0.38, behavior: smooth });
+    if (force || (lyr.top < innerHeight && lyr.bottom > 0)) window.scrollBy({ top: r.top - innerHeight * 0.38, behavior: smooth });
   } else {
     const sc = $("#lyrics", page), box = sc.getBoundingClientRect();
     sc.scrollTo({ top: sc.scrollTop + (r.top - box.top) - sc.clientHeight * 0.38, behavior: smooth });
   }
+}
+
+/* The way back: shown only while the lyrics are synced, playing here and left behind by hand.
+   Its arrow points to where the sung line is. */
+function renderResync() {
+  const btn = $("#resync", view);
+  if (!btn) return;
+  const show = !following && !!activeLine && player.song && $(".song", view)?.dataset.slug === player.song.slug;
+  btn.classList.toggle("show", !!show);
+  btn.tabIndex = show ? 0 : -1;
+  btn.setAttribute("aria-hidden", String(!show));
+  if (!show) return;
+  const r = activeLine.getBoundingClientRect();
+  const box = mobileLayout() ? { top: 0 } : $("#lyrics", view).getBoundingClientRect();
+  btn.dataset.dir = r.top < box.top ? "up" : "down";
+}
+
+/* Lyrics only: the details column folds away and the lyrics take the page (karaoke). */
+function toggleFocus() {
+  const page = $(".song", view);
+  if (!page) return;
+  const on = !page.classList.contains("focus");
+  page.classList.toggle("focus", on);
+  $("#focusbtn", view).setAttribute("aria-pressed", String(on));
+  store.set("focus", on);
+  // keep the sung line in view once the column has moved
+  if (activeLine && following) setTimeout(() => scrollToLine(activeLine, page), 460);
+}
+
+function leaveFollow() {
+  if (!following || Date.now() < autoScrollUntil) return;
+  if (!$("#lyricsbody.sung", view)) return; // only the synced view follows
+  following = false;
+  renderResync();
+}
+
+function backToLine() {
+  following = true;
+  if (activeLine) scrollToLine(activeLine, $(".song", view), { force: true });
+  renderResync();
 }
 
 /* Clicking a synced line jumps to the next time it is sung (or the first). */
@@ -557,12 +612,13 @@ function seekToLine(el) {
   if (!times.length) return;
   const hit = times.find((x) => x.start > audio.currentTime + 0.5) || times[0];
   audio.currentTime = Math.max(0, hit.start - 0.2);
-  followPausedUntil = 0;
+  following = true;
   if (audio.paused) audio.play().catch(() => {});
 }
 
-// reading ahead by hand pauses the follow for a few seconds
-["wheel", "touchmove"].forEach((e) => addEventListener(e, () => { followPausedUntil = Date.now() + 4000; }, { passive: true }));
+// scrolling by hand (wheel, touch) leaves the follow; the button brings it back
+["wheel", "touchmove"].forEach((e) => addEventListener(e, leaveFollow, { passive: true }));
+addEventListener("scroll", () => { if (!following) renderResync(); }, { passive: true }); // phones: the page scrolls
 
 function takeInfo(t) {
   if (!t) return "";
@@ -577,8 +633,10 @@ function renderSong(song) {
   const { scripts, translations, script, translation, romajiAvailable, romaji } = lyricOptions(song);
   const has = song.takes.length > 0;
   const options = song.options.filter((o) => OPTION_NAME[o.label.toLowerCase()]);
+  following = true;
+  const focus = store.get("focus", false);
   view.innerHTML = `
-  <article class="song" data-slug="${esc(song.slug)}">
+  <article class="song${focus ? " focus" : ""}" data-slug="${esc(song.slug)}">
     <div class="ambient ${coverOf(song) ? "" : "flat"}" aria-hidden="true" style="${coverOf(song) ? `background-image:url('${esc(coverOf(song, song.takes[pageTake]))}')` : `--c-ac:${song.colors.accent}`}"></div>
     <div class="song-side">
       <a class="back" href="#/">${ICON.back}<span>Songs</span></a>
@@ -625,6 +683,7 @@ function renderSong(song) {
 
     <section class="lyrics" aria-label="Lyrics">
       <div class="lyrics-bar">
+        <button class="toggle focus-toggle" id="focusbtn" aria-pressed="${focus}" title="Lyrics only · F">${ICON.panel}<span>Lyrics only</span></button>
         ${scripts.length > 1 ? `<div class="seg" role="radiogroup" aria-label="Script">${scripts.map((k) =>
           `<button role="radio" data-script="${k}" aria-checked="${k === script}" lang="${k === "Romaji" ? "en" : "ja"}">${SCRIPT_NAME[k]}</button>`).join("")}</div>
           <button class="toggle" data-romaji aria-pressed="${romaji}" ${romajiAvailable ? "" : "hidden"}>${ICON.plus}<span>Romaji</span></button>` : ""}
@@ -637,6 +696,7 @@ function renderSong(song) {
       <div class="lyrics-scroll" id="lyrics" tabindex="0" aria-label="Lyrics of ${esc(song.title)}">
         <div class="lyrics-body${lyricsMode(song) ? " sung" : ""}" id="lyricsbody" data-mode="${lyricsMode(song)}">${lyricsHtml(song)}</div>
       </div>
+      <button class="resync" id="resync" tabindex="-1" aria-hidden="true">${ICON.arrowDown}<span>Back to the current line</span></button>
     </section>
   </article>`;
 
@@ -655,7 +715,11 @@ function renderSong(song) {
   $("[data-romaji]", view)?.addEventListener("click", (e) => { store.set("romaji", e.currentTarget.getAttribute("aria-pressed") !== "true"); refreshLyrics(song); });
   $$("[data-copy]", view).forEach((b) => b.onclick = () => copy(b, $("#copy-" + b.dataset.copy, view).textContent));
   $("#lyricsbody", view).addEventListener("click", (e) => { const l = e.target.closest(".line"); if (l) seekToLine(l); });
-  $("#lyrics", view).addEventListener("keydown", (e) => { if (/^(Arrow|Page|Home|End)/.test(e.key)) followPausedUntil = Date.now() + 4000; });
+  $("#lyrics", view).addEventListener("keydown", (e) => { if (/^(Arrow|Page|Home|End)/.test(e.key)) leaveFollow(); });
+  // dragging the scrollbar only shows up as a scroll that we did not start
+  $("#lyrics", view).addEventListener("scroll", () => { leaveFollow(); renderResync(); }, { passive: true });
+  $("#resync", view).onclick = backToLine;
+  $("#focusbtn", view).onclick = toggleFocus;
   syncLyrics();
 }
 
@@ -935,6 +999,7 @@ document.addEventListener("keydown", (e) => {
   else if (k === "l") showLyrics();
   else if (k === "n") step(1);
   else if (k === "s") toggleShuffle();
+  else if (k === "f") toggleFocus();
   else if (k === "r") cycleRepeat();
   else if (k === "p") step(-1);
   else if ((e.key === "ArrowRight" || e.key === "ArrowLeft") && !e.target.matches("input[type=range]") && player.song) {

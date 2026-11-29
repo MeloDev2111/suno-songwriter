@@ -162,7 +162,11 @@ body.is-playing .on .quick .bars { display: flex; }
 
 /* ---------- Song ---------- */
 body[data-view="song"] .view { overflow: hidden; }
-.song { position: relative; isolation: isolate; overflow: hidden; display: grid; grid-template-columns: minmax(360px, 440px) minmax(0, 1fr); height: 100%; }
+.song { position: relative; isolation: isolate; overflow: hidden; display: grid; grid-template-columns: clamp(360px, 31vw, 440px) minmax(0, 1fr); height: 100%; transition: grid-template-columns .45s var(--out); }
+/* Lyrics only (karaoke): the details column folds away. */
+.song.focus { grid-template-columns: 0px minmax(0, 1fr); }
+.song-side { transition: opacity .3s, visibility .3s; }
+.song.focus .song-side { opacity: 0; visibility: hidden; padding-inline: 0; }
 .ambient { position: absolute; inset: -18%; z-index: -1; pointer-events: none; background-size: cover; background-position: center; filter: blur(110px) saturate(1.5); opacity: .34; animation: drift 46s ease-in-out infinite alternate; transition: background-image .8s; }
 .ambient.flat { background: radial-gradient(55% 45% at 22% 18%, color-mix(in oklab, var(--c-ac) 55%, transparent), transparent 70%), radial-gradient(45% 45% at 82% 75%, color-mix(in oklab, var(--c-ac) 30%, transparent), transparent 70%); filter: blur(30px); opacity: .45; }
 @keyframes drift { from { transform: scale(1.02) translate(0, 0) rotate(0deg); } to { transform: scale(1.22) translate(4%, -3%) rotate(7deg); } }
@@ -224,7 +228,16 @@ body[data-view="song"] .view { overflow: hidden; }
 .fine { font-size: 12.5px; color: var(--faint); }
 
 /* Lyrics */
-.lyrics { display: grid; grid-template-rows: auto minmax(0, 1fr); min-height: 0; background: rgb(0 0 0 / .26); }
+.lyrics { position: relative; display: grid; grid-template-rows: auto minmax(0, 1fr); min-height: 0; background: rgb(0 0 0 / .26); }
+.song.focus .lyrics-bar, .song.focus .lyrics-scroll { padding-inline: max(40px, calc((100% - 900px) / 2)); }
+.song.focus .sung .l-main { font-size: clamp(32px, 3vw, 46px); }
+.song.focus .sung .l-tr { font-size: 16px; }
+/* Back to the sung line: appears once the listener scrolls away by hand. */
+.resync { position: absolute; left: 50%; bottom: 28px; z-index: 2; display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 18px 0 14px; border-radius: 999px; background: var(--text); color: var(--ink); font-size: 14px; font-weight: 650; white-space: nowrap; box-shadow: 0 16px 32px -14px rgb(0 0 0 / .85); opacity: 0; pointer-events: none; transform: translate(-50%, 12px); transition: opacity .25s, transform .35s var(--out); }
+.resync.show { opacity: 1; pointer-events: auto; transform: translate(-50%, 0); }
+.resync:hover { transform: translate(-50%, -2px); }
+.resync svg { width: 17px; height: 17px; transition: transform .3s var(--out); }
+.resync[data-dir="up"] svg { transform: rotate(180deg); }
 .lyrics-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 14px max(40px, calc((100% - 760px) / 2)); border-bottom: 1px solid var(--line); }
 .lyrics-scroll { overflow-y: auto; padding: 44px max(40px, calc((100% - 760px) / 2)) 120px; outline: none; }
 .lyrics-scroll:focus-visible { outline: 2px solid var(--accent); outline-offset: -6px; }
@@ -257,6 +270,7 @@ body[data-view="song"] .view { overflow: hidden; }
 .toggle:hover { color: var(--text); border-color: var(--faint); }
 .toggle[aria-pressed="true"] { background: var(--text); color: var(--ink); border-color: var(--text); }
 .toggle[aria-pressed="true"] svg { transform: rotate(45deg); }
+.focus-toggle[aria-pressed="true"] svg { transform: none; }
 .toggle[hidden] { display: none; }
 .instrumental { font-size: 16px; color: var(--faint); }
 
@@ -449,6 +463,13 @@ body[data-view="song"] .view { overflow: hidden; }
   .hint { order: -5; margin-top: 6px; }
   .studio { order: -7; margin-top: 18px; }
   .lyrics { order: -4; margin-top: 28px; }
+  /* lyrics only on a phone: everything but the way back steps aside */
+  .song.focus .song-side { opacity: 1; visibility: visible; }
+  .song.focus .song-side > :not(.back) { display: none; }
+  .song.focus .lyrics { margin-top: 12px; }
+  .song.focus .lyrics-bar, .song.focus .lyrics-scroll { padding-inline: 16px; }
+  .song.focus .sung .l-main { font-size: 26px; }
+  .resync { position: fixed; bottom: calc(var(--bar) + 18px); }
   .block { order: 1; margin-top: 24px; }
   .behind { order: 2; margin-top: 24px; margin-bottom: 32px; }
   .lyrics-bar { position: sticky; top: var(--top); z-index: 3; padding: 10px 16px; gap: 8px; background: color-mix(in oklab, var(--bg) 82%, black); }
