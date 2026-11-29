@@ -7,13 +7,18 @@ Registro vivo. Lo más reciente, arriba.
 1. **Generar Bailo por ti en Suno** (festejo afroperuano, voz femenina terrosa y coro que responde) y valorarla. Lista en su `notas.md`.
 2. **Generar Te quedaste en Suno** (cumbia peruana alegre: teclado y metales al frente, sin guitarra; voz de tenor seca) y valorarla. Si funciona, entra al catálogo, sincronizada. Lista en su `notas.md`.
 3. **Escuchar la letra sincronizada de 空を砕いて:** el puente no se alineó (sus dos líneas caen pegadas al segundo estribillo). Si molesta, borrar su `v1a.mp3.lyrics.json`.
-4. **Generar へたくそ en Suno** (rock indie japonés, voz masculina ronca dentro de la mezcla) y valorarla. Es la prueba complementaria de Always Good.
-5. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
-6. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
-7. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Ya están Entre pisos, Dime con quién y Llegaste tarde.
-8. **Sincronizar la letra de las tomas nuevas** (Te quedaste, Bailo por ti, へたくそ) al guardarlas, salvo las que vayan al archivo.
+4. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
+5. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
+6. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Ya están Entre pisos, Dime con quién y Llegaste tarde.
+7. **Sincronizar la letra de las tomas nuevas** (Te quedaste, Bailo por ti) al guardarlas, salvo las que vayan al archivo.
+8. **Comprobar de oído el inicio de la letra sincronizada de へたくそ v1a:** la estrofa arranca en el segundo 1 (en la B, a los 15 s).
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-11-29 · へたくそ, al catálogo
+
+- **Se guardaron las dos tomas** (favorita v1a), con la letra sincronizada. El usuario nota una mejora clara en japonés y en el rock indie; todavía la encuentra algo genérica, pero la A tiene partes que gustaron. La receta vigente sigue.
+- **Prueba complementaria de Always Good superada:** la receta funciona también en japonés, con voz masculina y tempo medio. Las lecciones van en `guia-suno.md`.
 
 ## 2026-11-29 · Llegaste tarde, al archivo; Te quedaste, lista
 
