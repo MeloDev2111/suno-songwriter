@@ -10,8 +10,18 @@ Registro vivo. Lo más reciente, arriba.
 4. **Generar へたくそ en Suno** (rock indie japonés, voz masculina ronca dentro de la mezcla) y valorarla. Es la prueba complementaria de Always Good.
 5. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
 6. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
+7. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Por ahora solo está Entre pisos.
+8. **Publicar Song Workshop en el foro de proyectos de Discord** (texto listo en la tarea de Notion «Publicar Song Workshop en el foro de proyectos»).
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-11-29 · Archivo en la web y repo listo para el foro
+
+- **Tres niveles en la web:** recomendadas, catálogo y archivo. El archivo es una sección plegada al final, fuera de *Play all*. Lo que va al archivo lo decide el usuario tras revisar el catálogo; la IA propuso seis canciones y él prefirió no archivar ninguna todavía.
+- **No se borran paquetes generados:** llevan lecciones, y borrar audios no aligera el repo (quedan en el historial). Hoy son 130 MB en 33 tomas.
+- **Entre pisos vuelve, en el archivo,** como ejemplo de una canción que no pasó el corte (restaurada desde el historial).
+- **Repo para el foro de Chamba Lab:** el proyecto es un escaparate que busca opiniones, ideas y valoraciones, no aportes de código. Solo los colaboradores (el usuario) pueden abrir pull requests, y el ruleset «Protect main» impide borrar `main` y el force push, sin exigir PR: las canciones siguen subiendo directo a `main`.
+- **Revisión del historial (82 commits, todas las ramas):** sin tokens, llaves, `.env` ni rutas locales. Los commits publicados usan el correo *noreply* de GitHub. La rama local `backup/pre-publish` (con el correo personal) sigue sin subirse. Los MP3 llevan en sus etiquetas el usuario de Suno y el enlace a cada canción en Suno: es información pública del perfil, sin secretos.
 
 ## 2026-11-29 · Bailo por ti, primer festejo
 

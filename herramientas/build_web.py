@@ -376,6 +376,8 @@ def load_song(folder: Path) -> dict:
         "slug": folder.name,
         "recommended": rank,
         "pick": pick,
+        # `- **Estado:** archivo` in inspiracion.md: kept as an example of the process, out of the main list
+        "archived": field(inspiration, "Estado").lower().startswith("archiv"),
         "date": folder.name[:10],
         "title": title,
         "subtitle": subtitle,

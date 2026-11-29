@@ -152,6 +152,16 @@ body.is-playing .on .quick .bars { display: flex; }
 .card-sub { color: var(--muted); font-size: 14.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .card-meta { color: var(--faint); font-size: 13px; }
 .empty { color: var(--muted); padding: 40px 0; }
+.archive { margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--line); }
+.archive[hidden] { display: none; }
+.archive summary { list-style: none; display: inline-flex; align-items: center; gap: 10px; cursor: pointer; font: 700 20px/1.2 var(--body); letter-spacing: -.01em; }
+.archive summary::-webkit-details-marker { display: none; }
+.archive summary svg { width: 20px; height: 20px; color: var(--muted); transition: transform .35s var(--out); }
+.archive[open] summary svg { transform: rotate(45deg); }
+.archive summary small { font: 500 14px var(--body); color: var(--faint); }
+.archive-note { color: var(--muted); font-size: 14.5px; margin: 10px 0 24px; max-width: 60ch; }
+.archive .card { opacity: .82; transition: opacity .25s; }
+.archive .card:hover, .archive .card:focus-within { opacity: 1; }
 
 /* Now-playing bars */
 .bars { display: flex; align-items: flex-end; gap: 2px; height: 15px; }

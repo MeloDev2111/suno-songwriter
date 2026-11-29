@@ -51,7 +51,10 @@ const ICON = {
 };
 
 const songBySlug = (slug) => SONGS.find((s) => s.slug === slug);
-const playable = SONGS.filter((s) => s.takes.length);
+/* Archived songs stay listenable from their card, but Play all and next/previous skip them. */
+const playable = SONGS.filter((s) => s.takes.length && !s.archived);
+const catalog = SONGS.filter((s) => !s.archived);
+const archive = SONGS.filter((s) => s.archived);
 const coverOf = (song, take) => (take && take.cover) || (song.takes.find((t) => t.cover) || {}).cover || "";
 const takeLabel = (t) => "Take " + t.name.replace(/^v/i, "").toUpperCase();
 const takeModel = (t) => {
@@ -361,8 +364,13 @@ function renderHome() {
       </div>
       <p class="count" id="count" aria-live="polite"></p>
     </div>
-    <ol class="grid">${SONGS.map((s) => card(s)).join("")}</ol>
+    <ol class="grid">${catalog.map((s) => card(s)).join("")}</ol>
     <p class="empty" id="empty" hidden>No songs match. <button class="link" id="clear">Clear filters</button></p>
+    ${archive.length ? `<details class="archive" id="archive">
+      <summary>${ICON.plus}<span>Archive</span><small class="num">${archive.length}</small></summary>
+      <p class="archive-note">Earlier attempts that didn't make the cut, kept to show the process. Play all skips them.</p>
+      <ol class="grid">${archive.map((s) => card(s)).join("")}</ol>
+    </details>` : ""}
   </section>`;
 
   $$("[data-genre]", view).forEach((b) => b.onclick = () => { filters.genre = b.dataset.genre; applyFilters(); });
@@ -391,7 +399,8 @@ function applyFilters() {
   const visible = SONGS.filter((s) =>
     (filters.genre === "all" || s.genre === filters.genre) &&
     (!q || norm([s.title, s.subtitle, s.reading, ...s.title_parts, s.genre, s.style, LANG_NAME[s.language]].join(" ")).includes(q)));
-  queue = visible.filter((s) => s.takes.length);
+  queue = visible.filter((s) => s.takes.length && !s.archived);
+  const shown = visible.filter((s) => !s.archived);
   if (route().name !== "home") return;
   $$("[data-genre]", view).forEach((b) => b.setAttribute("aria-checked", String(b.dataset.genre === filters.genre)));
   const more = $("#moregenre", view);
@@ -404,8 +413,15 @@ function applyFilters() {
   /* The picks are a way in, not a search result: they step aside while filtering. */
   const picks = $("#picks", view);
   if (picks) picks.hidden = filters.genre !== "all" || q !== "";
-  $("#count", view).textContent = visible.length === SONGS.length ? `${SONGS.length} songs` : `${visible.length} of ${SONGS.length}`;
+  $("#count", view).textContent = shown.length === catalog.length ? `${catalog.length} songs` : `${shown.length} of ${catalog.length}`;
   $("#empty", view).hidden = visible.length > 0;
+  /* the archive answers a search too, but only shows up when something in it matches */
+  const arch = $("#archive", view);
+  if (arch) {
+    const hits = visible.filter((s) => s.archived).length;
+    arch.hidden = hits === 0;
+    if (q || filters.genre !== "all") arch.open = hits > 0;
+  }
 }
 
 function card(s) {
@@ -656,7 +672,7 @@ function renderSong(song) {
         <h1 lang="${esc(song.language)}">${esc(song.title)}</h1>
         ${song.reading ? `<p class="reading" lang="ja-Latn">${esc(song.reading)}</p>` : ""}
         <p class="subtitle">${esc(song.subtitle)}</p>
-        <p class="meta">${esc(song.genre)} · ${LANG_NAME[song.language]} · ${longDate(song.date)}</p>
+        <p class="meta">${esc(song.genre)} · ${LANG_NAME[song.language]} · ${longDate(song.date)}${song.archived ? " · From the archive" : ""}</p>
       </header>
 
       ${has ? `
