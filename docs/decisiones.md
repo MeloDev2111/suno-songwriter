@@ -4,11 +4,16 @@ Registro vivo. Lo más reciente, arriba.
 
 ## Pendientes (próximos pasos)
 
-0. **Generar Always Good en Suno** (trip-hop, voz femenina grave dentro de la mezcla) y valorarla. Qué escuchar, en su `notas.md`.
-1. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
-2. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
+1. **Generar Always Good en Suno** (trip-hop, voz femenina grave dentro de la mezcla) y valorarla. Qué escuchar, en su `notas.md`.
+2. **Generar へたくそ en Suno** (rock indie japonés, voz masculina ronca dentro de la mezcla) y valorarla. Es la prueba complementaria de Always Good.
+3. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
+4. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-11-29 · へたくそ
+
+- **Propuesta libre de la IA:** rock indie japonés sobre la envidia del que eras a los 17 (tema propuesto en Pinch Me y sin usar). Prueba la receta vigente en la otra mitad: japonés, energía media (132 BPM pedidos para unos 140 reales) y voz masculina, frente al inglés lento con voz femenina de Always Good.
 
 ## 2026-11-28 · Always Good
 
