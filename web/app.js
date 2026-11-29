@@ -427,10 +427,41 @@ function lyricOptions(song) {
   return { scripts, translations, script, translation, romajiAvailable, romaji };
 }
 
+/* The take the page is showing: the one playing if this song plays, else the one picked on the page. */
+const shownTake = (song) => (player.song === song ? player.take : pageTake);
+/* Non-empty when that take has timings: the lyrics then show as sung (see sungHtml). */
+const lyricsMode = (song) => { const i = shownTake(song), t = song.takes[i]; return t && t.sync ? `${song.slug}:${i}` : ""; };
+
+/* Synced view: the lines in the order they are sung (every chorus where it falls), no section
+   labels, bigger, with the translation small underneath. A longer silence opens more space. */
+function sungHtml(song, take) {
+  const { script, translation, romaji } = lyricOptions(song);
+  const mainLang = { Original: song.language, Hiragana: "ja", Romaji: "ja-Latn" }[script];
+  const byText = new Map();
+  for (const sec of song.sections) {
+    const orig = sec.lines.Original || [];
+    orig.forEach((line, i) => {
+      const key = normLine(line);
+      if (!byText.has(key)) byText.set(key, {
+        main: (sec.lines[script] || orig)[i] || line,
+        rom: romaji ? (sec.lines.Romaji || [])[i] : "",
+        tr: translation !== "off" ? (sec.lines[translation] || [])[i] : "",
+      });
+    });
+  }
+  return take.sync.map((l, k) => {
+    const info = byText.get(normLine(l.text)) || { main: l.text };
+    const prev = take.sync[k - 1];
+    const gap = prev && l.start - prev.end > 6 ? " after-gap" : "";
+    return `<p class="line${gap}" data-src="${esc(l.text)}"><span class="l-main" lang="${mainLang}">${esc(info.main)}</span>${info.rom ? `<span class="l-rom" lang="ja-Latn">${esc(info.rom)}</span>` : ""}${info.tr ? `<span class="l-tr" lang="${TRANSLATION_KEYS[translation]}">${esc(info.tr)}</span>` : ""}</p>`;
+  }).join("");
+}
+
 function lyricsHtml(song) {
   const { script, translation, romaji } = lyricOptions(song);
   const mainLang = { Original: song.language, Hiragana: "ja", Romaji: "ja-Latn" }[script];
   lyricMap = null; // the lines are about to be replaced
+  if (lyricsMode(song)) return sungHtml(song, song.takes[shownTake(song)]);
   const body = song.sections.map((sec) => {
     const main = sec.lines[script] || sec.lines.Original || [];
     const orig = sec.lines.Original || main;
@@ -453,6 +484,13 @@ const normLine = (s) => s.toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, ""
 function buildLyricMap(song, take) {
   const body = $("#lyricsbody", view);
   const els = $$(".line", body);
+  if (body.classList.contains("sung")) {
+    // synced view: one shown line per sung line, in the same order
+    return { body, key: `${song.slug}:${player.take}`, items: take.sync.map((l, k) => {
+      const next = take.sync[k + 1];
+      return { start: l.start, until: Math.min(next ? next.start : Infinity, Math.max(l.end, l.start + 2) + 2.5), el: els[k] };
+    }) };
+  }
   const texts = els.map((el) => normLine(el.dataset.src));
   let ptr = 0;
   const items = take.sync.map((l, k) => {
@@ -473,10 +511,20 @@ function syncLyrics() {
   const s = player.song, take = s && s.takes[player.take];
   const page = $(".song", view);
   const body = page && $("#lyricsbody", page);
+  if (body) {
+    // switching to a take with (or without) timings changes the whole view
+    const song = songBySlug(page.dataset.slug), mode = lyricsMode(song);
+    if (body.dataset.mode !== mode) {
+      body.dataset.mode = mode;
+      body.classList.toggle("sung", !!mode);
+      body.innerHTML = lyricsHtml(song);
+      activeLine = null;
+    }
+  }
   const on = body && take && take.sync && page.dataset.slug === s.slug;
-  if (!on) { if (activeLine) { activeLine.classList.remove("now"); activeLine = null; } body?.classList.remove("synced"); return; }
+  if (!on) { if (activeLine) { activeLine.classList.remove("sung-now"); activeLine = null; } body?.classList.remove("synced"); return; }
   if (!lyricMap || lyricMap.body !== body || lyricMap.key !== `${s.slug}:${player.take}`) {
-    activeLine?.classList.remove("now"); activeLine = null;
+    activeLine?.classList.remove("sung-now"); activeLine = null;
     lyricMap = buildLyricMap(s, take);
   }
   const t = audio.currentTime + 0.15;
@@ -484,10 +532,10 @@ function syncLyrics() {
   const el = hit ? hit.el : null;
   body.classList.toggle("synced", !!el);
   if (el === activeLine) return;
-  activeLine?.classList.remove("now");
+  activeLine?.classList.remove("sung-now");
   activeLine = el;
   if (!el) return;
-  el.classList.add("now");
+  el.classList.add("sung-now");
   if (Date.now() < followPausedUntil || audio.paused) return;
   const smooth = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
   const r = el.getBoundingClientRect();
@@ -587,7 +635,7 @@ function renderSong(song) {
         </div>` : ""}
       </div>
       <div class="lyrics-scroll" id="lyrics" tabindex="0" aria-label="Lyrics of ${esc(song.title)}">
-        <div class="lyrics-body" id="lyricsbody">${lyricsHtml(song)}</div>
+        <div class="lyrics-body${lyricsMode(song) ? " sung" : ""}" id="lyricsbody" data-mode="${lyricsMode(song)}">${lyricsHtml(song)}</div>
       </div>
     </section>
   </article>`;

@@ -236,8 +236,17 @@ body[data-view="song"] .view { overflow: hidden; }
 /* Synced lyrics: the sung line stays lit, the rest steps back; a click jumps to a line. */
 .lyrics-body.synced .line { opacity: .42; cursor: pointer; }
 .lyrics-body.synced .line:hover { opacity: .7; }
-.lyrics-body.synced .line.now { opacity: 1; transform: scale(1.015); }
-.line.now .l-main { color: var(--text); }
+.lyrics-body.synced .line.sung-now { opacity: 1; transform: scale(1.015); }
+.line.sung-now .l-main { color: var(--text); }
+/* Synced takes: the lyrics as sung, bigger, with no section labels and the translation small underneath. */
+.lyrics-body.sung { gap: 0; }
+.sung .line { gap: 5px; }
+.sung .line + .line { margin-top: 24px; }
+.sung .line.after-gap { margin-top: 64px; }
+.sung .l-main { font: 700 clamp(28px, 2.5vw, 38px)/1.22 var(--body); letter-spacing: -.02em; }
+.sung .l-main:lang(ja) { font: 700 clamp(26px, 2.3vw, 35px)/1.4 var(--jp); letter-spacing: .02em; }
+.sung .l-rom { font-size: 15.5px; }
+.sung .l-tr { font-size: 15px; line-height: 1.4; }
 .l-main { font: 600 clamp(22px, 1.9vw, 28px)/1.35 var(--body); letter-spacing: -.012em; text-wrap: pretty; }
 .l-main:lang(ja) { font: 700 clamp(22px, 2vw, 29px)/1.45 var(--jp); letter-spacing: .03em; }
 .l-main:lang(ja-Latn) { font-family: var(--body); }
