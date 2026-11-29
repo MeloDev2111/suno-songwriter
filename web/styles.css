@@ -231,8 +231,13 @@ body[data-view="song"] .view { overflow: hidden; }
 .lyrics-body { display: grid; gap: 44px; transition: opacity .14s; }
 .lyrics-body.fading { opacity: 0; }
 .stanza h3 { font: 650 13px/1 var(--body); color: var(--accent); margin-bottom: 16px; }
-.line { display: grid; gap: 2px; }
+.line { display: grid; gap: 2px; transition: opacity .45s var(--out), transform .45s var(--out); transform-origin: left center; }
 .line + .line { margin-top: 14px; }
+/* Synced lyrics: the sung line stays lit, the rest steps back; a click jumps to a line. */
+.lyrics-body.synced .line { opacity: .42; cursor: pointer; }
+.lyrics-body.synced .line:hover { opacity: .7; }
+.lyrics-body.synced .line.now { opacity: 1; transform: scale(1.015); }
+.line.now .l-main { color: var(--text); }
 .l-main { font: 600 clamp(22px, 1.9vw, 28px)/1.35 var(--body); letter-spacing: -.012em; text-wrap: pretty; }
 .l-main:lang(ja) { font: 700 clamp(22px, 2vw, 29px)/1.45 var(--jp); letter-spacing: .03em; }
 .l-main:lang(ja-Latn) { font-family: var(--body); }
@@ -344,6 +349,12 @@ body[data-view="song"] .view { overflow: hidden; }
 .icon { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; color: var(--muted); transition: color .2s, background .2s; }
 .icon:not(:disabled):hover { color: var(--text); background: var(--raised); }
 .icon svg { width: 21px; height: 21px; }
+/* Shuffle and repeat: lit in the accent when on, with a dot underneath like most players. */
+.icon.mode { position: relative; }
+.icon.mode svg { width: 19px; height: 19px; }
+.icon.mode[aria-pressed="true"], .icon.mode[data-mode="all"], .icon.mode[data-mode="one"] { color: var(--accent); }
+.icon.mode::after { content: ""; position: absolute; bottom: 3px; left: 50%; width: 4px; height: 4px; margin-left: -2px; border-radius: 50%; background: currentColor; opacity: 0; transform: scale(.4); transition: opacity .2s, transform .25s var(--out); }
+.icon.mode[aria-pressed="true"]::after, .icon.mode[data-mode="all"]::after, .icon.mode[data-mode="one"]::after { opacity: 1; transform: none; }
 .play { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--text); color: var(--ink); transition: transform .25s var(--out); }
 .play:hover { transform: scale(1.06); }
 .play:active { transform: scale(.93); }

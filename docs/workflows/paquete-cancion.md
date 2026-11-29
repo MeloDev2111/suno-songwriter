@@ -18,6 +18,7 @@ canciones/AAAA-MM-DD-slug-del-titulo/
 - Las traducciones cubren siempre español e inglés (salvo el idioma original). Para alfabetos no latinos, también la romanización (japonés: hiragana + romaji).
 - Tras guardar audios, analizarlos con `uv run herramientas/analizar_audio.py --save audio/<archivo>` (deja el `.analysis.json` que muestra la web).
 - Tras guardar audios o una canción nueva, regenerar la web: `uv run herramientas/build_web.py`.
+- **Letra sincronizada (opcional, por ahora solo en las recomendadas):** `uv run herramientas/sincronizar_letra.py audio/<archivo>` alinea la letra de `suno.md` con la toma y deja `<archivo>.lyrics.json`. Revisar los tiempos que imprime: un verso que dura mucho más que los demás suele ser un instrumental absorbido.
 - Los audios conservan la etiqueta de Suno (toma A = `v1a`, B = `v1b`). La toma favorita del usuario se anota en `notas.md` como `**Favorita: v1b**`, y la web la pone primero.
 - En `inspiracion.md`, el campo **Género** es una etiqueta corta en inglés (p. ej. `dream pop`): la web la usa para filtrar.
 - Los audios generados en Suno se descargan a mano a `audio/` (Suno no tiene API oficial) y sí se versionan. Mientras esté vacía, `audio/` lleva un `.gitkeep`.

@@ -353,7 +353,9 @@ def load_song(folder: Path) -> dict:
         if f.suffix.lower() not in AUDIO_EXT:
             continue
         analysis = f.with_name(f.name + ".analysis.json")
+        synced = f.with_name(f.name + ".lyrics.json")  # written by sincronizar_letra.py
         takes.append({
+            "sync": json.loads(synced.read_text(encoding="utf-8"))["lines"] if synced.exists() else None,
             "name": f.stem,
             "src": Path("..", f.relative_to(ROOT)).as_posix(),
             "cover": extract_cover(f, folder.name),

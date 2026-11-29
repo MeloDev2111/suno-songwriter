@@ -1,0 +1,151 @@
+{
+ "model": "whisper-small",
+ "language": "en",
+ "lines": [
+  {
+   "text": "Quarter in the slot at two a.m.,",
+   "start": 23.08,
+   "end": 28.1
+  },
+  {
+   "text": "the dryer hums a single note,",
+   "start": 28.1,
+   "end": 31.72
+  },
+  {
+   "text": "I watch my shirts go round and round",
+   "start": 32.02,
+   "end": 36.12
+  },
+  {
+   "text": "like they're trying to remember.",
+   "start": 37.16,
+   "end": 41.48
+  },
+  {
+   "text": "You left a sock inside my whites,",
+   "start": 42.08,
+   "end": 46.34
+  },
+  {
+   "text": "a red one, small, I didn't check,",
+   "start": 46.5,
+   "end": 49.86
+  },
+  {
+   "text": "and now the water's warm and wrong",
+   "start": 50.66,
+   "end": 55.2
+  },
+  {
+   "text": "and I just let it run.",
+   "start": 56.08,
+   "end": 60.08
+  },
+  {
+   "text": "Everything I own is pink now,",
+   "start": 61.04,
+   "end": 64.34
+  },
+  {
+   "text": "pink in the sleeves, pink in the seams,",
+   "start": 65.04,
+   "end": 70.1
+  },
+  {
+   "text": "everything I own is pink now,",
+   "start": 70.14,
+   "end": 73.62
+  },
+  {
+   "text": "and I don't wash it out.",
+   "start": 73.76,
+   "end": 99.04
+  },
+  {
+   "text": "My mother says it's just a stain,",
+   "start": 99.04,
+   "end": 103.48
+  },
+  {
+   "text": "it fades a little every time,",
+   "start": 103.56,
+   "end": 107.42
+  },
+  {
+   "text": "I wear the pink shirt to the store,",
+   "start": 108.16,
+   "end": 113.06
+  },
+  {
+   "text": "I wear it on the train.",
+   "start": 113.52,
+   "end": 117.34
+  },
+  {
+   "text": "Everything I own is pink now,",
+   "start": 117.38,
+   "end": 121.52
+  },
+  {
+   "text": "pink in the sleeves, pink in the seams,",
+   "start": 121.84,
+   "end": 126.74
+  },
+  {
+   "text": "everything I own is pink now,",
+   "start": 126.82,
+   "end": 129.9
+  },
+  {
+   "text": "and I don't wash it out.",
+   "start": 130.46,
+   "end": 145.4
+  },
+  {
+   "text": "Some nights I put the red one in",
+   "start": 145.4,
+   "end": 149.36
+  },
+  {
+   "text": "on purpose, just to see",
+   "start": 149.9,
+   "end": 153.02
+  },
+  {
+   "text": "how long a color stays",
+   "start": 153.96,
+   "end": 157.26
+  },
+  {
+   "text": "in something that was white.",
+   "start": 157.72,
+   "end": 164.1
+  },
+  {
+   "text": "Everything I own is pink now,",
+   "start": 164.1,
+   "end": 166.12
+  },
+  {
+   "text": "pink in the sleeves, pink in the seams,",
+   "start": 166.46,
+   "end": 173.28
+  },
+  {
+   "text": "everything I own is pink now,",
+   "start": 173.6,
+   "end": 176.88
+  },
+  {
+   "text": "and I don't want it out.",
+   "start": 177.18,
+   "end": 188.76
+  },
+  {
+   "text": "Quarter in the slot at two a.m.",
+   "start": 190.56,
+   "end": 197.0
+  }
+ ]
+}

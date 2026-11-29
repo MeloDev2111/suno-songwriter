@@ -36,6 +36,7 @@ Toda letra se escribe con `docs/workflows/oficio-letra.md`. Ambos terminan en un
 | `plantillas/` | plantillas del paquete |
 | `referencias/` | audios de referencia (ignorados por git) |
 | `herramientas/analizar_audio.py` | BPM, tonalidad, energía, brillo y densidad rítmica (librosa). Con `--save` escribe `<audio>.analysis.json` junto a la toma |
+| `herramientas/sincronizar_letra.py` | sincroniza la letra de una toma por línea (stable-ts + Whisper, en local) y escribe `<audio>.lyrics.json`; la web resalta la línea que suena. Por ahora, solo las recomendadas |
 | `herramientas/build_web.py` | genera `web/data.js` y `web/covers/` (ignorados por git) a partir de los paquetes |
 | `web/` | web estática del taller (inicio, canción con letra y tomas, proceso). Se abre con doble clic en `web/index.html`, sin servidor |
 | `web/og.png` · `web/og-card.html` | imagen para compartir en redes (1200×630) y la página con la que se genera (captura a ese tamaño) |

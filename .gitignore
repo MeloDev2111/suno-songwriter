@@ -10,3 +10,4 @@ __pycache__/
 web/data.js
 web/covers/
 _site/
+.playwright-cli/

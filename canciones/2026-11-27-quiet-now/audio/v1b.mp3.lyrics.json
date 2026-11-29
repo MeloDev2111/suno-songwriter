@@ -1,0 +1,111 @@
+{
+ "model": "whisper-small",
+ "language": "en",
+ "lines": [
+  {
+   "text": "I used to rerun every word I said,",
+   "start": 12.4,
+   "end": 16.2
+  },
+  {
+   "text": "three a.m., the same five minutes on repeat,",
+   "start": 17.0,
+   "end": 23.94
+  },
+  {
+   "text": "now I say goodnight and mean it.",
+   "start": 24.12,
+   "end": 28.98
+  },
+  {
+   "text": "My head is quiet now,",
+   "start": 29.08,
+   "end": 33.06
+  },
+  {
+   "text": "quiet like a room after the rain,",
+   "start": 33.42,
+   "end": 37.2
+  },
+  {
+   "text": "I don't miss the noise,",
+   "start": 38.94,
+   "end": 42.28
+  },
+  {
+   "text": "I don't miss the noise at all.",
+   "start": 44.0,
+   "end": 54.42
+  },
+  {
+   "text": "Sometimes the silence feels too big,",
+   "start": 54.44,
+   "end": 57.18
+  },
+  {
+   "text": "I reach for a worry out of habit,",
+   "start": 58.46,
+   "end": 63.58
+  },
+  {
+   "text": "and there's nothing there to hold.",
+   "start": 64.78,
+   "end": 70.48
+  },
+  {
+   "text": "My head is quiet now,",
+   "start": 70.62,
+   "end": 74.14
+  },
+  {
+   "text": "quiet like a room after the rain,",
+   "start": 74.28,
+   "end": 78.46
+  },
+  {
+   "text": "I don't miss the noise,",
+   "start": 79.5,
+   "end": 83.3
+  },
+  {
+   "text": "I don't miss the noise at all.",
+   "start": 84.06,
+   "end": 95.76
+  },
+  {
+   "text": "It took me years to learn",
+   "start": 95.76,
+   "end": 98.08
+  },
+  {
+   "text": "a thought can come and go",
+   "start": 99.78,
+   "end": 103.0
+  },
+  {
+   "text": "without me following it home.",
+   "start": 105.2,
+   "end": 111.34
+  },
+  {
+   "text": "My head is quiet now,",
+   "start": 111.66,
+   "end": 115.02
+  },
+  {
+   "text": "quiet like a room after the rain,",
+   "start": 115.2,
+   "end": 119.66
+  },
+  {
+   "text": "I don't miss the noise,",
+   "start": 120.22,
+   "end": 124.18
+  },
+  {
+   "text": "I don't miss the noise at all.",
+   "start": 125.96,
+   "end": 132.6
+  }
+ ]
+}

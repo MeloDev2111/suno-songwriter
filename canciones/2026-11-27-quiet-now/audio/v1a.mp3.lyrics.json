@@ -1,0 +1,111 @@
+{
+ "model": "whisper-small",
+ "language": "en",
+ "lines": [
+  {
+   "text": "I used to rerun every word I said,",
+   "start": 16.36,
+   "end": 19.74
+  },
+  {
+   "text": "three a.m., the same five minutes on repeat,",
+   "start": 20.12,
+   "end": 25.12
+  },
+  {
+   "text": "now I say goodnight and mean it.",
+   "start": 25.12,
+   "end": 32.94
+  },
+  {
+   "text": "My head is quiet now,",
+   "start": 33.18,
+   "end": 37.84
+  },
+  {
+   "text": "quiet like a room after the rain,",
+   "start": 38.78,
+   "end": 42.22
+  },
+  {
+   "text": "I don't miss the noise,",
+   "start": 43.8,
+   "end": 47.8
+  },
+  {
+   "text": "I don't miss the noise at all.",
+   "start": 49.1,
+   "end": 57.86
+  },
+  {
+   "text": "Sometimes the silence feels too big,",
+   "start": 57.86,
+   "end": 61.14
+  },
+  {
+   "text": "I reach for a worry out of habit,",
+   "start": 61.5,
+   "end": 65.42
+  },
+  {
+   "text": "and there's nothing there to hold.",
+   "start": 65.74,
+   "end": 74.48
+  },
+  {
+   "text": "My head is quiet now,",
+   "start": 74.48,
+   "end": 78.78
+  },
+  {
+   "text": "quiet like a room after the rain,",
+   "start": 79.7,
+   "end": 84.04
+  },
+  {
+   "text": "I don't miss the noise,",
+   "start": 85.38,
+   "end": 88.26
+  },
+  {
+   "text": "I don't miss the noise at all.",
+   "start": 89.34,
+   "end": 94.72
+  },
+  {
+   "text": "It took me years to learn",
+   "start": 94.72,
+   "end": 100.82
+  },
+  {
+   "text": "a thought can come and go",
+   "start": 101.16,
+   "end": 105.72
+  },
+  {
+   "text": "without me following it home.",
+   "start": 106.46,
+   "end": 115.22
+  },
+  {
+   "text": "My head is quiet now,",
+   "start": 115.96,
+   "end": 118.3
+  },
+  {
+   "text": "quiet like a room after the rain,",
+   "start": 119.96,
+   "end": 124.06
+  },
+  {
+   "text": "I don't miss the noise,",
+   "start": 125.68,
+   "end": 129.56
+  },
+  {
+   "text": "I don't miss the noise at all.",
+   "start": 130.76,
+   "end": 137.02
+  }
+ ]
+}

@@ -24,6 +24,8 @@ Dirección vigente de `web/`. Leer antes de tocar la interfaz.
 - **Canción:** primero la letra, el input de Suno y las referencias. *Behind the song*, plegado, solo muestra las medidas de cada toma.
 - Todo en inglés. Las notas de los paquetes (tema, decisiones, lecciones, nota de la letra) no se publican, así no hay que traducirlas.
 - **Las valoraciones del usuario no salen en la web:** `build_web.py` no exporta la *Valoración del usuario* ni la columna *¿Qué tal?* de `notas.md` (2026-11-28).
+- **Reproductor:** aleatorio (S) y repetición en tres estados, desactivada, toda la lista o esta canción (R). Se encienden con el acento y un punto debajo, y se guardan entre visitas. Sin repetición, la lista se detiene al terminar.
+- **Letra sincronizada:** si la toma tiene tiempos (`<audio>.lyrics.json`), la línea que suena queda encendida y el resto baja al 42 %. La letra se desplaza hasta dejarla a un 38 % de la altura, salvo durante 4 s después de que el usuario desplace a mano. Al hacer clic en una línea, salta a ella. En los huecos instrumentales no se resalta ninguna. Sin tiempos, la letra se queda quieta: nunca se desplaza a ciegas.
 - **Recomendadas:** bloque *Start with these* arriba del inicio, con las canciones que llevan `- **Recomendada:** N · toma` en `inspiracion.md`, en ese orden. Cada tarjeta suena con esa toma. El bloque se aparta mientras se filtra o se busca.
 
 ## Imagen para redes

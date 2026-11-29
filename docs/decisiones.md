@@ -10,6 +10,12 @@ Registro vivo. Lo más reciente, arriba.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
 
+## 2026-11-29 · Aleatorio, repetición y letra sincronizada
+
+- **Reproductor:** aleatorio y repetición (desactivada / toda la lista / esta canción), como en cualquier reproductor. Cambio de comportamiento: antes la lista se repetía sin fin; ahora se detiene al final salvo con *repetir toda la lista*.
+- **Letra sincronizada por línea con alineación automática** (`herramientas/sincronizar_letra.py`): stable-ts con Whisper *small*, en local. El texto ya se conoce, así que no se transcribe: solo se alinea. Se eligió frente al desplazamiento proporcional, que se desfasa con las intros y los instrumentales. Paquetes de PyPI de fuentes conocidas; el modelo lo descarga el paquete de OpenAI con verificación de suma.
+- **Solo en las tres recomendadas** (Pink Now, Quiet Now y Pinch Me, todas sus tomas), a pedido del usuario. El resto, más adelante. Pendiente: probar japonés (la letra de `suno.md` lleva hiragana donde la web muestra kanji, y el emparejamiento cae al orden de las líneas).
+
 ## 2026-11-29 · Always Good valorada
 
 - **Favorita: v1b,** más variada: la voz crece hasta la voz plena en el estribillo y añadió pads armónicos. Tiene partes que suenan naturales. v1a es correcta pero plana, con voz medio hablada que suena a IA todo el rato. Valoración general del usuario: buenos resultados, el proyecto va mejorando.

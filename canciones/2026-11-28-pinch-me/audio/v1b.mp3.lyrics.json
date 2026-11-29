@@ -1,0 +1,161 @@
+{
+ "model": "whisper-small",
+ "language": "en",
+ "lines": [
+  {
+   "text": "(Pinch me)",
+   "start": 10.0,
+   "end": 11.34
+  },
+  {
+   "text": "Somebody's telling the story again,",
+   "start": 12.9,
+   "end": 17.1
+  },
+  {
+   "text": "the one about the car, I know where it lands.",
+   "start": 18.48,
+   "end": 25.06
+  },
+  {
+   "text": "I laugh on cue, I hold my cup,",
+   "start": 25.06,
+   "end": 28.44
+  },
+  {
+   "text": "my face is doing all the work,",
+   "start": 28.5,
+   "end": 31.92
+  },
+  {
+   "text": "and I'm so mad, I don't know at what.",
+   "start": 31.92,
+   "end": 38.26
+  },
+  {
+   "text": "Turn it up, turn it up,",
+   "start": 38.9,
+   "end": 40.56
+  },
+  {
+   "text": "'til it hurts a little.",
+   "start": 40.68,
+   "end": 42.88
+  },
+  {
+   "text": "Pinch me (pinch me!), pinch me,",
+   "start": 42.88,
+   "end": 45.04
+  },
+  {
+   "text": "I can't feel a thing tonight.",
+   "start": 45.04,
+   "end": 47.52
+  },
+  {
+   "text": "I'm laughing at the right parts,",
+   "start": 47.74,
+   "end": 51.08
+  },
+  {
+   "text": "and I'm not even here.",
+   "start": 51.08,
+   "end": 54.46
+  },
+  {
+   "text": "You ask me if I'm good, I say I'm great,",
+   "start": 54.68,
+   "end": 57.54
+  },
+  {
+   "text": "it comes out easy, like my name.",
+   "start": 57.54,
+   "end": 60.78
+  },
+  {
+   "text": "I punch the wall out on the stairs",
+   "start": 60.78,
+   "end": 64.1
+  },
+  {
+   "text": "just to feel it, and it barely does.",
+   "start": 64.18,
+   "end": 67.94
+  },
+  {
+   "text": "Turn it up, turn it up,",
+   "start": 67.94,
+   "end": 69.52
+  },
+  {
+   "text": "'til it hurts a little.",
+   "start": 69.72,
+   "end": 71.66
+  },
+  {
+   "text": "Pinch me (pinch me!), pinch me,",
+   "start": 71.7,
+   "end": 74.04
+  },
+  {
+   "text": "I can't feel a thing tonight.",
+   "start": 74.04,
+   "end": 76.58
+  },
+  {
+   "text": "I'm laughing at the right parts,",
+   "start": 76.64,
+   "end": 79.98
+  },
+  {
+   "text": "and I'm not even here.",
+   "start": 79.98,
+   "end": 91.78
+  },
+  {
+   "text": "I'm on the ceiling, watching me,",
+   "start": 91.78,
+   "end": 96.36
+  },
+  {
+   "text": "some guy in my jacket, smiling at the party.",
+   "start": 96.42,
+   "end": 102.68
+  },
+  {
+   "text": "He looks fine, he looks fine.",
+   "start": 102.72,
+   "end": 109.82
+  },
+  {
+   "text": "Who let him wear my face?",
+   "start": 110.1,
+   "end": 115.38
+  },
+  {
+   "text": "Pinch me (pinch me!), harder, pinch me,",
+   "start": 115.38,
+   "end": 121.38
+  },
+  {
+   "text": "I can't feel a thing tonight.",
+   "start": 121.46,
+   "end": 124.54
+  },
+  {
+   "text": "I'm laughing at the right parts,",
+   "start": 124.58,
+   "end": 127.5
+  },
+  {
+   "text": "and I swear I'm almost here.",
+   "start": 127.68,
+   "end": 134.64
+  },
+  {
+   "text": "(Pinch me)",
+   "start": 134.64,
+   "end": 136.72
+  }
+ ]
+}

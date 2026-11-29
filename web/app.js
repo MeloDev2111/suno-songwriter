@@ -42,6 +42,9 @@ const ICON = {
   out: svg('<path d="M14 5h5v5m0-5-8 8M17 14v4a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 5 18V8.5A1.5 1.5 0 0 1 6.5 7H10"/>'),
   chevron: svg('<path d="m7 10 5 5 5-5"/>'),
   plus: svg('<path d="M12 5v14M5 12h14"/>'),
+  shuffle: svg('<path d="M3.5 7H7c1.9 0 3 .9 4.1 2.6l2.3 4.8C14.5 16.1 15.6 17 17.5 17h3M3.5 17H7c1.3 0 2.2-.4 3-1.2M14 8.2c.8-.8 1.7-1.2 3-1.2h3.5"/><path d="m18 4.5 2.5 2.5L18 9.5m0 5 2.5 2.5-2.5 2.5"/>'),
+  repeat: svg('<path d="M4.5 11.5v-1A3.5 3.5 0 0 1 8 7h11.5"/><path d="m16.5 4 3 3-3 3"/><path d="M19.5 12.5v1A3.5 3.5 0 0 1 16 17H4.5"/><path d="m7.5 20-3-3 3-3"/>'),
+  repeatOne: svg('<path d="M4.5 11.5v-1A3.5 3.5 0 0 1 8 7h11.5"/><path d="m16.5 4 3 3-3 3"/><path d="M19.5 12.5v1A3.5 3.5 0 0 1 16 17H4.5"/><path d="m7.5 20-3-3 3-3"/><path d="M11 11l1.3-.9v4.4"/>'),
 };
 
 const songBySlug = (slug) => SONGS.find((s) => s.slug === slug);
@@ -80,8 +83,12 @@ function paintForRoute() {
 
 /* ---------- Player ---------- */
 
-const player = { song: null, take: 0 };
+const REPEAT = ["off", "all", "one"];
+const player = { song: null, take: 0, shuffle: store.get("shuffle", false), repeat: store.get("repeat", "off") };
+if (!REPEAT.includes(player.repeat)) player.repeat = "off";
 let queue = playable;
+const played = new Set();   // slugs heard in this shuffle round
+const history = [];         // songs left behind with "next", so "previous" can go back under shuffle
 
 function load(song, takeIndex = 0, { autoplay = true, keepTime = false } = {}) {
   if (!song || !song.takes.length) return;
@@ -89,6 +96,7 @@ function load(song, takeIndex = 0, { autoplay = true, keepTime = false } = {}) {
   const wasPlaying = !audio.paused;
   player.song = song;
   player.take = takeIndex;
+  played.add(song.slug);
   audio.src = song.takes[takeIndex].src;
   if (keepTime) {
     audio.addEventListener("loadedmetadata", () => {
@@ -106,14 +114,59 @@ function toggle() {
   audio.paused ? audio.play().catch(() => {}) : audio.pause();
 }
 
-function step(dir) {
+/* The song after (dir 1) or before (dir -1) the current one. `auto` is the end of a song:
+   then the list stops at its end unless repeat is "all". Null means stop. */
+function neighbour(dir, auto) {
+  const list = queue.includes(player.song) ? queue : playable;
+  if (player.shuffle) {
+    if (dir < 0) return history.pop() || null;
+    let pool = list.filter((s) => s !== player.song && !played.has(s.slug));
+    if (!pool.length) {
+      if (auto && player.repeat !== "all") return null;
+      played.clear();
+      pool = list.filter((s) => s !== player.song);
+    }
+    return pool[Math.floor(Math.random() * pool.length)] || null;
+  }
+  const j = list.indexOf(player.song) + dir;
+  if (auto && j >= list.length && player.repeat !== "all") return null;
+  return list[(j + list.length) % list.length];
+}
+
+function step(dir, { auto = false } = {}) {
   if (!player.song) return toggle();
   if (dir < 0 && audio.currentTime > 3) { audio.currentTime = 0; return; }
-  const list = queue.includes(player.song) ? queue : playable;
-  const i = list.indexOf(player.song);
-  const nextSong = list[(i + dir + list.length) % list.length];
+  const nextSong = neighbour(dir, auto);
+  if (!nextSong) { if (dir < 0) audio.currentTime = 0; return; }
+  if (dir > 0) history.push(player.song);
   load(nextSong, 0);
   if (route().name === "song") go(`#/song/${nextSong.slug}`);
+}
+
+function renderModes() {
+  const sh = $("#shuffle"), rp = $("#repeat");
+  sh.innerHTML = ICON.shuffle;
+  sh.setAttribute("aria-pressed", String(player.shuffle));
+  sh.setAttribute("aria-label", `Shuffle ${player.shuffle ? "on" : "off"} (S)`);
+  rp.innerHTML = player.repeat === "one" ? ICON.repeatOne : ICON.repeat;
+  rp.dataset.mode = player.repeat;
+  rp.setAttribute("aria-label", `Repeat: ${{ off: "off", all: "all songs", one: "this song" }[player.repeat]} (R)`);
+}
+
+function toggleShuffle() {
+  player.shuffle = !player.shuffle;
+  played.clear(); history.length = 0;
+  if (player.song) played.add(player.song.slug);
+  store.set("shuffle", player.shuffle);
+  renderModes();
+  toast(player.shuffle ? "Shuffle on" : "Shuffle off");
+}
+
+function cycleRepeat() {
+  player.repeat = REPEAT[(REPEAT.indexOf(player.repeat) + 1) % REPEAT.length];
+  store.set("repeat", player.repeat);
+  renderModes();
+  toast({ off: "Repeat off", all: "Repeat all songs", one: "Repeat this song" }[player.repeat]);
 }
 
 function selectTake(index) {
@@ -174,6 +227,7 @@ function renderBar() {
     const mine = player.song && player.song.slug === big.dataset.slug && playing;
     big.innerHTML = (mine ? ICON.pause : ICON.play) + `<span>${mine ? "Pause" : "Play"}</span>`;
   }
+  syncLyrics();
 }
 
 function renderVolume() {
@@ -376,15 +430,91 @@ function lyricOptions(song) {
 function lyricsHtml(song) {
   const { script, translation, romaji } = lyricOptions(song);
   const mainLang = { Original: song.language, Hiragana: "ja", Romaji: "ja-Latn" }[script];
+  lyricMap = null; // the lines are about to be replaced
   const body = song.sections.map((sec) => {
     const main = sec.lines[script] || sec.lines.Original || [];
+    const orig = sec.lines.Original || main;
     const tr = translation !== "off" ? sec.lines[translation] || [] : [];
     const rom = romaji ? sec.lines.Romaji || [] : [];
-    const rows = main.map((line, i) => `<p class="line"><span class="l-main" lang="${mainLang}">${esc(line)}</span>${rom[i] ? `<span class="l-rom" lang="ja-Latn">${esc(rom[i])}</span>` : ""}${tr[i] ? `<span class="l-tr" lang="${TRANSLATION_KEYS[translation]}">${esc(tr[i])}</span>` : ""}</p>`).join("");
+    const rows = main.map((line, i) => `<p class="line" data-src="${esc(orig[i] || line)}"><span class="l-main" lang="${mainLang}">${esc(line)}</span>${rom[i] ? `<span class="l-rom" lang="ja-Latn">${esc(rom[i])}</span>` : ""}${tr[i] ? `<span class="l-tr" lang="${TRANSLATION_KEYS[translation]}">${esc(tr[i])}</span>` : ""}</p>`).join("");
     return `<section class="stanza"><h3>${esc(sec.label)}</h3>${rows || `<p class="instrumental">Instrumental</p>`}</section>`;
   }).join("");
   return body;
 }
+
+/* ---------- Synced lyrics ----------
+   A take may carry `sync`: the sung lines (every repeated chorus included) with their start
+   and end, from sincronizar_letra.py. The page may show a chorus once, so each sung line is
+   matched to the next shown line with the same text, wrapping back for repeats. */
+
+let lyricMap = null, activeLine = null, followPausedUntil = 0;
+const normLine = (s) => s.toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+
+function buildLyricMap(song, take) {
+  const body = $("#lyricsbody", view);
+  const els = $$(".line", body);
+  const texts = els.map((el) => normLine(el.dataset.src));
+  let ptr = 0;
+  const items = take.sync.map((l, k) => {
+    const t = normLine(l.text);
+    let j = texts.indexOf(t, ptr);
+    if (j < 0) j = texts.indexOf(t);
+    if (j < 0) j = Math.min(ptr, els.length - 1); // text differs (e.g. hiragana in Suno): keep the order
+    ptr = j + 1;
+    const next = take.sync[k + 1];
+    // a line stays lit until the next one starts, but not through a long instrumental
+    const until = Math.min(next ? next.start : Infinity, Math.max(l.end, l.start + 2) + 2.5);
+    return { start: l.start, until, el: els[j] };
+  });
+  return { body, key: `${song.slug}:${player.take}`, items };
+}
+
+function syncLyrics() {
+  const s = player.song, take = s && s.takes[player.take];
+  const page = $(".song", view);
+  const body = page && $("#lyricsbody", page);
+  const on = body && take && take.sync && page.dataset.slug === s.slug;
+  if (!on) { if (activeLine) { activeLine.classList.remove("now"); activeLine = null; } body?.classList.remove("synced"); return; }
+  if (!lyricMap || lyricMap.body !== body || lyricMap.key !== `${s.slug}:${player.take}`) {
+    activeLine?.classList.remove("now"); activeLine = null;
+    lyricMap = buildLyricMap(s, take);
+  }
+  const t = audio.currentTime + 0.15;
+  const hit = lyricMap.items.find((x) => t >= x.start && t < x.until);
+  const el = hit ? hit.el : null;
+  body.classList.toggle("synced", !!el);
+  if (el === activeLine) return;
+  activeLine?.classList.remove("now");
+  activeLine = el;
+  if (!el) return;
+  el.classList.add("now");
+  if (Date.now() < followPausedUntil || audio.paused) return;
+  const smooth = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+  const r = el.getBoundingClientRect();
+  if (matchMedia("(max-width: 820px)").matches) {
+    // the page itself scrolls: follow only while the lyrics are on screen
+    const lyr = $(".lyrics", page).getBoundingClientRect();
+    if (lyr.top < innerHeight && lyr.bottom > 0) window.scrollBy({ top: r.top - innerHeight * 0.38, behavior: smooth });
+  } else {
+    const sc = $("#lyrics", page), box = sc.getBoundingClientRect();
+    sc.scrollTo({ top: sc.scrollTop + (r.top - box.top) - sc.clientHeight * 0.38, behavior: smooth });
+  }
+}
+
+/* Clicking a synced line jumps to the next time it is sung (or the first). */
+function seekToLine(el) {
+  const s = player.song;
+  if (!lyricMap || !s || $(".song", view)?.dataset.slug !== s.slug) return;
+  const times = lyricMap.items.filter((x) => x.el === el);
+  if (!times.length) return;
+  const hit = times.find((x) => x.start > audio.currentTime + 0.5) || times[0];
+  audio.currentTime = Math.max(0, hit.start - 0.2);
+  followPausedUntil = 0;
+  if (audio.paused) audio.play().catch(() => {});
+}
+
+// reading ahead by hand pauses the follow for a few seconds
+["wheel", "touchmove"].forEach((e) => addEventListener(e, () => { followPausedUntil = Date.now() + 4000; }, { passive: true }));
 
 function takeInfo(t) {
   if (!t) return "";
@@ -476,6 +606,9 @@ function renderSong(song) {
   $$("[data-translation]", view).forEach((b) => b.onclick = () => { store.set("translation:" + song.language, b.dataset.translation); refreshLyrics(song); });
   $("[data-romaji]", view)?.addEventListener("click", (e) => { store.set("romaji", e.currentTarget.getAttribute("aria-pressed") !== "true"); refreshLyrics(song); });
   $$("[data-copy]", view).forEach((b) => b.onclick = () => copy(b, $("#copy-" + b.dataset.copy, view).textContent));
+  $("#lyricsbody", view).addEventListener("click", (e) => { const l = e.target.closest(".line"); if (l) seekToLine(l); });
+  $("#lyrics", view).addEventListener("keydown", (e) => { if (/^(Arrow|Page|Home|End)/.test(e.key)) followPausedUntil = Date.now() + 4000; });
+  syncLyrics();
 }
 
 /* Only the lyrics change: keep the reading position and cross-fade the text. */
@@ -494,6 +627,7 @@ function refreshLyrics(song) {
     bodyEl.innerHTML = lyricsHtml(song);
     if (!mobile) scroller.scrollTop = ratio * (scroller.scrollHeight - scroller.clientHeight);
     bodyEl.classList.remove("fading");
+    activeLine = null; syncLyrics();
   }, 140);
 }
 
@@ -705,6 +839,8 @@ function showLyrics() {
 $("#play").onclick = toggle;
 $("#prev").innerHTML = ICON.prev; $("#prev").onclick = () => step(-1);
 $("#next").innerHTML = ICON.next; $("#next").onclick = () => step(1);
+$("#shuffle").onclick = toggleShuffle;
+$("#repeat").onclick = cycleRepeat;
 $("#lyricsbtn").innerHTML = ICON.mic; $("#lyricsbtn").onclick = showLyrics;
 $("#now").onclick = () => player.song && go(`#/song/${player.song.slug}`);
 $("#seek").addEventListener("input", (e) => { seeking = true; if (audio.duration) audio.currentTime = (e.target.value / 1000) * audio.duration; renderBar(); });
@@ -726,7 +862,10 @@ $("#mute").onclick = () => {
 };
 audio.addEventListener("volumechange", () => { store.set("vol", audio.volume); store.set("muted", audio.muted); renderVolume(); });
 ["timeupdate", "loadedmetadata", "play", "pause", "emptied", "durationchange"].forEach((e) => audio.addEventListener(e, renderBar));
-audio.addEventListener("ended", () => step(1));
+audio.addEventListener("ended", () => {
+  if (player.repeat === "one") { audio.currentTime = 0; audio.play().catch(() => {}); }
+  else step(1, { auto: true });
+});
 audio.addEventListener("error", () => { if (player.song) toast("This take could not be loaded"); });
 
 document.addEventListener("keydown", (e) => {
@@ -747,6 +886,8 @@ document.addEventListener("keydown", (e) => {
   else if (k === "t") { pageTake = (player.take + 1) % (player.song?.takes.length || 1); selectTake(); }
   else if (k === "l") showLyrics();
   else if (k === "n") step(1);
+  else if (k === "s") toggleShuffle();
+  else if (k === "r") cycleRepeat();
   else if (k === "p") step(-1);
   else if ((e.key === "ArrowRight" || e.key === "ArrowLeft") && !e.target.matches("input[type=range]") && player.song) {
     e.preventDefault(); audio.currentTime = Math.max(0, audio.currentTime + (e.key === "ArrowRight" ? 5 : -5));
@@ -755,6 +896,6 @@ document.addEventListener("keydown", (e) => {
 
 window.addEventListener("hashchange", render);
 paint(null);
-renderNow(); renderWave(); renderBar(); renderVolume();
+renderNow(); renderWave(); renderBar(); renderVolume(); renderModes();
 if (!SONGS.length) view.innerHTML = `<section class="missing"><h1>No songs yet</h1><p>Run <code>uv run herramientas/build_web.py</code> to build the data.</p></section>`;
 else render();
