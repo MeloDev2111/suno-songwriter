@@ -11,6 +11,8 @@ Dirección vigente de `web/`. Leer antes de tocar la interfaz.
 - **Títulos:** Anybody **estrecha** (75–82 % de ancho, peso 780–850), con voz de cartel de concierto. Solo en titulares grandes: marca, H1, nombre de la canción en su página y nombres de fase. En el catálogo, los títulos van en Hanken Grotesk. La versión ancha y muy pesada se descartó porque parecía el típico *landing* generado por IA.
 - **Texto:** Hanken Grotesk, también en la letra de las canciones y en los subtítulos pequeños.
 - **Japonés:** Dela Gothic One solo en los títulos grandes; Zen Kaku Gothic New en la letra y en los títulos pequeños.
+- **Coreano (2026-11-29):** Black Han Sans en los títulos grandes, el equivalente de Dela Gothic One, y Gothic A1 en la letra y los títulos pequeños, con `word-break: keep-all` para no cortar palabras. **Un título que ya está en inglés** (algo habitual en el K-pop: *Still One*) va con las fuentes de la casa, aunque la canción sea en coreano.
+- **Romanización:** el bloque *Romaji* (japonés) o *Romanization* (coreano) de `traducciones.md` es una escritura más y también se puede mostrar bajo cada línea. No se repite en las líneas que ya están en inglés.
 - **Prohibidas** (fuentes por defecto de la IA, según Impeccable): Fraunces, Playfair, Cormorant, Lora, Crimson, Newsreader, Syne, Space Grotesk, Space Mono, IBM Plex, Inter como titular, DM Sans o DM Serif, Outfit, Plus Jakarta Sans e Instrument Sans.
 
 ## Reglas

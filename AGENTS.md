@@ -24,7 +24,7 @@ Toda letra se escribe con `docs/workflows/oficio-letra.md`. Ambos terminan en un
 - **Copyright:** nada de nombres de artistas en el prompt de estilo. Composición siempre original.
 - **El usuario no habla japonés:** al mostrar un borrador, resume en español qué dice cada sección.
 - `suno.md` contiene solo lo que se pega en Suno, siempre en su versión vigente.
-- Traducciones: español + inglés siempre; japonés también con hiragana + romaji.
+- Traducciones: español + inglés siempre; japonés también con hiragana + romaji; coreano con la romanización revisada (bloque **Romanization**).
 - No descargar audio de YouTube ni de otras plataformas; los audios los aporta el usuario.
 - Idioma: documentación y conversación en español. **El código va en inglés** (nombres, comentarios y textos de la interfaz); las rutas del repo y el contenido de los paquetes siguen en español.
 

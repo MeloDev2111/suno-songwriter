@@ -86,6 +86,22 @@ Guitarras de acordes potentes con sintetizador y cuerdas, estribillos de himno e
 |---|---|---|---|---|---|
 | Kudai (la banda en general: *Vuelo*, 2004; *Sobrevive*, 2006; *Nadha*, 2008) | [Wikipedia](https://en.wikipedia.org/wiki/Kudai) | — | — (sin audio ni BPM verificado) | voz femenina con armonías masculinas, estrofa contenida y estribillo de himno, imperativos y un «tú» | Esta noche no (base) |
 
+## K-pop de grupo femenino
+Coreano con ganchos y frases en inglés (un 20–30 %), voces que se turnan, gancho corto que suena antes de significar. Dos caras: el pop alegre y juguetón de mediados de los 2010 y el pop contenido, de club suave, de los 2020.
+
+| Canción · artista | Link | Créditos | Datos | Qué tiene | Usada en |
+|---|---|---|---|---|---|
+| TT · Twice (2016) | [Wikipedia](https://en.wikipedia.org/wiki/TT_(song)), [The Bias List](https://thebiaslist.com/2016/10/24/song-review-twice-tt/) | música de Black Eyed Pilseung, arreglo de Rado, letra de Sam Lewis (JYP) | ⚠️ ~130 BPM (bases automáticas); tonalidad no encontrada | electropop sobre *deep house* entrecortado, gancho-emoticón, melodía que esquiva el clímax, frustración tierna con humor | Still One (base) |
+| Ditto · NewJeans (2022) | [Wikipedia](https://en.wikipedia.org/wiki/Ditto_(song)), [NPR](https://www.npr.org/sections/now-playing/2022/12/20/1144466773/newjeans-ditto) | producción de 250, música de 250 y Ylva Dimberg (ADOR) | ⚠️ ~130–134 BPM; Fa# menor según [Hooktheory](https://hooktheory.com/theorytab/view/newjeans/ditto) | Baltimore club suavizado, voz aireada y contenida, nostalgia de invierno | Same Pose (base) |
+
+## Urbano latino (pendiente)
+Propuestas del usuario para más adelante (2026-11-29). La IA recomendó empezar por el K-pop: el rap y el reguetón en español son lo que más delata la IA en Suno.
+
+| Canción · artista | Link | Créditos | Datos | Qué tiene | Usada en |
+|---|---|---|---|---|---|
+| BZRP Music Sessions · Bizarrap (formato, no una canción) | [The Clinic](https://www.theclinic.cl/2023/07/12/bizarrap-en-cifras-top-10-de-sus-sesiones-mas-exitosas/), [Grammy.com](https://www.grammy.com/news/bizarrap-essential-bzrp-sessions-snow-tha-product-arcangel-shakira-nathy-peluso-videos/) | productor argentino de trap, electrónica y hip hop; cada sesión, con un invitado | — | el estilo cambia con cada invitado. Idea: una sesión cantada y melódica (como la de Quevedo, vol. 52), con arranque mínimo, cambio de base a mitad y caída fuerte | — |
+| Estar enamorado · Golpe a Golpe (2011) | [YouTube](https://www.youtube.com/watch?v=Tr6oZwrnn3Q), [biografía](https://buenamusica.com/golpe-a-golpe/biografia) | dúo colombiano de Medellín, pioneros del reguetón en Colombia; álbum *Más lunáticos* | — (sin audio) | reguetón romántico de principios de los 2010 | — |
+
 ## Sin clasificar
 Referencias que gustaron pero de las que no se encontró información; pendientes de que el usuario describa cómo suenan.
 

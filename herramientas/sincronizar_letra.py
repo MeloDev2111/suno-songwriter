@@ -24,7 +24,7 @@ import re
 import sys
 from pathlib import Path
 
-LANGUAGES = {"español": "es", "inglés": "en", "japonés": "ja"}
+LANGUAGES = {"español": "es", "inglés": "en", "japonés": "ja", "coreano": "ko"}
 
 
 def sung_lines(package: Path) -> list[str]:

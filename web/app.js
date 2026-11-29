@@ -15,8 +15,16 @@ const norm = (s) => String(s).normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerC
 const clock = (t) => (isFinite(t) && t >= 0 ? `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, "0")}` : "0:00");
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const longDate = (d) => `${MONTHS[+d.slice(5, 7) - 1]} ${+d.slice(8, 10)}, ${d.slice(0, 4)}`;
-const LANG_NAME = { ja: "Japanese", es: "Spanish", en: "English", pt: "Portuguese", xx: "Other" };
-const SCRIPT_NAME = { Original: "日本語", Hiragana: "ひらがな", Romaji: "Romaji" };
+const LANG_NAME = { ja: "Japanese", ko: "Korean", es: "Spanish", en: "English", pt: "Portuguese", xx: "Other" };
+/* Songs in a non-Latin script show it, a phonetic spelling and a romanization (the "Romaji"
+   or "Romanization" block of traducciones.md), which can also sit under each line. */
+const SCRIPTS = { ja: ["Original", "Hiragana", "Romaji"], ko: ["Original", "Romanization"] };
+const ROMAN = { ja: "Romaji", ko: "Romanization" };
+const NATIVE = { ja: "日本語", ko: "한국어" };
+const scriptName = (song, k) => (k === "Original" ? NATIVE[song.language] : k === "Hiragana" ? "ひらがな" : k);
+const scriptLang = (song, k) => (k === ROMAN[song.language] ? `${song.language}-Latn` : song.language);
+/* A title already in English (K-pop often has one) is set in the house fonts, not the script's. */
+const titleLang = (song) => (/^[ -~]*$/.test(song.title) ? "en" : esc(song.language));
 const TRANSLATION_KEYS = { English: "en", "Español": "es" };
 const OPTION_NAME = { "vocal gender": "Vocals", "duración": "Length", "duration": "Length" };
 const NEUTRAL = { bg: "#17161a", raised: "#212024", line: "#34323a", accent: "#f0b15a", muted: "#c9c4bc", faint: "#9d978e" };
@@ -73,13 +81,12 @@ const setDownload = (a, song, t) => {
 };
 const durationOf = (song) => { const a = song.takes[0] && song.takes[0].analysis; return a ? clock(a.duration) : ""; };
 const requestedBpm = (song) => { const m = song.style.match(/(\d{2,3})\s*BPM/i); return m ? +m[1] : null; };
-const isJa = (song) => song.language === "ja";
 
 function cover(song, take, cls = "") {
   const src = coverOf(song, take);
   const c = song.colors;
   if (src) return `<span class="cover ${cls}"><img src="${esc(src)}" alt="" decoding="async"></span>`;
-  return `<span class="cover ph ${cls}" style="--c-bg:${c.raised}; --c-ac:${c.accent}" aria-hidden="true"><b lang="${esc(song.language)}">${esc(song.title)}</b></span>`;
+  return `<span class="cover ph ${cls}" style="--c-bg:${c.raised}; --c-ac:${c.accent}" aria-hidden="true"><b lang="${titleLang(song)}">${esc(song.title)}</b></span>`;
 }
 
 /* ---------- Room colour: the cover paints the page ---------- */
@@ -201,7 +208,7 @@ function renderNow() {
   } else {
     const t = s.takes[player.take];
     now.disabled = false;
-    now.innerHTML = `${cover(s, t)}<span class="now-text"><b lang="${esc(s.language)}">${esc(s.title)}</b><small>${esc(s.subtitle)}</small></span>`;
+    now.innerHTML = `${cover(s, t)}<span class="now-text"><b lang="${titleLang(s)}">${esc(s.title)}</b><small>${esc(s.subtitle)}</small></span>`;
   }
   const pick = $("#takepick");
   pick.hidden = !s || s.takes.length < 2;
@@ -433,7 +440,7 @@ function card(s) {
         ${has ? `<button class="quick" data-quickplay="${esc(s.slug)}" aria-label="Play ${esc(s.title)}">${ICON.play}<span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button>`
               : `<span class="badge">In the studio</span>`}
       </span>
-      <span class="card-title" lang="${esc(s.language)}">${esc(s.title)}</span>
+      <span class="card-title" lang="${titleLang(s)}">${esc(s.title)}</span>
       <span class="card-sub">${esc(s.subtitle)}</span>
       <span class="card-meta">${esc(s.genre)} · ${LANG_NAME[s.language]}${has ? ` · <span class="num">${durationOf(s)}</span>` : ""}</span>
     </a>
@@ -446,15 +453,16 @@ let pageTake = 0;
 
 function lyricOptions(song) {
   const has = (k) => song.sections.some((sec) => sec.lines[k]);
-  const scripts = isJa(song) ? ["Original", "Hiragana", "Romaji"].filter(has) : [];
+  const scripts = (SCRIPTS[song.language] || []).filter(has);
   const translations = Object.keys(TRANSLATION_KEYS).filter((k) => TRANSLATION_KEYS[k] !== song.language && has(k));
   let script = store.get("script", "Original");
   if (!scripts.includes(script)) script = "Original";
   let translation = store.get("translation:" + song.language, song.language === "en" ? "off" : "English");
   if (translation !== "off" && !translations.includes(translation)) translation = translations[0] || "off";
-  const romajiAvailable = isJa(song) && script !== "Romaji" && has("Romaji");
+  const roman = ROMAN[song.language];
+  const romajiAvailable = !!roman && script !== roman && has(roman);
   const romaji = romajiAvailable && store.get("romaji", false);
-  return { scripts, translations, script, translation, romajiAvailable, romaji };
+  return { scripts, translations, script, translation, romajiAvailable, romaji, roman };
 }
 
 /* The take the page is showing: the one playing if this song plays, else the one picked on the page. */
@@ -465,8 +473,8 @@ const lyricsMode = (song) => { const i = shownTake(song), t = song.takes[i]; ret
 /* Synced view: the lines in the order they are sung (every chorus where it falls), no section
    labels, bigger, with the translation small underneath. A longer silence opens more space. */
 function sungHtml(song, take) {
-  const { script, translation, romaji } = lyricOptions(song);
-  const mainLang = { Original: song.language, Hiragana: "ja", Romaji: "ja-Latn" }[script];
+  const { script, translation, romaji, roman } = lyricOptions(song);
+  const mainLang = scriptLang(song, script), romLang = `${song.language}-Latn`;
   const byText = new Map();
   for (const sec of song.sections) {
     const orig = sec.lines.Original || [];
@@ -474,7 +482,7 @@ function sungHtml(song, take) {
       const key = normLine(line);
       if (!byText.has(key)) byText.set(key, {
         main: (sec.lines[script] || orig)[i] || line,
-        rom: romaji ? (sec.lines.Romaji || [])[i] : "",
+        rom: romaji && (sec.lines[roman] || [])[i] !== line ? (sec.lines[roman] || [])[i] : "", // an English line needs no romanization
         tr: translation !== "off" ? (sec.lines[translation] || [])[i] : "",
       });
     });
@@ -483,21 +491,21 @@ function sungHtml(song, take) {
     const info = byText.get(normLine(l.text)) || { main: l.text };
     const prev = take.sync[k - 1];
     const gap = prev && l.start - prev.end > 6 ? " after-gap" : "";
-    return `<p class="line${gap}" data-src="${esc(l.text)}"><span class="l-main" lang="${mainLang}">${esc(info.main)}</span>${info.rom ? `<span class="l-rom" lang="ja-Latn">${esc(info.rom)}</span>` : ""}${info.tr ? `<span class="l-tr" lang="${TRANSLATION_KEYS[translation]}">${esc(info.tr)}</span>` : ""}</p>`;
+    return `<p class="line${gap}" data-src="${esc(l.text)}"><span class="l-main" lang="${mainLang}">${esc(info.main)}</span>${info.rom ? `<span class="l-rom" lang="${romLang}">${esc(info.rom)}</span>` : ""}${info.tr ? `<span class="l-tr" lang="${TRANSLATION_KEYS[translation]}">${esc(info.tr)}</span>` : ""}</p>`;
   }).join("");
 }
 
 function lyricsHtml(song) {
-  const { script, translation, romaji } = lyricOptions(song);
-  const mainLang = { Original: song.language, Hiragana: "ja", Romaji: "ja-Latn" }[script];
+  const { script, translation, romaji, roman } = lyricOptions(song);
+  const mainLang = scriptLang(song, script), romLang = `${song.language}-Latn`;
   lyricMap = null; // the lines are about to be replaced
   if (lyricsMode(song)) return sungHtml(song, song.takes[shownTake(song)]);
   const body = song.sections.map((sec) => {
     const main = sec.lines[script] || sec.lines.Original || [];
     const orig = sec.lines.Original || main;
     const tr = translation !== "off" ? sec.lines[translation] || [] : [];
-    const rom = romaji ? sec.lines.Romaji || [] : [];
-    const rows = main.map((line, i) => `<p class="line" data-src="${esc(orig[i] || line)}"><span class="l-main" lang="${mainLang}">${esc(line)}</span>${rom[i] ? `<span class="l-rom" lang="ja-Latn">${esc(rom[i])}</span>` : ""}${tr[i] ? `<span class="l-tr" lang="${TRANSLATION_KEYS[translation]}">${esc(tr[i])}</span>` : ""}</p>`).join("");
+    const rom = romaji ? sec.lines[roman] || [] : [];
+    const rows = main.map((line, i) => `<p class="line" data-src="${esc(orig[i] || line)}"><span class="l-main" lang="${mainLang}">${esc(line)}</span>${rom[i] && rom[i] !== orig[i] ? `<span class="l-rom" lang="${romLang}">${esc(rom[i])}</span>` : ""}${tr[i] ? `<span class="l-tr" lang="${TRANSLATION_KEYS[translation]}">${esc(tr[i])}</span>` : ""}</p>`).join("");
     return `<section class="stanza"><h3>${esc(sec.label)}</h3>${rows || `<p class="instrumental">Instrumental</p>`}</section>`;
   }).join("");
   return body;
@@ -657,7 +665,7 @@ function takeInfo(t) {
 function renderSong(song) {
   if (!song) { view.innerHTML = `<section class="missing"><h1>Song not found</h1><a class="btn" href="#/">Back to songs</a></section>`; return; }
   pageTake = player.song === song ? player.take : 0;
-  const { scripts, translations, script, translation, romajiAvailable, romaji } = lyricOptions(song);
+  const { scripts, translations, script, translation, romajiAvailable, romaji, roman } = lyricOptions(song);
   const has = song.takes.length > 0;
   const options = song.options.filter((o) => OPTION_NAME[o.label.toLowerCase()]);
   following = true;
@@ -669,8 +677,8 @@ function renderSong(song) {
       <a class="back" href="#/">${ICON.back}<span>Songs</span></a>
       <div class="song-art">${cover(song, song.takes[pageTake], "big")}</div>
       <header class="song-titles">
-        <h1 lang="${esc(song.language)}">${esc(song.title)}</h1>
-        ${song.reading ? `<p class="reading" lang="ja-Latn">${esc(song.reading)}</p>` : ""}
+        <h1 lang="${titleLang(song)}">${esc(song.title)}</h1>
+        ${song.reading ? `<p class="reading" lang="${esc(song.language)}-Latn">${esc(song.reading)}</p>` : ""}
         <p class="subtitle">${esc(song.subtitle)}</p>
         <p class="meta">${esc(song.genre)} · ${LANG_NAME[song.language]} · ${longDate(song.date)}${song.archived ? " · From the archive" : ""}</p>
       </header>
@@ -713,8 +721,8 @@ function renderSong(song) {
       <div class="lyrics-bar">
         <button class="toggle focus-toggle" id="focusbtn" aria-pressed="${focus}" title="Lyrics only · F">${ICON.panel}<span>Lyrics only</span></button>
         ${scripts.length > 1 ? `<div class="seg" role="radiogroup" aria-label="Script">${scripts.map((k) =>
-          `<button role="radio" data-script="${k}" aria-checked="${k === script}" lang="${k === "Romaji" ? "en" : "ja"}">${SCRIPT_NAME[k]}</button>`).join("")}</div>
-          <button class="toggle" data-romaji aria-pressed="${romaji}" ${romajiAvailable ? "" : "hidden"}>${ICON.plus}<span>Romaji</span></button>` : ""}
+          `<button role="radio" data-script="${k}" aria-checked="${k === script}" lang="${k === roman ? "en" : song.language}">${scriptName(song, k)}</button>`).join("")}</div>
+          <button class="toggle" data-romaji aria-pressed="${romaji}" ${romajiAvailable ? "" : "hidden"}>${ICON.plus}<span>${esc(roman)}</span></button>` : ""}
         ${translations.length ? `<div class="seg" role="radiogroup" aria-label="Translation">
           <span class="seg-label" aria-hidden="true">Translation</span>
           <button role="radio" data-translation="off" aria-checked="${translation === "off"}">Off</button>
@@ -874,7 +882,7 @@ function renderProcess() {
       ${tempoChart(tempo)}
       <details class="table-view"><summary>Show as a table</summary>
         <table><thead><tr><th>Song</th><th>Take</th><th>Asked</th><th>Measured</th><th>Difference</th></tr></thead>
-        <tbody>${tempo.map((r) => `<tr><td lang="${esc(r.song.language)}">${esc(r.song.title)}</td><td>${esc(takeLabel(r.take))}</td><td class="num">${r.req}</td><td class="num">${r.got}</td><td class="num">${r.got - r.req > 0 ? "+" : ""}${r.got - r.req}</td></tr>`).join("")}</tbody></table>
+        <tbody>${tempo.map((r) => `<tr><td lang="${titleLang(r.song)}">${esc(r.song.title)}</td><td>${esc(takeLabel(r.take))}</td><td class="num">${r.req}</td><td class="num">${r.got}</td><td class="num">${r.got - r.req > 0 ? "+" : ""}${r.got - r.req}</td></tr>`).join("")}</tbody></table>
       </details>
     </section>` : ""}
   </article>`;
@@ -896,7 +904,7 @@ function tempoChart(rows) {
       ${rows.map((r) => {
         const d = r.got - r.req, a = pct(r.req), b = pct(r.got);
         return `<div class="trow" tabindex="0" data-tip="${esc(`${r.song.title}, ${takeLabel(r.take)}: asked ${r.req}, measured ${r.got} BPM (${d === 0 ? "exact" : (d > 0 ? "+" : "") + d})`)}">
-          <span class="tname" lang="${esc(r.song.language)}">${esc(r.song.title)}${r.song.takes.length > 1 ? ` <em>${esc(r.take.name.replace(/^v/i, "").toUpperCase())}</em>` : ""}</span>
+          <span class="tname" lang="${titleLang(r.song)}">${esc(r.song.title)}${r.song.takes.length > 1 ? ` <em>${esc(r.take.name.replace(/^v/i, "").toUpperCase())}</em>` : ""}</span>
           <div class="track">${ticks.map((t) => `<i class="grid" style="left:${pct(t)}%"></i>`).join("")}
             <i class="stem" style="left:${Math.min(a, b)}%; width:${Math.abs(b - a)}%"></i>
             <i class="dot" style="left:${b}%"></i><i class="ring" style="left:${a}%"></i>

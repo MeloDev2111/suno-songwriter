@@ -51,3 +51,16 @@ Descartadas al elegir *Te quedaste*. Las dos, sin doble sentido.
 - **Te quiero y se me nota:** el enamorado que no sabe disimular; todos se dan cuenta menos ella. Alegre, pero hay que encontrarle una verdad que no sea obvia.
 - **Quédate:** la súplica antes de que ella se vaya. Es otra vez despecho, como Mentira y No me sale: solo si el catálogo pierde alguna de las dos.
 - **Estado:** sin usar.
+
+## Dos temas de K-pop (2026-11-29, propuesta de la IA)
+
+Descartados al elegir *Still One* (la espera del mensaje). *Same Pose* usó la tercera idea (la amiga que se aleja), con otra forma.
+
+- **Not Your Type:** le dicen que no es su tipo y ella contesta «mejor». Orgullo con humor, más actitud que ternura.
+- **Estado:** sin usar.
+
+## Urbano latino (2026-11-29, del usuario)
+
+- **Una nueva BZRP Music Session:** simular la próxima sesión de Bizarrap, con la creatividad del formato. Recomendación de la IA: cantada y melódica, con cambio de base a mitad y caída fuerte, sin rap (la voz medio hablada delata la IA).
+- **Inspirada en *Estar enamorado* (Golpe a Golpe):** reguetón romántico colombiano de 2011.
+- **Estado:** pendientes, después del K-pop. Ver `banco-referencias.md`.

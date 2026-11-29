@@ -10,10 +10,22 @@ Registro vivo. Lo más reciente, arriba.
 4. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
 5. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
 6. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Ya están Entre pisos, Dime con quién y Llegaste tarde.
-7. **Sincronizar la letra de las tomas nuevas** (Te quedaste, Bailo por ti) al guardarlas, salvo las que vayan al archivo.
+7. **Sincronizar la letra de las tomas nuevas** (Te quedaste, Bailo por ti, Still One, Same Pose) al guardarlas, salvo las que vayan al archivo.
 8. **Comprobar de oído el inicio de la letra sincronizada de へたくそ v1a:** la estrofa arranca en el segundo 1 (en la B, a los 15 s).
+9. **Generar Still One y Same Pose en Suno** (K-pop en coreano; listas en sus `notas.md`) y valorarlas.
+10. **Después del K-pop:** una nueva BZRP Music Session (cantada, sin rap) y una canción inspirada en *Estar enamorado* (ver `docs/ideas.md`).
+11. **Pasar el detector de Impeccable por la web:** no está instalado en este equipo y los cambios para el coreano no pasaron por él.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-11-29 · Dos K-pop en coreano y la web lista para el coreano
+
+- **Siguiente género: K-pop,** entre tres propuestas del usuario (K-pop inspirado en Twice, una nueva BZRP Music Session y *Estar enamorado* de Golpe a Golpe). La IA recomendó empezar por el K-pop: tiene una referencia concreta y da variedad al catálogo. El rap y el reguetón en español son lo que más delata la IA. Las otras dos quedan para después.
+- **En coreano, con el inglés habitual del género,** por decisión del usuario, no en japonés.
+- **Still One (base: TT de Twice):** la ansiedad de esperar respuesta, con el «1» de KakaoTalk como gancho (*still one*). Dance-pop sobre *deep house*, a 126 BPM pedidos.
+- **Same Pose (base: Ditto de NewJeans), elegida por la IA:** la amiga de la que te alejaste sin pelear, con la tira de fotos de cabina como imagen. Baltimore club suave, menor, voz aireada dentro de la mezcla. Se eligió *Ditto* para contrastar con *TT* (melancolía frente a alegría) y porque encaja con la receta que mejor funciona.
+- **El usuario delegó el tema y lo musical** de las dos.
+- **Web y herramientas:** el coreano se reconoce como idioma, con su romanización como escritura y bajo cada línea (como el romaji), fuentes Black Han Sans y Gothic A1, y sincronización con Whisper en coreano. Un título ya en inglés va con las fuentes de la casa y sin subtítulo.
 
 ## 2026-11-29 · へたくそ, al catálogo
 

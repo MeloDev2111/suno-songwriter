@@ -41,7 +41,7 @@ DATA = WEB / "data.js"
 COVERS = WEB / "covers"
 AUDIO_EXT = {".mp3", ".wav", ".m4a", ".ogg", ".flac"}
 NUL = b"\x00"
-LANGUAGES = {"japonés": "ja", "español": "es", "inglés": "en", "portugués": "pt"}
+LANGUAGES = {"japonés": "ja", "coreano": "ko", "español": "es", "inglés": "en", "portugués": "pt"}
 MODES = {"referencias": "references", "charla": "conversation", "importada": "imported"}
 
 
@@ -409,8 +409,11 @@ def load_song(folder: Path) -> dict:
     suno_sections = sections(suno)
     mode_raw = field(inspiration, "Modo")
     mode = next((v for k, v in MODES.items() if mode_raw.lower().startswith(k)), "conversation")
-    # subtitle: the English title, or the Spanish one when the song is already in English
+    # subtitle: the English title, or the Spanish one when the song is already in English;
+    # none when a song in another language already has an English title (K-pop: Still One)
     subtitle = parts[1] if tr["language"] == "en" and len(parts) > 1 else (parts[-1] if len(parts) > 1 else "")
+    if tr["language"] in ("ja", "ko") and title.isascii():
+        subtitle = ""
     # the listener's favourite (`**Favorita: v1b**` in notas.md) plays first
     fav = re.search(r"Favorita:\s*(\w+)", notes)
     takes.sort(key=lambda t: t["name"] != (fav.group(1) if fav else ""))
@@ -425,7 +428,8 @@ def load_song(folder: Path) -> dict:
         "title": title,
         "subtitle": subtitle,
         "title_parts": parts[1:],
-        "reading": parts[2] if tr["language"] == "ja" and len(parts) > 2 else "",
+        # the romanized title: after the hiragana in Japanese, right after the title in Korean
+        "reading": {"ja": parts[2:3], "ko": parts[1:2]}.get(tr["language"], [""])[0] if len(parts) > 2 else "",
         "language": tr["language"],
         "genre": field(inspiration, "Género"),
         "mode": mode,
