@@ -93,6 +93,7 @@ Usar al menos tres a propósito en cada letra y decir cuáles al presentar el bo
   - Bolero: imperativos de amor, hipérbole, paradoja, cuerpo y noche, el baile.
   - Anime rock: órdenes cortas, gritos de gancho, imágenes de fuerza y velocidad.
   - Balada de ending: detalles cotidianos que duelen, preguntas sin respuesta.
+  - Cumbia peruana sentimental (Grupo 5, Hermanos Yaipén, según el usuario): despecho sufrido, nada pícaro ni de doble sentido. Al revés que la regla general, el estribillo dice el sentimiento en voz alta, con hipérbole (*me muero*, *te lloro*), y el detalle concreto queda para las estrofas. Sentimientos generales, no situaciones demasiado específicas. Pregunta y respuesta con el coro y con los metales. Esto es conocimiento general de la IA, sin verificar en letras reales (2026-11-29).
 
 ## Pasada de oficio (antes de mostrar un borrador)
 - [ ] Ningún verso explica la metáfora ni el título.

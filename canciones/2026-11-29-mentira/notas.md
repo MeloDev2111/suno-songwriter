@@ -1,4 +1,4 @@
-# Un rato más · notas de generación
+# Mentira · notas de generación
 
 Registro de lo que pasó en Suno. Los audios descargados van en `audio/`.
 
@@ -11,11 +11,11 @@ Registro de lo que pasó en Suno. Los audios descargados van en `audio/`.
 - v1b:
 
 ## Qué escuchar en la primera generación
-- **El género:** ¿suena a cumbia peruana sentimental (metales al unísono, timbales, güiro) o a cumbia colombiana, tropical genérica o pop latino?
+- **El género:** ¿suena a cumbia peruana de orquesta (metales, timbales, güiro) o a cumbia colombiana, tropical genérica o pop latino?
+- **El coro:** ¿canta el *¡mentira!* entre paréntesis como respuesta, o lo dice la voz principal?
 - **La voz:** pedida masculina, emotiva y en registro medio. ¿Se nota la IA en español?
 - **La letra:** ¿algún verso suena raro o forzado?
-- **El instrumental:** ¿los metales llevan la melodía en la intro y en el instrumental?
-- **Modo, tempo y duración:** pedidos en menor, 96 BPM y ~3:00. El tempo es un supuesto; si suena lento o apurado para una cumbia, se ajusta.
+- **Modo, tempo y duración:** pedidos en menor, 96 BPM y ~3:00. El tempo es un supuesto: si suena lento o apurado para una cumbia, se ajusta.
 
 ## Análisis de audio
 Salida de `uv run herramientas/analizar_audio.py --save audio/<archivo>` para cada versión que guste.
