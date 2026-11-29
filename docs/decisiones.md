@@ -4,14 +4,21 @@ Registro vivo. Lo más reciente, arriba.
 
 ## Pendientes (próximos pasos)
 
-1. **Generar Dime con quién en Suno** (celos, con el estilo de Llegaste tarde) y valorarla. Lista en su `notas.md`.
-2. **Recibir las tomas de Llegaste tarde** (ya generada; la instrumental gustó), guardarlas en `audio/` y analizarlas.
+1. **Generar Bailo por ti en Suno** (festejo afroperuano, voz femenina terrosa y coro que responde) y valorarla. Lista en su `notas.md`.
+2. **Recibir las tomas de Llegaste tarde y Dime con quién** (ya generadas; de la primera gustó la instrumental, la segunda le pareció pasable), guardarlas en `audio/` y analizarlas.
 3. **Probar la letra sincronizada en japonés** (`suno.md` lleva hiragana donde la web muestra kanji, y el emparejamiento cae al orden de las líneas).
 4. **Generar へたくそ en Suno** (rock indie japonés, voz masculina ronca dentro de la mezcla) y valorarla. Es la prueba complementaria de Always Good.
 5. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
 6. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-11-29 · Bailo por ti, primer festejo
+
+- **Dime con quién generada:** al usuario le pareció pasable. Las tomas, más adelante.
+- **Bailo por ti:** modo referencias con una sola referencia (*Ritmo, color y sabor*, Eva Ayllón), sin audio. Al usuario le gustan la voz, el ritmo y el coro; el resto lo decidió la IA.
+- **Primera canción alegre del proyecto:** un festejo para despedir a la abuela, alegría con duelo por debajo. Cambia de terreno respecto a la referencia, que celebra la identidad peruana.
+- **El coro, pedido a propósito** (entre paréntesis en la letra), porque es parte del género y es lo que gusta. Instrumentos del festejo nombrados uno por uno, para que Suno no lo lleve a la salsa.
 
 ## 2026-11-29 · Dime con quién; la instrumental de Llegaste tarde gustó
 

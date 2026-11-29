@@ -60,6 +60,13 @@ Cumbia sufrida, de despecho, en tonalidad menor (~96 BPM en las tomas propias), 
 | Agua Marina (artista; éxitos según la prensa: Tu amor fue una mentira, Tu traición se acabó, Paloma ajena) | [RPP](https://rpp.pe/peru/actualidad/agua-marina-por-que-es-uno-de-los-grupos-de-cumbia-mas-queridos-del-pais-y-cuales-son-sus-canciones-mas-escuchadas-noticia-1658767) | orquesta de Sechura (Piura), 1976, de los hermanos Quiroga | — (sin audio) | cumbia del norte, pionera en meter guitarra, piano y sintetizador | Llegaste tarde (base) |
 | Tony Rosado (sin canción concreta) | [musica.com](https://www.musica.com/tony-rosado/biografia) | — | — (sin audio) | voz sufrida y orgullosa; en vivo mete saludos y partes habladas, que no se toman | Llegaste tarde (rasgo) |
 
+## Música afroperuana: festejo
+Alegre y para bailar, en mayor, con cajón, quijada y guitarra criolla, voz femenina potente y coro que responde.
+
+| Canción · artista | Link | Créditos | Datos | Qué tiene | Usada en |
+|---|---|---|---|---|---|
+| Ritmo, color y sabor · Eva Ayllón (años 90) | [Caretas](https://caretas.pe/cultura/eva-ayllon-relanza-ritmo-color-y-sabor/) | letra y música: Carlos Rincón y Moisés Vargas | — (sin audio) | lo que gusta al usuario: la voz terrosa y potente, el ritmo y el coro que responde | Bailo por ti (base única) |
+
 ## Vals peruano
 Compás de 3, guitarra criolla y cajón.
 
