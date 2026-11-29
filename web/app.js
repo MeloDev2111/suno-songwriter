@@ -44,6 +44,7 @@ const ICON = {
   plus: svg('<path d="M12 5v14M5 12h14"/>'),
   panel: svg('<rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M9.5 4.5v15"/>'),
   arrowDown: svg('<path d="M12 5v14m-6-6 6 6 6-6"/>'),
+  download: svg('<path d="M12 4v11m-4.5-4.5L12 15l4.5-4.5"/><path d="M4.5 15.5v2A2.5 2.5 0 0 0 7 20h10a2.5 2.5 0 0 0 2.5-2.5v-2"/>'),
   shuffle: svg('<path d="M3.5 7H7c1.9 0 3 .9 4.1 2.6l2.3 4.8C14.5 16.1 15.6 17 17.5 17h3M3.5 17H7c1.3 0 2.2-.4 3-1.2M14 8.2c.8-.8 1.7-1.2 3-1.2h3.5"/><path d="m18 4.5 2.5 2.5L18 9.5m0 5 2.5 2.5-2.5 2.5"/>'),
   repeat: svg('<path d="M4.5 11.5v-1A3.5 3.5 0 0 1 8 7h11.5"/><path d="m16.5 4 3 3-3 3"/><path d="M19.5 12.5v1A3.5 3.5 0 0 1 16 17H4.5"/><path d="m7.5 20-3-3 3-3"/>'),
   repeatOne: svg('<path d="M4.5 11.5v-1A3.5 3.5 0 0 1 8 7h11.5"/><path d="m16.5 4 3 3-3 3"/><path d="M19.5 12.5v1A3.5 3.5 0 0 1 16 17H4.5"/><path d="m7.5 20-3-3 3-3"/><path d="M11 11l1.3-.9v4.4"/>'),
@@ -59,6 +60,14 @@ const takeModel = (t) => {
   return { name: (m[1] || t.model || "").trim(), tag };
 };
 const keyName = (a) => `${a.key.note.replace("#", "♯")} ${a.key.mode}`;
+/* Saved as "Title (Take A).mp3"; characters that file systems reject are dropped. */
+const downloadName = (song, t) =>
+  `${song.title} (${takeLabel(t)})`.replace(/[\\/:*?"<>|]/g, "") + (t.src.match(/\.\w+$/) || [".mp3"])[0];
+const setDownload = (a, song, t) => {
+  a.href = t.src;
+  a.download = downloadName(song, t);
+  a.setAttribute("aria-label", `Download ${takeLabel(t)} of ${song.title}`);
+};
 const durationOf = (song) => { const a = song.takes[0] && song.takes[0].analysis; return a ? clock(a.duration) : ""; };
 const requestedBpm = (song) => { const m = song.style.match(/(\d{2,3})\s*BPM/i); return m ? +m[1] : null; };
 const isJa = (song) => song.language === "ja";
@@ -253,6 +262,8 @@ function syncSong() {
   $$("[data-take]", page).forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.take === shown)));
   const info = $("#takeinfo", page);
   if (info) info.innerHTML = takeInfo(song.takes[shown]);
+  const dl = $("#download", page);
+  if (dl) setDownload(dl, song, song.takes[shown]);
   const art = $(".song-art .cover", page);
   const src = coverOf(song, song.takes[shown]);
   const img = art && art.querySelector("img");
@@ -653,6 +664,7 @@ function renderSong(song) {
         <button class="btn primary" id="bigplay" data-slug="${esc(song.slug)}">${ICON.play}<span>Play</span></button>
         ${song.takes.length > 1 ? `<div class="seg takes" role="group" aria-label="Takes">${song.takes.map((t, i) =>
           `<button data-take="${i}" aria-pressed="${i === pageTake}">${esc(t.name.replace(/^v/i, "").toUpperCase())}</button>`).join("")}</div>` : ""}
+        <a class="btn" id="download" title="Download this take">${ICON.download}<span>Download</span></a>
       </div>
       <p class="takeinfo" id="takeinfo">${takeInfo(song.takes[pageTake])}</p>
       ${song.takes.length > 1 ? `<p class="hint">Takes are Suno's alternatives. Switching keeps the same moment, so you can compare.</p>` : ""}`
@@ -700,6 +712,8 @@ function renderSong(song) {
     </section>
   </article>`;
 
+  const dl = $("#download", view);
+  if (dl) setDownload(dl, song, song.takes[pageTake]);
   $("#bigplay", view)?.addEventListener("click", () => {
     if (player.song === song) {
       if (player.take !== pageTake) load(song, pageTake); else toggle();

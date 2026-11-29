@@ -51,6 +51,15 @@ Lento (~70–80 BPM), acústico e íntimo: guitarra de nailon, requinto, percusi
 | Mejor Ya No Regreses · Laura Itandehui (2025) | [Spotify](https://open.spotify.com/track/6I0BDnk4IO6QaNLQ8D4BIR) | Laura Itandehui · disco con arreglos de Gustavo Guerrero | — | disco entre danzón, son cubano y bolero-chachachá; letra no encontrada | Casualidad (rasgo); idea «Tu silla» |
 | Bésame Mucho · 小野リサ (Lisa Ono) (2005) | [Spotify](https://open.spotify.com/track/26nkboSGZauLZQJo2Ni1vA) | música y letra: Consuelo Velázquez | — | el bolero clásico, en clave cubana y con canto susurrado | Vuelta entera (rasgo) |
 
+## Cumbia peruana sentimental
+Cumbia sufrida, de despecho, en tonalidad menor (~96 BPM en las tomas propias), con voz masculina con emoción. Dos sonidos: la orquesta con metales y el del norte, con guitarra y sintetizador.
+
+| Canción · artista | Link | Créditos | Datos | Qué tiene | Usada en |
+|---|---|---|---|---|---|
+| Grupo 5 · Hermanos Yaipén (sin canción concreta) | — | — | — (sin audio) | cumbia de orquesta sufrida, con metales que responden a la voz; sin doble sentido | Mentira, No me sale (rasgo) |
+| Agua Marina (artista; éxitos según la prensa: Tu amor fue una mentira, Tu traición se acabó, Paloma ajena) | [RPP](https://rpp.pe/peru/actualidad/agua-marina-por-que-es-uno-de-los-grupos-de-cumbia-mas-queridos-del-pais-y-cuales-son-sus-canciones-mas-escuchadas-noticia-1658767) | orquesta de Sechura (Piura), 1976, de los hermanos Quiroga | — (sin audio) | cumbia del norte, pionera en meter guitarra, piano y sintetizador | Yo te perdí (base) |
+| Tony Rosado (sin canción concreta) | [musica.com](https://www.musica.com/tony-rosado/biografia) | — | — (sin audio) | voz quebrada y llorona; en vivo mete saludos y partes habladas, que no se toman | Yo te perdí (rasgo) |
+
 ## Vals peruano
 Compás de 3, guitarra criolla y cajón.
 
