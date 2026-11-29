@@ -9,7 +9,7 @@ Llegaste tarde
 
 ## Estilo
 ```
-proud heartbroken Peruvian cumbia, minor key, 100 BPM, sweet clean electric lead guitar and warm synth melodies answering the voice, timbales, congas, güiro, round electric bass, defiant tearful male vocals in mid register, Spanish lyrics, live band, warm natural mix
+anguished heartbroken Peruvian cumbia, minor key, 100 BPM, clean electric lead guitar and warm synth melodies answering the voice, timbales, congas, güiro, round electric bass, raw tearful male vocals in mid register with a crying ache, belting the hook, Spanish lyrics, live band, warm natural mix
 ```
 
 ## Opciones avanzadas
@@ -31,41 +31,41 @@ que soy tu único amor.
 
 [Chorus]
 Llegaste tarde, llegaste tarde,
-ya no te lloro, mujer,
-te esperé noches enteras,
-hoy no te vuelvo a querer,
-guárdate esas lágrimas,
-que ya no me las vas a vender.
+tres veces te perdoné,
+tres veces me engañaste
+y yo te volví a querer,
+ahora llora tú, mujer,
+que yo ya lloré por los dos.
 
 [Instrumental]
 
 [Verse 2]
-Me tomé tu recuerdo
-trago a trago en el bar,
-y cuando ya no quedaba
-me aprendí a levantar.
+Me vieron en la fiesta
+llorando en un rincón,
+bailando con la botella,
+cantándole a tu traición.
 
 [Chorus]
 Llegaste tarde, llegaste tarde,
-ya no te lloro, mujer,
-te esperé noches enteras,
-hoy no te vuelvo a querer,
-guárdate esas lágrimas,
-que ya no me las vas a vender.
+tres veces te perdoné,
+tres veces me engañaste
+y yo te volví a querer,
+ahora llora tú, mujer,
+que yo ya lloré por los dos.
 
 [Bridge - soft]
-No creas que fue fácil,
+Me dolió hasta los huesos,
 me dolió de verdad,
 pero el que llora tanto
 un día se cansa de llorar.
 
-[Chorus]
+[Chorus - full voice]
 Llegaste tarde, llegaste tarde,
-ya no te lloro, mujer,
-te esperé noches enteras,
-hoy no te vuelvo a querer,
+tres veces te perdoné,
+tres veces me engañaste
+y yo te volví a querer,
 y si alguna vez me extrañas,
-baila esta cumbia otra vez.
+llora esta cumbia por los dos.
 
 [End]
 ```

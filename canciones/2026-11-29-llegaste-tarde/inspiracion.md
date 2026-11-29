@@ -36,6 +36,15 @@ Lo que se dice del sonido viene del conocimiento general de la IA, sin audio ni 
   - **Ángulo:** orgullo herido, sin vuelta atrás.
 - **Forma:** directa, con el lenguaje del género, sin una metáfora sostenida. *Yo te perdí* se sintió elaborada para una cumbia.
 
+## Segunda versión (antes de generar)
+El usuario pidió más sentimiento: que cante como alguien al que engañaron tres veces. Cambios:
+- **Estribillo:** la traición, dicha sin rodeos (*tres veces te perdoné, tres veces me engañaste*), y un cierre herido y orgulloso a la vez: *ahora llora tú, mujer, que yo ya lloré por los dos*.
+- **Segunda estrofa:** él llorando en la fiesta, *bailando con la botella*.
+- **Puente:** *me dolió hasta los huesos*.
+- **Final:** *llora esta cumbia por los dos*, que repite el *por los dos* del estribillo.
+- **Voz:** *anguished* al principio del estilo, *raw tearful … with a crying ache* y *belting the hook*. El último estribillo, `[Chorus - full voice]`.
+- Lo de abajo describe la primera versión; lo que no se nombra aquí sigue igual.
+
 ## Decisiones
 - **Título y frase ancla:** *Llegaste tarde*, repetido dos veces al abrir el estribillo.
 - **Coloquial peruano:** *a las tantas*, *no me las vas a vender*, *mujer* como apelativo del género.

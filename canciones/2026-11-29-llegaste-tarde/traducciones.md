@@ -4,8 +4,7 @@ Idioma original: español
 
 **Título:** Llegaste tarde · Too Late
 
-Las indicaciones entre corchetes no se cantan. *A las tantas* es «a altas horas de la noche». *No me la vendes* es «no me lo creo» (coloquial en Perú).
-
+Las indicaciones entre corchetes no se cantan. *A las tantas* es «a altas horas de la noche».
 ## [Verse 1]
 
 **Original**
@@ -24,44 +23,44 @@ that I'm your only love.
 
 **Original**
 Llegaste tarde, llegaste tarde,
-ya no te lloro, mujer,
-te esperé noches enteras,
-hoy no te vuelvo a querer,
-guárdate esas lágrimas,
-que ya no me las vas a vender.
+tres veces te perdoné,
+tres veces me engañaste
+y yo te volví a querer,
+ahora llora tú, mujer,
+que yo ya lloré por los dos.
 
 **English**
 You came too late, you came too late,
-I don't cry for you anymore, woman,
-I waited for you whole nights,
-today I won't love you again,
-keep those tears to yourself,
-I'm not buying them anymore.
+three times I forgave you,
+three times you cheated on me
+and I loved you all over again,
+now you cry, woman,
+I've already cried for both of us.
 
 ## [Verse 2]
 
 **Original**
-Me tomé tu recuerdo
-trago a trago en el bar,
-y cuando ya no quedaba
-me aprendí a levantar.
+Me vieron en la fiesta
+llorando en un rincón,
+bailando con la botella,
+cantándole a tu traición.
 
 **English**
-I drank your memory
-sip by sip at the bar,
-and when there was nothing left
-I learned to get back up.
+They saw me at the party
+crying in a corner,
+dancing with the bottle,
+singing to your betrayal.
 
 ## [Bridge]
 
 **Original**
-No creas que fue fácil,
+Me dolió hasta los huesos,
 me dolió de verdad,
 pero el que llora tanto
 un día se cansa de llorar.
 
 **English**
-Don't think it was easy,
+It hurt me to the bone,
 it really hurt,
 but whoever cries that much
 one day gets tired of crying.
@@ -70,16 +69,16 @@ one day gets tired of crying.
 
 **Original**
 Llegaste tarde, llegaste tarde,
-ya no te lloro, mujer,
-te esperé noches enteras,
-hoy no te vuelvo a querer,
+tres veces te perdoné,
+tres veces me engañaste
+y yo te volví a querer,
 y si alguna vez me extrañas,
-baila esta cumbia otra vez.
+llora esta cumbia por los dos.
 
 **English**
 You came too late, you came too late,
-I don't cry for you anymore, woman,
-I waited for you whole nights,
-today I won't love you again,
+three times I forgave you,
+three times you cheated on me
+and I loved you all over again,
 and if you ever miss me,
-dance to this cumbia again.
+cry this cumbia for both of us.
