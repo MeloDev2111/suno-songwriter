@@ -6,12 +6,17 @@ Registro vivo. Lo más reciente, arriba.
 
 1. **Generar Always Good en Suno** (trip-hop, voz femenina grave dentro de la mezcla) y valorarla. Qué escuchar, en su `notas.md`.
 2. **Generar へたくそ en Suno** (rock indie japonés, voz masculina ronca dentro de la mezcla) y valorarla. Es la prueba complementaria de Always Good.
-3. **Generar Mentira en Suno** (cumbia peruana sufrida, voz masculina en registro medio, coro que responde) y valorarla.
-4. **Generar Que no pase nada en Suno** (bolero íntimo al estilo de José y el Toro, voz masculina en registro medio) y valorarla.
-5. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
-6. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
+3. **Generar Que no pase nada en Suno** (bolero íntimo al estilo de José y el Toro, voz masculina en registro medio) y valorarla. Lleva una sola voz, sin coros (lección de Mentira).
+4. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
+5. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-11-29 · Mentira valorada
+
+- **v1a sorprendió para bien** y es la favorita: la letra funcionó mejor de lo esperado, con partes mejorables. v1b perdió la identidad de cumbia peruana por una voz apagada y medio hablada.
+- **v6-mini respetó el tempo (96), el menor y la duración** en las dos tomas: es la primera canción enérgica en la que no se desvía. Brillo alto (3094 Hz), por los metales.
+- **Lección: en español, los coros y las voces juntas delatan la IA** más que la voz principal. En la receta de `guia-suno.md`: coro solo en una respuesta corta o ninguno.
 
 ## 2026-11-29 · Que no pase nada
 
