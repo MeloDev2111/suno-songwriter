@@ -1,0 +1,136 @@
+{
+ "model": "whisper-small",
+ "language": "en",
+ "lines": [
+  {
+   "text": "Phone lights up on the counter,",
+   "start": 23.5,
+   "end": 25.04
+  },
+  {
+   "text": "kettle's just about to sing,",
+   "start": 26.02,
+   "end": 28.82
+  },
+  {
+   "text": "you ask me if I've got a minute,",
+   "start": 32.36,
+   "end": 37.42
+  },
+  {
+   "text": "I've got the whole damn thing.",
+   "start": 37.48,
+   "end": 42.4
+  },
+  {
+   "text": "I'm good, I'm always good,",
+   "start": 43.32,
+   "end": 45.52
+  },
+  {
+   "text": "I say it like I should,",
+   "start": 46.18,
+   "end": 48.38
+  },
+  {
+   "text": "you hang up lighter than you called,",
+   "start": 48.48,
+   "end": 53.06
+  },
+  {
+   "text": "and nobody asks me how I am.",
+   "start": 53.18,
+   "end": 67.64
+  },
+  {
+   "text": "Tea's gone cold beside the window,",
+   "start": 68.06,
+   "end": 70.94
+  },
+  {
+   "text": "I drink it anyway,",
+   "start": 71.52,
+   "end": 74.1
+  },
+  {
+   "text": "I scroll for someone I could call,",
+   "start": 76.92,
+   "end": 82.24
+  },
+  {
+   "text": "I know what I would say.",
+   "start": 82.3,
+   "end": 85.62
+  },
+  {
+   "text": "I'm good, I'm always good,",
+   "start": 85.66,
+   "end": 90.28
+  },
+  {
+   "text": "I say it like I should,",
+   "start": 90.92,
+   "end": 93.08
+  },
+  {
+   "text": "you hang up lighter than you called,",
+   "start": 93.16,
+   "end": 97.64
+  },
+  {
+   "text": "and nobody asks me how I am.",
+   "start": 97.74,
+   "end": 102.52
+  },
+  {
+   "text": "Some nights I let it ring,",
+   "start": 103.0,
+   "end": 108.52
+  },
+  {
+   "text": "I sit there with the hum,",
+   "start": 108.84,
+   "end": 111.4
+  },
+  {
+   "text": "then I call you back at two",
+   "start": 112.96,
+   "end": 117.86
+  },
+  {
+   "text": "and ask you how you've been.",
+   "start": 118.34,
+   "end": 122.6
+  },
+  {
+   "text": "I'm good, I'm always good,",
+   "start": 122.78,
+   "end": 126.3
+  },
+  {
+   "text": "I say it like I should,",
+   "start": 126.96,
+   "end": 129.28
+  },
+  {
+   "text": "you hang up lighter than you called,",
+   "start": 129.42,
+   "end": 133.22
+  },
+  {
+   "text": "and I forget to ask me how I am.",
+   "start": 133.9,
+   "end": 148.26
+  },
+  {
+   "text": "I'm good.",
+   "start": 148.52,
+   "end": 149.58
+  },
+  {
+   "text": "(I'm good.)",
+   "start": 152.04,
+   "end": 155.52
+  }
+ ]
+}

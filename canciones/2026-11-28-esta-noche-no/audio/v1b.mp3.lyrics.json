@@ -1,0 +1,156 @@
+{
+ "model": "whisper-small",
+ "language": "es",
+ "lines": [
+  {
+   "text": "(Esta noche no)",
+   "start": 4.56,
+   "end": 16.26
+  },
+  {
+   "text": "Tengo tu nombre arriba en la pantalla",
+   "start": 16.26,
+   "end": 19.06
+  },
+  {
+   "text": "y abajo todo lo que no te dije.",
+   "start": 19.42,
+   "end": 23.48
+  },
+  {
+   "text": "Son las tres y el dedo se me va,",
+   "start": 23.58,
+   "end": 27.76
+  },
+  {
+   "text": "lo dejo quieto, aunque me cueste.",
+   "start": 27.84,
+   "end": 31.8
+  },
+  {
+   "text": "Y sé que estás despierto,",
+   "start": 31.8,
+   "end": 32.94
+  },
+  {
+   "text": "sé que lo verías.",
+   "start": 35.34,
+   "end": 39.36
+  },
+  {
+   "text": "Esta noche no,",
+   "start": 39.92,
+   "end": 42.56
+  },
+  {
+   "text": "aunque me muera por hablarte.",
+   "start": 43.06,
+   "end": 47.28
+  },
+  {
+   "text": "Esta noche no,",
+   "start": 48.8,
+   "end": 51.28
+  },
+  {
+   "text": "que se te ocurra a ti llamarme.",
+   "start": 51.68,
+   "end": 56.78
+  },
+  {
+   "text": "Te veo en línea y se me aprieta el pecho,",
+   "start": 58.02,
+   "end": 62.04
+  },
+  {
+   "text": "¿a quién le escribes tú a esta hora?",
+   "start": 62.14,
+   "end": 66.82
+  },
+  {
+   "text": "Dejo el teléfono boca abajo",
+   "start": 66.82,
+   "end": 70.2
+  },
+  {
+   "text": "y a los dos minutos lo vuelvo a mirar.",
+   "start": 70.42,
+   "end": 74.86
+  },
+  {
+   "text": "Y sé que estás despierto,",
+   "start": 74.96,
+   "end": 78.2
+  },
+  {
+   "text": "sé que lo verías.",
+   "start": 78.48,
+   "end": 79.34
+  },
+  {
+   "text": "Esta noche no,",
+   "start": 83.22,
+   "end": 85.7
+  },
+  {
+   "text": "aunque me muera por hablarte.",
+   "start": 85.98,
+   "end": 90.78
+  },
+  {
+   "text": "Esta noche no,",
+   "start": 91.88,
+   "end": 94.12
+  },
+  {
+   "text": "que se te ocurra a ti llamarme.",
+   "start": 94.64,
+   "end": 100.84
+  },
+  {
+   "text": "Borro una letra, y otra, y otra,",
+   "start": 101.16,
+   "end": 104.18
+  },
+  {
+   "text": "hasta dejarlo en blanco.",
+   "start": 104.18,
+   "end": 107.94
+  },
+  {
+   "text": "Mañana a lo mejor me caigo,",
+   "start": 108.02,
+   "end": 111.3
+  },
+  {
+   "text": "pero esta noche no.",
+   "start": 112.22,
+   "end": 116.92
+  },
+  {
+   "text": "Esta noche no,",
+   "start": 116.92,
+   "end": 119.6
+  },
+  {
+   "text": "aunque me muera por hablarte.",
+   "start": 120.26,
+   "end": 124.9
+  },
+  {
+   "text": "Esta noche no,",
+   "start": 125.42,
+   "end": 127.38
+  },
+  {
+   "text": "y mañana, a ver si aguanto.",
+   "start": 128.92,
+   "end": 133.94
+  },
+  {
+   "text": "(Esta noche no)",
+   "start": 134.42,
+   "end": 136.1
+  }
+ ]
+}

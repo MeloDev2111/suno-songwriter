@@ -1,0 +1,181 @@
+{
+ "model": "whisper-small",
+ "language": "es",
+ "lines": [
+  {
+   "text": "Soltaste apenas mi cintura",
+   "start": 22.3,
+   "end": 24.94
+  },
+  {
+   "text": "y yo creí que era el adiós,",
+   "start": 26.08,
+   "end": 32.96
+  },
+  {
+   "text": "giré hacia luces más lejanas,",
+   "start": 34.3,
+   "end": 39.06
+  },
+  {
+   "text": "otro compás, otra canción.",
+   "start": 39.52,
+   "end": 46.34
+  },
+  {
+   "text": "Bailé en ciudades sin tu nombre,",
+   "start": 47.2,
+   "end": 52.4
+  },
+  {
+   "text": "con otros pasos, otro amor,",
+   "start": 52.4,
+   "end": 58.08
+  },
+  {
+   "text": "y en la punta de los dedos",
+   "start": 60.46,
+   "end": 64.34
+  },
+  {
+   "text": "seguía tibio tu calor.",
+   "start": 65.7,
+   "end": 70.8
+  },
+  {
+   "text": "Fue solo una vuelta,",
+   "start": 71.36,
+   "end": 74.5
+  },
+  {
+   "text": "una vuelta entera,",
+   "start": 74.7,
+   "end": 77.34
+  },
+  {
+   "text": "soltaste mi cintura,",
+   "start": 77.34,
+   "end": 80.68
+  },
+  {
+   "text": "nunca mi mano.",
+   "start": 80.94,
+   "end": 84.08
+  },
+  {
+   "text": "Y el mundo, tan ancho,",
+   "start": 84.08,
+   "end": 87.64
+  },
+  {
+   "text": "cabía en tu abrazo.",
+   "start": 88.04,
+   "end": 113.2
+  },
+  {
+   "text": "Hubo una noche, de espaldas,",
+   "start": 113.2,
+   "end": 116.6
+  },
+  {
+   "text": "lo más lejos que llegué,",
+   "start": 117.78,
+   "end": 123.38
+  },
+  {
+   "text": "y desde el fondo de la mano",
+   "start": 125.54,
+   "end": 128.78
+  },
+  {
+   "text": "algo tiró de mí otra vez.",
+   "start": 129.58,
+   "end": 135.86
+  },
+  {
+   "text": "Fue solo una vuelta,",
+   "start": 136.26,
+   "end": 139.52
+  },
+  {
+   "text": "una vuelta entera,",
+   "start": 139.94,
+   "end": 142.4
+  },
+  {
+   "text": "soltaste mi cintura,",
+   "start": 142.6,
+   "end": 145.32
+  },
+  {
+   "text": "nunca mi mano.",
+   "start": 145.5,
+   "end": 148.84
+  },
+  {
+   "text": "Y el mundo, tan ancho,",
+   "start": 148.84,
+   "end": 152.34
+  },
+  {
+   "text": "cabía en tu abrazo.",
+   "start": 153.0,
+   "end": 154.14
+  },
+  {
+   "text": "No preguntes dónde estuve,",
+   "start": 156.64,
+   "end": 160.46
+  },
+  {
+   "text": "la música lo sabe ya,",
+   "start": 160.54,
+   "end": 163.28
+  },
+  {
+   "text": "tú sigue marcando el paso,",
+   "start": 164.1,
+   "end": 166.86
+  },
+  {
+   "text": "que yo aprendí a regresar.",
+   "start": 167.18,
+   "end": 170.18
+  },
+  {
+   "text": "Fue solo una vuelta,",
+   "start": 170.3,
+   "end": 174.82
+  },
+  {
+   "text": "una vuelta entera,",
+   "start": 175.6,
+   "end": 178.02
+  },
+  {
+   "text": "soltaste mi cintura,",
+   "start": 178.02,
+   "end": 181.26
+  },
+  {
+   "text": "nunca mi mano.",
+   "start": 181.32,
+   "end": 184.02
+  },
+  {
+   "text": "Y el mundo, tan ancho,",
+   "start": 184.48,
+   "end": 188.2
+  },
+  {
+   "text": "cabe en tu abrazo.",
+   "start": 188.46,
+   "end": 198.2
+  },
+  {
+   "text": "Vuelve a tomar mi cintura.",
+   "start": 198.24,
+   "end": 203.8
+  }
+ ]
+}

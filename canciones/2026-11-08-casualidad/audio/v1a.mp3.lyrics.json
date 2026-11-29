@@ -1,0 +1,231 @@
+{
+ "model": "whisper-small",
+ "language": "es",
+ "lines": [
+  {
+   "text": "Te vi en la fila de un café,",
+   "start": 16.6,
+   "end": 21.22
+  },
+  {
+   "text": "pediste lo mismo que pedí,",
+   "start": 21.32,
+   "end": 25.56
+  },
+  {
+   "text": "tu risa se quedó en mi abrigo",
+   "start": 26.44,
+   "end": 29.06
+  },
+  {
+   "text": "y no supe ni cómo seguir.",
+   "start": 29.48,
+   "end": 34.66
+  },
+  {
+   "text": "Te vi en la lluvia, sin paraguas,",
+   "start": 35.0,
+   "end": 39.34
+  },
+  {
+   "text": "el mismo abrigo, el mismo andar,",
+   "start": 39.42,
+   "end": 43.66
+  },
+  {
+   "text": "y yo, que nunca creo en nada,",
+   "start": 43.84,
+   "end": 46.92
+  },
+  {
+   "text": "me puse a creer sin pensar.",
+   "start": 47.16,
+   "end": 52.16
+  },
+  {
+   "text": "Una vez es suerte,",
+   "start": 53.6,
+   "end": 56.32
+  },
+  {
+   "text": "dos, casualidad,",
+   "start": 56.32,
+   "end": 59.88
+  },
+  {
+   "text": "¿y si hay una más?",
+   "start": 60.82,
+   "end": 66.5
+  },
+  {
+   "text": "Dicen que fue casualidad,",
+   "start": 66.5,
+   "end": 69.94
+  },
+  {
+   "text": "que el mundo es chico y nada más,",
+   "start": 69.94,
+   "end": 74.68
+  },
+  {
+   "text": "pero en un mapa tan enorme",
+   "start": 75.18,
+   "end": 77.38
+  },
+  {
+   "text": "¿cómo te vuelvo a encontrar?",
+   "start": 77.88,
+   "end": 82.72
+  },
+  {
+   "text": "Dicen que fue casualidad,",
+   "start": 82.96,
+   "end": 85.72
+  },
+  {
+   "text": "y yo no sé si es verdad.",
+   "start": 85.76,
+   "end": 109.1
+  },
+  {
+   "text": "La tercera fue en mi calle,",
+   "start": 109.1,
+   "end": 111.68
+  },
+  {
+   "text": "tú no vivías por ahí,",
+   "start": 112.22,
+   "end": 115.66
+  },
+  {
+   "text": "te pregunté si me seguías",
+   "start": 117.36,
+   "end": 119.76
+  },
+  {
+   "text": "y me juraste que no, y reí.",
+   "start": 120.22,
+   "end": 125.74
+  },
+  {
+   "text": "Una vez es suerte,",
+   "start": 126.78,
+   "end": 129.86
+  },
+  {
+   "text": "dos, casualidad,",
+   "start": 129.92,
+   "end": 133.1
+  },
+  {
+   "text": "y tres ya son señal.",
+   "start": 134.08,
+   "end": 140.58
+  },
+  {
+   "text": "Dicen que fue casualidad,",
+   "start": 140.94,
+   "end": 143.5
+  },
+  {
+   "text": "que el mundo es chico y nada más,",
+   "start": 143.5,
+   "end": 148.48
+  },
+  {
+   "text": "pero en un mapa tan enorme",
+   "start": 148.72,
+   "end": 150.88
+  },
+  {
+   "text": "¿cómo te vuelvo a encontrar?",
+   "start": 151.42,
+   "end": 156.18
+  },
+  {
+   "text": "Dicen que fue casualidad,",
+   "start": 156.32,
+   "end": 159.18
+  },
+  {
+   "text": "y yo no sé si es verdad.",
+   "start": 159.26,
+   "end": 163.98
+  },
+  {
+   "text": "Te tengo que confesar:",
+   "start": 164.88,
+   "end": 168.5
+  },
+  {
+   "text": "esa calle no era mi lugar,",
+   "start": 168.56,
+   "end": 172.6
+  },
+  {
+   "text": "caminé un mes por tu banqueta",
+   "start": 172.76,
+   "end": 175.84
+  },
+  {
+   "text": "por si te volvía a encontrar.",
+   "start": 176.62,
+   "end": 180.96
+  },
+  {
+   "text": "Y yo también: aquel café",
+   "start": 181.18,
+   "end": 184.42
+  },
+  {
+   "text": "no era el que quería pedir,",
+   "start": 185.48,
+   "end": 189.8
+  },
+  {
+   "text": "pedí lo mismo que pediste",
+   "start": 190.02,
+   "end": 193.14
+  },
+  {
+   "text": "nomás pa' hablarte a ti.",
+   "start": 194.36,
+   "end": 199.68
+  },
+  {
+   "text": "No fue casualidad,",
+   "start": 200.1,
+   "end": 202.58
+  },
+  {
+   "text": "ni el mundo es chico, ni es azar,",
+   "start": 203.02,
+   "end": 206.86
+  },
+  {
+   "text": "fuimos buscándonos a ciegas",
+   "start": 207.48,
+   "end": 210.64
+  },
+  {
+   "text": "hasta volvernos a encontrar.",
+   "start": 210.92,
+   "end": 215.82
+  },
+  {
+   "text": "No fue casualidad,",
+   "start": 217.36,
+   "end": 219.86
+  },
+  {
+   "text": "y qué bueno que no.",
+   "start": 221.08,
+   "end": 225.28
+  },
+  {
+   "text": "¿Me invitas un café?",
+   "start": 226.58,
+   "end": 248.88
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "model": "whisper-small",
+ "language": "en",
+ "lines": [
+  {
+   "text": "Over the fence at one a.m.,",
+   "start": 21.68,
+   "end": 26.2
+  },
+  {
+   "text": "your packed car in the lot,",
+   "start": 26.2,
+   "end": 30.52
+  },
+  {
+   "text": "you go in first, no sound.",
+   "start": 30.96,
+   "end": 38.9
+  },
+  {
+   "text": "Chlorine in my throat,",
+   "start": 39.86,
+   "end": 45.48
+  },
+  {
+   "text": "the cold takes my ankles, then knees,",
+   "start": 45.88,
+   "end": 50.66
+  },
+  {
+   "text": "the lane ropes rocking slow.",
+   "start": 50.74,
+   "end": 60.34
+  },
+  {
+   "text": "Stay down, stay down,",
+   "start": 60.34,
+   "end": 65.26
+  },
+  {
+   "text": "the light lies in lines on the floor,",
+   "start": 65.72,
+   "end": 70.24
+  },
+  {
+   "text": "stay down, stay down,",
+   "start": 71.1,
+   "end": 75.36
+  },
+  {
+   "text": "nobody up there knows.",
+   "start": 75.42,
+   "end": 101.8
+  },
+  {
+   "text": "Pressure in my ears,",
+   "start": 101.8,
+   "end": 105.36
+  },
+  {
+   "text": "your hair lifts off your neck,",
+   "start": 105.9,
+   "end": 109.62
+  },
+  {
+   "text": "you say something, only bubbles.",
+   "start": 109.88,
+   "end": 118.22
+  },
+  {
+   "text": "Stay down, stay down,",
+   "start": 118.22,
+   "end": 124.4
+  },
+  {
+   "text": "the light lies in lines on the floor,",
+   "start": 124.82,
+   "end": 129.42
+  },
+  {
+   "text": "stay down, stay down,",
+   "start": 130.12,
+   "end": 134.4
+  },
+  {
+   "text": "nobody up there knows.",
+   "start": 134.52,
+   "end": 139.5
+  },
+  {
+   "text": "Lungs going tight,",
+   "start": 139.68,
+   "end": 144.32
+  },
+  {
+   "text": "count it, count it,",
+   "start": 144.32,
+   "end": 147.06
+  },
+  {
+   "text": "one more second, one more.",
+   "start": 147.66,
+   "end": 151.62
+  },
+  {
+   "text": "Stay down, stay down,",
+   "start": 151.62,
+   "end": 155.26
+  },
+  {
+   "text": "the light lies in lines on the floor,",
+   "start": 155.68,
+   "end": 178.24
+  },
+  {
+   "text": "stay down, stay down,",
+   "start": 179.06,
+   "end": 183.24
+  },
+  {
+   "text": "nobody up there knows.",
+   "start": 183.32,
+   "end": 189.1
+  },
+  {
+   "text": "Then air.",
+   "start": 204.28,
+   "end": 207.06
+  }
+ ]
+}

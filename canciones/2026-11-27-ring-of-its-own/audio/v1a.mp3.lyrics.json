@@ -1,0 +1,111 @@
+{
+ "model": "whisper-small",
+ "language": "en",
+ "lines": [
+  {
+   "text": "Twelve people in your kitchen,",
+   "start": 2.18,
+   "end": 5.1
+  },
+  {
+   "text": "I stand where the coats are piled,",
+   "start": 6.2,
+   "end": 10.04
+  },
+  {
+   "text": "laughing half a second late,",
+   "start": 10.82,
+   "end": 13.74
+  },
+  {
+   "text": "one arm already in my sleeve.",
+   "start": 14.04,
+   "end": 18.1
+  },
+  {
+   "text": "I keep your key on a ring of its own,",
+   "start": 18.12,
+   "end": 22.34
+  },
+  {
+   "text": "easy to slip off, easy to lose,",
+   "start": 22.34,
+   "end": 27.0
+  },
+  {
+   "text": "I keep your key on a ring of its own,",
+   "start": 27.08,
+   "end": 29.98
+  },
+  {
+   "text": "just in case I'm me again.",
+   "start": 31.54,
+   "end": 36.08
+  },
+  {
+   "text": "You say stay for breakfast,",
+   "start": 36.2,
+   "end": 41.62
+  },
+  {
+   "text": "I say sure and check the time,",
+   "start": 41.98,
+   "end": 45.38
+  },
+  {
+   "text": "your coffee's on, I'm counting doors.",
+   "start": 45.64,
+   "end": 54.16
+  },
+  {
+   "text": "I keep your key on a ring of its own,",
+   "start": 54.18,
+   "end": 57.92
+  },
+  {
+   "text": "easy to slip off, easy to lose,",
+   "start": 58.8,
+   "end": 62.84
+  },
+  {
+   "text": "I keep your key on a ring of its own,",
+   "start": 62.9,
+   "end": 66.92
+  },
+  {
+   "text": "just in case I'm me again.",
+   "start": 67.14,
+   "end": 72.16
+  },
+  {
+   "text": "I don't overthink it anymore,",
+   "start": 72.94,
+   "end": 79.9
+  },
+  {
+   "text": "I don't stay long enough to.",
+   "start": 82.54,
+   "end": 107.94
+  },
+  {
+   "text": "I keep your key on a ring of its own,",
+   "start": 107.94,
+   "end": 111.7
+  },
+  {
+   "text": "easy to slip off, easy to lose,",
+   "start": 112.24,
+   "end": 116.64
+  },
+  {
+   "text": "I keep your key on a ring of its own,",
+   "start": 116.66,
+   "end": 120.64
+  },
+  {
+   "text": "just in case I'm me again.",
+   "start": 120.9,
+   "end": 126.22
+  }
+ ]
+}

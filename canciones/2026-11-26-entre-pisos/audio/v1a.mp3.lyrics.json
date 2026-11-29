@@ -1,0 +1,151 @@
+{
+ "model": "whisper-small",
+ "language": "es",
+ "lines": [
+  {
+   "text": "Me subo siempre en el cuarto,",
+   "start": 24.2,
+   "end": 26.86
+  },
+  {
+   "text": "tú ya vienes desde abajo,",
+   "start": 26.9,
+   "end": 30.1
+  },
+  {
+   "text": "tu paraguas llueve en mi zapato",
+   "start": 31.4,
+   "end": 33.84
+  },
+  {
+   "text": "y la puerta tarda en cerrar.",
+   "start": 34.86,
+   "end": 39.68
+  },
+  {
+   "text": "El espejo nos junta a los dos,",
+   "start": 39.72,
+   "end": 43.24
+  },
+  {
+   "text": "yo miro el techo, tú tus llaves,",
+   "start": 43.72,
+   "end": 47.02
+  },
+  {
+   "text": "la lucecita roja cuenta",
+   "start": 47.76,
+   "end": 50.1
+  },
+  {
+   "text": "lo que tardamos en hablar.",
+   "start": 51.78,
+   "end": 55.1
+  },
+  {
+   "text": "Sube, baja, sube, baja,",
+   "start": 56.66,
+   "end": 58.48
+  },
+  {
+   "text": "tú en tu piso, yo en el mío,",
+   "start": 58.74,
+   "end": 61.36
+  },
+  {
+   "text": "sube, baja, sube, baja,",
+   "start": 64.1,
+   "end": 67.2
+  },
+  {
+   "text": "y en el medio, el vacío.",
+   "start": 67.2,
+   "end": 88.4
+  },
+  {
+   "text": "Aprieto mi piso dos veces",
+   "start": 88.4,
+   "end": 90.42
+  },
+  {
+   "text": "como si así llegara antes,",
+   "start": 91.16,
+   "end": 95.44
+  },
+  {
+   "text": "tú sostienes la puerta abierta",
+   "start": 96.0,
+   "end": 98.52
+  },
+  {
+   "text": "para gente que no viene.",
+   "start": 100.02,
+   "end": 103.06
+  },
+  {
+   "text": "Sube, baja, sube, baja,",
+   "start": 105.04,
+   "end": 107.26
+  },
+  {
+   "text": "tú en tu piso, yo en el mío,",
+   "start": 107.26,
+   "end": 109.88
+  },
+  {
+   "text": "sube, baja, sube, baja,",
+   "start": 112.72,
+   "end": 115.58
+  },
+  {
+   "text": "y en el medio, el vacío.",
+   "start": 115.58,
+   "end": 119.66
+  },
+  {
+   "text": "Un martes se fue la luz,",
+   "start": 120.72,
+   "end": 124.7
+  },
+  {
+   "text": "quedamos entre dos pisos,",
+   "start": 125.2,
+   "end": 128.8
+  },
+  {
+   "text": "en lo oscuro dijiste algo",
+   "start": 129.72,
+   "end": 131.48
+  },
+  {
+   "text": "que no voy a repetir.",
+   "start": 133.32,
+   "end": 136.3
+  },
+  {
+   "text": "Sube, baja, sube, baja,",
+   "start": 137.32,
+   "end": 139.14
+  },
+  {
+   "text": "ya no sé cuál es mi piso,",
+   "start": 139.4,
+   "end": 142.2
+  },
+  {
+   "text": "sube, baja, sube, baja,",
+   "start": 144.32,
+   "end": 147.84
+  },
+  {
+   "text": "y en el medio, contigo.",
+   "start": 147.84,
+   "end": 151.6
+  },
+  {
+   "text": "Que nadie arregle la luz.",
+   "start": 151.6,
+   "end": 155.38
+  }
+ ]
+}

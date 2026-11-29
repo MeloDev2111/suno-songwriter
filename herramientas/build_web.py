@@ -28,6 +28,8 @@ import re
 import shutil
 import subprocess
 import time
+import unicodedata
+from difflib import SequenceMatcher
 from pathlib import Path
 
 from PIL import Image
@@ -333,6 +335,45 @@ def palette(chroma: float, hue: float) -> dict[str, str]:
 
 # ---------- Songs ----------
 
+def _norm(text: str) -> str:
+    return re.sub(r"\W+", "", unicodedata.normalize("NFKC", text).lower())
+
+
+def match_sync(sync: list[dict], song_sections: list[dict]) -> list[dict]:
+    """Point each sung line at the shown line it is. suno.md may spell a word in hiragana
+    where the translations show kanji (pronunciation), so an exact match is not enough:
+    fall back to the closest Original or Hiragana line."""
+    shown = []
+    for sec in song_sections:
+        orig = sec["lines"].get("Original", [])
+        hira = sec["lines"].get("Hiragana", [])
+        for i, line in enumerate(orig):
+            shown.append((line, [_norm(line)] + ([_norm(hira[i])] if i < len(hira) else [])))
+    known = {forms[0] for _, forms in shown}
+    for l in sync:
+        n = _norm(l["text"])
+        if n in known or not shown:
+            continue
+        score, line = max((max(SequenceMatcher(None, n, f).ratio() for f in forms), line) for line, forms in shown)
+        if score >= 0.5:
+            l["text"] = line
+    return sync
+
+
+def tidy_sync(sync: list[dict], duration: float | None) -> list[dict]:
+    """The aligner stretches the last word of a line across an instrumental, and crams the
+    lines a 1-minute sample never reaches into its last instant. Drop those and cut each
+    line to a plausible length, so a break lights no line."""
+    if duration:
+        sync = [l for l in sync if l["start"] < duration - 1]
+    if not sync:
+        return sync
+    longest = max(8.0, 2.5 * sorted(l["end"] - l["start"] for l in sync)[len(sync) // 2])
+    for l, nxt in zip(sync, sync[1:] + [None]):
+        l["end"] = round(min(l["end"], l["start"] + longest, nxt["start"] if nxt else l["end"]), 2)
+    return sync
+
+
 def load_song(folder: Path) -> dict:
     suno = read(folder / "suno.md")
     inspiration = read(folder / "inspiracion.md")
@@ -354,12 +395,14 @@ def load_song(folder: Path) -> dict:
             continue
         analysis = f.with_name(f.name + ".analysis.json")
         synced = f.with_name(f.name + ".lyrics.json")  # written by sincronizar_letra.py
+        measures = json.loads(analysis.read_text(encoding="utf-8")) if analysis.exists() else None
+        sync = json.loads(synced.read_text(encoding="utf-8"))["lines"] if synced.exists() else None
         takes.append({
-            "sync": json.loads(synced.read_text(encoding="utf-8"))["lines"] if synced.exists() else None,
+            "sync": tidy_sync(match_sync(sync, tr["sections"]), (measures or {}).get("duration")) if sync else None,
             "name": f.stem,
             "src": Path("..", f.relative_to(ROOT)).as_posix(),
             "cover": extract_cover(f, folder.name),
-            "analysis": json.loads(analysis.read_text(encoding="utf-8")) if analysis.exists() else None,
+            "analysis": measures,
             **info.get(f.name, {"model": ""}),
         })
 

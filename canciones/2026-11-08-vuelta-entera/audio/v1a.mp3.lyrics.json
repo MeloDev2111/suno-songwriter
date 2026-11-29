@@ -1,0 +1,181 @@
+{
+ "model": "whisper-small",
+ "language": "es",
+ "lines": [
+  {
+   "text": "Giré la llave de esta puerta",
+   "start": 22.66,
+   "end": 24.92
+  },
+  {
+   "text": "y me fui sin mirar atrás,",
+   "start": 26.52,
+   "end": 32.5
+  },
+  {
+   "text": "un poco al norte de tu nombre,",
+   "start": 34.66,
+   "end": 38.68
+  },
+  {
+   "text": "un poco lejos de tu paz.",
+   "start": 38.7,
+   "end": 45.54
+  },
+  {
+   "text": "A los noventa ya creía",
+   "start": 45.6,
+   "end": 50.74
+  },
+  {
+   "text": "que otra ciudad me iba a curar,",
+   "start": 52.3,
+   "end": 58.1
+  },
+  {
+   "text": "cambié de calle y de costumbre,",
+   "start": 60.24,
+   "end": 64.12
+  },
+  {
+   "text": "cambié de hora y de lugar.",
+   "start": 64.88,
+   "end": 70.98
+  },
+  {
+   "text": "Y di la vuelta entera,",
+   "start": 70.98,
+   "end": 74.8
+  },
+  {
+   "text": "trescientos sesenta grados sin ti,",
+   "start": 74.8,
+   "end": 78.54
+  },
+  {
+   "text": "y cada paso que me alejaba",
+   "start": 78.66,
+   "end": 80.84
+  },
+  {
+   "text": "me fue acercando hasta aquí.",
+   "start": 81.62,
+   "end": 84.32
+  },
+  {
+   "text": "Di la vuelta entera",
+   "start": 84.32,
+   "end": 86.52
+  },
+  {
+   "text": "y otra vez llegué a ti.",
+   "start": 87.06,
+   "end": 114.42
+  },
+  {
+   "text": "Ciento ochenta, otra ventana,",
+   "start": 114.42,
+   "end": 117.16
+  },
+  {
+   "text": "otros labios, otro jardín,",
+   "start": 117.16,
+   "end": 119.96
+  },
+  {
+   "text": "doscientos setenta, y la noria",
+   "start": 120.32,
+   "end": 122.8
+  },
+  {
+   "text": "siempre bajaba frente a ti.",
+   "start": 123.1,
+   "end": 126.0
+  },
+  {
+   "text": "Y di la vuelta entera,",
+   "start": 126.0,
+   "end": 129.2
+  },
+  {
+   "text": "trescientos sesenta grados sin ti,",
+   "start": 129.2,
+   "end": 132.98
+  },
+  {
+   "text": "y cada paso que me alejaba",
+   "start": 133.08,
+   "end": 135.42
+  },
+  {
+   "text": "me fue acercando hasta aquí.",
+   "start": 135.98,
+   "end": 138.82
+  },
+  {
+   "text": "Di la vuelta entera",
+   "start": 138.82,
+   "end": 140.54
+  },
+  {
+   "text": "y otra vez llegué a ti.",
+   "start": 141.86,
+   "end": 148.06
+  },
+  {
+   "text": "No sé si es castigo o milagro",
+   "start": 148.06,
+   "end": 151.42
+  },
+  {
+   "text": "volver al mismo lugar,",
+   "start": 152.48,
+   "end": 155.04
+  },
+  {
+   "text": "pero la que llega no es la misma",
+   "start": 156.26,
+   "end": 157.96
+  },
+  {
+   "text": "que un día se fue a buscar.",
+   "start": 158.86,
+   "end": 161.98
+  },
+  {
+   "text": "Y di la vuelta entera,",
+   "start": 163.0,
+   "end": 167.44
+  },
+  {
+   "text": "trescientos sesenta grados sin ti,",
+   "start": 167.44,
+   "end": 171.34
+  },
+  {
+   "text": "y cada paso que me alejaba",
+   "start": 171.34,
+   "end": 173.84
+  },
+  {
+   "text": "me fue acercando hasta aquí.",
+   "start": 174.1,
+   "end": 177.12
+  },
+  {
+   "text": "Di la vuelta entera",
+   "start": 177.12,
+   "end": 179.1
+  },
+  {
+   "text": "y hoy, por fin, vuelvo a ti.",
+   "start": 180.24,
+   "end": 194.44
+  },
+  {
+   "text": "Giré la llave de esta puerta.",
+   "start": 194.52,
+   "end": 198.86
+  }
+ ]
+}

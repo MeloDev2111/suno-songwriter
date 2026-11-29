@@ -1,0 +1,136 @@
+{
+ "model": "whisper-small",
+ "language": "es",
+ "lines": [
+  {
+   "text": "Se te enfría el café",
+   "start": 14.36,
+   "end": 16.66
+  },
+  {
+   "text": "mientras me cuentas un sueño,",
+   "start": 18.76,
+   "end": 25.98
+  },
+  {
+   "text": "no hay nada que hacer hoy",
+   "start": 26.18,
+   "end": 30.0
+  },
+  {
+   "text": "y eso es todo lo que quiero.",
+   "start": 33.74,
+   "end": 39.82
+  },
+  {
+   "text": "Que no pase nada,",
+   "start": 39.82,
+   "end": 44.92
+  },
+  {
+   "text": "que se quede así,",
+   "start": 45.54,
+   "end": 47.92
+  },
+  {
+   "text": "yo no pido milagros,",
+   "start": 47.92,
+   "end": 52.0
+  },
+  {
+   "text": "yo te tengo a ti.",
+   "start": 52.0,
+   "end": 57.26
+  },
+  {
+   "text": "Tu pie frío en mi pierna,",
+   "start": 57.26,
+   "end": 60.76
+  },
+  {
+   "text": "la radio en otra estación,",
+   "start": 61.4,
+   "end": 64.16
+  },
+  {
+   "text": "te ríes de una tontería",
+   "start": 64.16,
+   "end": 66.26
+  },
+  {
+   "text": "y se me arregla el corazón.",
+   "start": 67.1,
+   "end": 69.78
+  },
+  {
+   "text": "Que no pase nada,",
+   "start": 69.78,
+   "end": 73.66
+  },
+  {
+   "text": "que se quede así,",
+   "start": 73.78,
+   "end": 75.94
+  },
+  {
+   "text": "yo no pido milagros,",
+   "start": 75.96,
+   "end": 78.92
+  },
+  {
+   "text": "yo te tengo a ti.",
+   "start": 78.92,
+   "end": 83.24
+  },
+  {
+   "text": "Yo antes quería que todo",
+   "start": 84.08,
+   "end": 86.3
+  },
+  {
+   "text": "fuera grande y fuera ya,",
+   "start": 87.32,
+   "end": 90.62
+  },
+  {
+   "text": "ahora pido bajito",
+   "start": 90.64,
+   "end": 92.38
+  },
+  {
+   "text": "que no nos pase nada más.",
+   "start": 93.1,
+   "end": 96.12
+  },
+  {
+   "text": "Que no pase nada,",
+   "start": 96.84,
+   "end": 98.08
+  },
+  {
+   "text": "que se quede así,",
+   "start": 103.42,
+   "end": 105.04
+  },
+  {
+   "text": "yo no pido milagros,",
+   "start": 105.04,
+   "end": 132.68
+  },
+  {
+   "text": "yo te tengo a ti.",
+   "start": 132.8,
+   "end": 136.56
+  },
+  {
+   "text": "Que no pase nada más,",
+   "start": 136.56,
+   "end": 140.26
+  },
+  {
+   "text": "que ya me pasaste tú.",
+   "start": 141.84,
+   "end": 148.7
+  }
+ ]
+}

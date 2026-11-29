@@ -6,14 +6,22 @@ Registro vivo. Lo más reciente, arriba.
 
 1. **Generar Bailo por ti en Suno** (festejo afroperuano, voz femenina terrosa y coro que responde) y valorarla. Lista en su `notas.md`.
 2. **Recibir las tomas de Llegaste tarde y Dime con quién** (ya generadas; de la primera gustó la instrumental, la segunda le pareció pasable), guardarlas en `audio/` y analizarlas.
-3. **Probar la letra sincronizada en japonés** (`suno.md` lleva hiragana donde la web muestra kanji, y el emparejamiento cae al orden de las líneas).
+3. **Escuchar la letra sincronizada de 空を砕いて:** el puente no se alineó (sus dos líneas caen pegadas al segundo estribillo). Si molesta, borrar su `v1a.mp3.lyrics.json`.
 4. **Generar へたくそ en Suno** (rock indie japonés, voz masculina ronca dentro de la mezcla) y valorarla. Es la prueba complementaria de Always Good.
 5. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
 6. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
 7. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Por ahora solo está Entre pisos.
-8. **Publicar Song Workshop en el foro de proyectos de Discord** (texto listo en la tarea de Notion «Publicar Song Workshop en el foro de proyectos»).
+8. **Sincronizar la letra de las tomas nuevas** (Llegaste tarde, Dime con quién, Bailo por ti, へたくそ) al guardarlas.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-11-29 · Letra sincronizada en todas las tomas y Song Workshop en el foro
+
+- **Publicado en el foro de proyectos de Chamba Lab** por el usuario.
+- **Todas las tomas llevan letra sincronizada** (33), no solo las recomendadas: el costo es un par de minutos en local por canción y, si una toma falla, la web vuelve a la vista por secciones.
+- **Japonés resuelto:** `build_web.py` empareja cada línea cantada con la línea mostrada más parecida (original o hiragana), así una palabra escrita en hiragana por pronunciación encuentra su kanji y su traducción.
+- **La build acota la alineación:** corta cada línea a una duración razonable (2,5 veces la mediana, mínimo 8 s), para que un instrumental no deje un verso encendido, y descarta las líneas que una muestra de 1 minuto no alcanza.
+- **Whisper *medium* no arregla un puente cantado fuera del guion** (空を砕いて): queda con *medium*, anotado para escucharlo.
 
 ## 2026-11-29 · Archivo en la web y repo listo para el foro
 

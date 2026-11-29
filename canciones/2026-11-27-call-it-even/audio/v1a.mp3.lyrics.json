@@ -1,0 +1,126 @@
+{
+ "model": "whisper-small",
+ "language": "en",
+ "lines": [
+  {
+   "text": "(Still owe you)",
+   "start": 10.72,
+   "end": 18.66
+  },
+  {
+   "text": "You pressed it in my hand and closed my fingers,",
+   "start": 18.66,
+   "end": 25.56
+  },
+  {
+   "text": "said don't make it weird, just pay me when you can.",
+   "start": 26.7,
+   "end": 31.68
+  },
+  {
+   "text": "I paid the bank, I paid my sister back,",
+   "start": 31.68,
+   "end": 36.4
+  },
+  {
+   "text": "I even paid the guy who fixed my van.",
+   "start": 36.94,
+   "end": 41.9
+  },
+  {
+   "text": "I still owe you (still owe you),",
+   "start": 41.9,
+   "end": 47.0
+  },
+  {
+   "text": "it's in my glovebox, been there since the spring.",
+   "start": 47.1,
+   "end": 52.38
+  },
+  {
+   "text": "I still owe you, yeah, I know it,",
+   "start": 52.46,
+   "end": 58.08
+  },
+  {
+   "text": "I just ain't ready to call it even.",
+   "start": 58.56,
+   "end": 64.14
+  },
+  {
+   "text": "You still call on Sundays just to talk about nothing,",
+   "start": 64.82,
+   "end": 69.22
+  },
+  {
+   "text": "we laugh about that money like it's someone else's joke.",
+   "start": 69.34,
+   "end": 74.68
+  },
+  {
+   "text": "I drive out with it sitting in the glovebox,",
+   "start": 75.48,
+   "end": 79.34
+  },
+  {
+   "text": "then I drive it home again, still in the envelope.",
+   "start": 79.58,
+   "end": 84.1
+  },
+  {
+   "text": "I still owe you (still owe you),",
+   "start": 84.1,
+   "end": 89.1
+  },
+  {
+   "text": "it's in my glovebox, been there since the spring.",
+   "start": 89.18,
+   "end": 94.64
+  },
+  {
+   "text": "I still owe you, yeah, I know it,",
+   "start": 94.64,
+   "end": 100.28
+  },
+  {
+   "text": "I just ain't ready to call it even.",
+   "start": 100.34,
+   "end": 106.02
+  },
+  {
+   "text": "Maybe you'd still call me if we're square,",
+   "start": 108.28,
+   "end": 111.9
+  },
+  {
+   "text": "maybe you would.",
+   "start": 112.56,
+   "end": 114.82
+  },
+  {
+   "text": "I just don't want to find out.",
+   "start": 114.88,
+   "end": 124.18
+  },
+  {
+   "text": "I still owe you (still owe you),",
+   "start": 124.7,
+   "end": 131.92
+  },
+  {
+   "text": "it's in my glovebox, been there since the spring.",
+   "start": 131.92,
+   "end": 137.46
+  },
+  {
+   "text": "I still owe you, and I'll owe you,",
+   "start": 137.56,
+   "end": 143.46
+  },
+  {
+   "text": "I hope we never call it even.",
+   "start": 144.18,
+   "end": 149.16
+  }
+ ]
+}

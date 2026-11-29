@@ -1,0 +1,111 @@
+{
+ "model": "whisper-small",
+ "language": "en",
+ "lines": [
+  {
+   "text": "We didn't fight, there was no last call,",
+   "start": 10.36,
+   "end": 14.26
+  },
+  {
+   "text": "just a few more days between replies,",
+   "start": 16.3,
+   "end": 22.22
+  },
+  {
+   "text": "then a few more months.",
+   "start": 22.38,
+   "end": 27.56
+  },
+  {
+   "text": "Nobody did anything wrong,",
+   "start": 27.64,
+   "end": 32.02
+  },
+  {
+   "text": "and I still miss you,",
+   "start": 32.24,
+   "end": 35.68
+  },
+  {
+   "text": "nobody did anything wrong,",
+   "start": 36.92,
+   "end": 40.86
+  },
+  {
+   "text": "I just wish somebody had.",
+   "start": 41.42,
+   "end": 46.92
+  },
+  {
+   "text": "I saw your name come up today,",
+   "start": 47.14,
+   "end": 51.48
+  },
+  {
+   "text": "someone else's story, someone else's party,",
+   "start": 53.02,
+   "end": 61.36
+  },
+  {
+   "text": "you looked happy, and I was glad, mostly.",
+   "start": 61.48,
+   "end": 67.48
+  },
+  {
+   "text": "Nobody did anything wrong,",
+   "start": 70.58,
+   "end": 73.42
+  },
+  {
+   "text": "and I still miss you,",
+   "start": 73.56,
+   "end": 77.08
+  },
+  {
+   "text": "nobody did anything wrong,",
+   "start": 78.42,
+   "end": 82.6
+  },
+  {
+   "text": "I just wish somebody had.",
+   "start": 82.8,
+   "end": 98.2
+  },
+  {
+   "text": "I could write first,",
+   "start": 104.52,
+   "end": 108.58
+  },
+  {
+   "text": "I've had the words for a year,",
+   "start": 109.04,
+   "end": 111.44
+  },
+  {
+   "text": "I just don't know who they're for anymore.",
+   "start": 111.6,
+   "end": 118.1
+  },
+  {
+   "text": "Nobody did anything wrong,",
+   "start": 118.1,
+   "end": 124.14
+  },
+  {
+   "text": "and I still miss you,",
+   "start": 124.36,
+   "end": 127.58
+  },
+  {
+   "text": "nobody did anything wrong,",
+   "start": 129.18,
+   "end": 133.6
+  },
+  {
+   "text": "I just wish somebody had.",
+   "start": 133.9,
+   "end": 139.32
+  }
+ ]
+}

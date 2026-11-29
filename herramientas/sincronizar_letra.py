@@ -47,6 +47,8 @@ def main() -> None:
     ap.add_argument("takes", nargs="+", type=Path)
     ap.add_argument("--model", default="small", help="Whisper model (small by default; medium is slower and usually better)")
     args = ap.parse_args()
+    sys.stdout.reconfigure(encoding="utf-8")  # Japanese lines on a Windows console
+    sys.stderr.reconfigure(encoding="utf-8")
 
     import stable_whisper  # heavy import: only once the arguments are valid
 
