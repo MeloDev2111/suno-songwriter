@@ -15,9 +15,9 @@ Lo que se dice del sonido viene del conocimiento general de la IA, sin audio.
 
 ## Rasgos de estilo identificados
 - Género: festejo afroperuano, alegre y en mayor. Es la primera canción alegre del proyecto, después de cuatro cumbias de despecho.
-- **Instrumentos propios del género**, nombrados uno por uno (cajón, quijada, cajita, cencerro, guitarra criolla de nailon), para que Suno no lo lleve a la salsa ni a la rumba cubana.
+- **Instrumentos:** cajón, palmas, guitarra criolla de nailon y bajo acústico (v3). La quijada, la cajita y el cencerro se quitaron: la quijada sonaba «como resortes».
 - Tempo: 96 BPM con vaivén relajado (v2). La v1 iba a 112, un supuesto sin medida, y al usuario le pareció muy rápida para la referencia.
-- **Voz:** contralto grave y ronca, madura y terrosa (v2). La v1 pedía *powerful … low-mid* y salió aguda.
+- **Voz:** alto grave cantada a pecho, con cuerpo y terrosa (v3). La v1 pedía *powerful … low-mid* y salió aguda; la v2 pedía *deep husky* y salió susurrada.
 - **Coro que responde** (*call-and-response*), entre paréntesis en la letra. En el festejo no se puede evitar: es lo que le gusta al usuario. Los coros salen bien en unas tomas y mal en otras, así que la toma se elige de oído.
 - Ánimo al principio: *joyful bittersweet*. Alegre por fuera, con el duelo por debajo.
 - Duración ~2:45, por ser enérgica.

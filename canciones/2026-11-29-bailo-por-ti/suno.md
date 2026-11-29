@@ -9,7 +9,7 @@ Bailo por ti
 
 ## Estilo
 ```
-bittersweet joyful Afro-Peruvian festejo, major key, relaxed mid-tempo sway, 96 BPM, deep husky contralto female lead vocals in low register, mature and earthy, call-and-response group chorus, cajón, quijada jawbone rattle, nylon criollo guitar, acoustic bass, Spanish lyrics, warm live mix
+bittersweet joyful Afro-Peruvian festejo, major key, relaxed mid-tempo sway, 96 BPM, rich full-bodied alto female lead vocals, strong chest voice, soulful and earthy, call-and-response group chorus, cajón groove, handclaps, nylon criollo guitar, acoustic bass, Spanish lyrics, warm live mix
 ```
 
 ## Opciones avanzadas
