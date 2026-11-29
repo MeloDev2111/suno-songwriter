@@ -13,6 +13,7 @@ Lo que han dejado las 16 canciones hasta el 2026-11-28, resumido. El detalle y e
 - [ ] **Estructura corta:** estribillo antes de 0:40, dos estrofas como máximo, 2:30–3:00 (2:30–2:45 si es enérgica).
 - [ ] **Estilo de 300 caracteres como máximo**, sin nada en negativo; letra de 3000 como máximo.
 - [ ] **Opciones del plan gratis por defecto** (Variety y Personalize sin tocar).
+- [ ] **Al elegir la toma:** descartar la voz medio hablada (*half-spoken*, *talk-sing*) y preferir la que crece hacia el estribillo.
 
 ## Título
 Corto (1–5 palabras) y en el idioma de la letra, salvo que se decida otra cosa.
@@ -89,6 +90,9 @@ Lo aprendido canción a canción (detalle en el `notas.md` de cada una).
 - **Pinch Me (emo punk psicodélico en inglés, voz dentro de la mezcla) gustó** (2026-11-28), aunque salió a 152 BPM y en mayor.
 - **Mentira (cumbia peruana sufrida en español, voz masculina en registro medio) sorprendió para bien** (2026-11-29, v1a). v6-mini respetó a la vez el tempo (96), el menor y la duración (3:00). Lo que más delató a la IA fueron los coros y las voces juntas. **Corrección de No me sale (2026-11-29):** con una sola voz pedida y sin paréntesis en la letra, Suno añadió coros igual en una de las tomas, bien usados (reparten las frases con la voz principal), y esa fue la favorita. Los coros no son el problema en sí, sino cómo salen en cada toma. La toma favorita, además, fue la que crece hacia el gancho; la otra se queda arriba de principio a fin. La toma con voz nasal y medio hablada (v1b) perdió el género: en estilos sentimentales, la emoción de la voz es parte del género.
 - **Que no pase nada (bolero íntimo en español) gustó en la toma con voz suave y sedosa** (2026-11-29, v1b), aunque se alejó un poco de la referencia. Salió con el tempo y la duración pedidos y con una mezcla oscura (1825 Hz). La toma con voz ronca y ahumada no encajó y tenía un bucle de instrumentos que sobraban. **En los tres últimos estilos en español, la voz es lo que decide la toma:** las medidas casi no cambian entre tomas.
+- **Always Good (trip-hop en inglés, voz femenina grave dentro de la mezcla) dio buenos resultados** (2026-11-29, v1b). Tempo y duración exactos (86 BPM, 2:44) y una mezcla oscura (1722–2051 Hz). Con tres casos (Mentira v1b, Always Good v1a y la contraria, No me sale v1b), **dos patrones de las tomas**:
+  - **La voz medio hablada (*half-spoken talk-sing*) delata la IA.** Suno la elige solo, aunque no se pida. La toma que sale así se descarta.
+  - **Gana la toma que cambia dentro de la canción:** la voz que crece hacia el estribillo, un arco de energía. Pierde la correcta pero plana.
 - **Ranking del usuario hasta ahora (2026-11-27):** Pink Now (bien) > 避雷針 (ok, algo mejor) ≥ 乗り遅れろ (aceptable) > ノイズ > Entre pisos (lamentable). Lo que mejor ha funcionado: un género poco gastado, la voz hundida en la mezcla, tempo medio, inglés o japonés.
 - **El plan Pro no es la solución mágica.** v6 respeta mejor el tempo y la tonalidad, pero la muestra de ノイズ con v6 también sonó «a IA». Lo que más mejoró los resultados en el plan gratis fue elegir bien el género y la voz.
 - **Ring of Its Own (bedroom pop, ~2:40, estructura corta) respetó a la vez el tempo (108) y la duración (2:39 / 2:34)** y salió la más oscura del proyecto (1353–1607 Hz). El canto gustó: «mejora mucho». Lo flojo sigue siendo la letra, por el tema (2026-11-27).
