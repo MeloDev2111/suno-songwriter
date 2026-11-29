@@ -1,4 +1,4 @@
-# Yo te perdí · notas de generación
+# Llegaste tarde · notas de generación
 
 Registro de lo que pasó en Suno. Los audios descargados van en `audio/`.
 
@@ -12,10 +12,9 @@ Registro de lo que pasó en Suno. Los audios descargados van en `audio/`.
 
 ## Qué escuchar en la primera generación
 - **El sonido (lo que se prueba):** sin metales, con guitarra y sintetizador respondiendo a la voz. ¿Suena a cumbia peruana del norte, o se fue a cumbia colombiana, a cumbia andina o a norteño mexicano con acordeón?
-- **La voz:** ¿suena quebrada y sufrida, o apagada y medio hablada? Si es medio hablada, se descarta la toma.
-- **El quiebre en el gancho:** ¿la voz se rompe en *yo te perdí* o suena a artefacto?
+- **La voz:** ¿suena orgullosa y con emoción, o apagada y medio hablada? Si es medio hablada, se descarta la toma.
 - **El arco:** ¿crece hacia el estribillo o va arriba todo el tiempo?
-- **Modo, tempo y duración:** pedidos en menor, 96 BPM y ~3:00.
+- **Modo, tempo y duración:** pedidos en menor, 100 BPM y ~3:00.
 
 ## Análisis de audio
 Salida de `uv run herramientas/analizar_audio.py --save audio/<archivo>` para cada versión que guste.

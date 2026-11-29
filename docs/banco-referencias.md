@@ -57,8 +57,8 @@ Cumbia sufrida, de despecho, en tonalidad menor (~96 BPM en las tomas propias), 
 | Canción · artista | Link | Créditos | Datos | Qué tiene | Usada en |
 |---|---|---|---|---|---|
 | Grupo 5 · Hermanos Yaipén (sin canción concreta) | — | — | — (sin audio) | cumbia de orquesta sufrida, con metales que responden a la voz; sin doble sentido | Mentira, No me sale (rasgo) |
-| Agua Marina (artista; éxitos según la prensa: Tu amor fue una mentira, Tu traición se acabó, Paloma ajena) | [RPP](https://rpp.pe/peru/actualidad/agua-marina-por-que-es-uno-de-los-grupos-de-cumbia-mas-queridos-del-pais-y-cuales-son-sus-canciones-mas-escuchadas-noticia-1658767) | orquesta de Sechura (Piura), 1976, de los hermanos Quiroga | — (sin audio) | cumbia del norte, pionera en meter guitarra, piano y sintetizador | Yo te perdí (base) |
-| Tony Rosado (sin canción concreta) | [musica.com](https://www.musica.com/tony-rosado/biografia) | — | — (sin audio) | voz quebrada y llorona; en vivo mete saludos y partes habladas, que no se toman | Yo te perdí (rasgo) |
+| Agua Marina (artista; éxitos según la prensa: Tu amor fue una mentira, Tu traición se acabó, Paloma ajena) | [RPP](https://rpp.pe/peru/actualidad/agua-marina-por-que-es-uno-de-los-grupos-de-cumbia-mas-queridos-del-pais-y-cuales-son-sus-canciones-mas-escuchadas-noticia-1658767) | orquesta de Sechura (Piura), 1976, de los hermanos Quiroga | — (sin audio) | cumbia del norte, pionera en meter guitarra, piano y sintetizador | Llegaste tarde (base) |
+| Tony Rosado (sin canción concreta) | [musica.com](https://www.musica.com/tony-rosado/biografia) | — | — (sin audio) | voz sufrida y orgullosa; en vivo mete saludos y partes habladas, que no se toman | Llegaste tarde (rasgo) |
 
 ## Vals peruano
 Compás de 3, guitarra criolla y cajón.

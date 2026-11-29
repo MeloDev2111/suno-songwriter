@@ -4,7 +4,7 @@ Registro vivo. Lo más reciente, arriba.
 
 ## Pendientes (próximos pasos)
 
-1. **Generar Yo te perdí en Suno** (cumbia del norte, con guitarra y sintetizador en vez de metales) y valorarla. Lista en su `notas.md`.
+1. **Generar Llegaste tarde en Suno** (cumbia del norte, de despecho con orgullo, con guitarra y sintetizador en vez de metales) y valorarla. Lista en su `notas.md`.
 2. **Probar la letra sincronizada en japonés** (`suno.md` lleva hiragana donde la web muestra kanji, y el emparejamiento cae al orden de las líneas).
 3. **Generar へたくそ en Suno** (rock indie japonés, voz masculina ronca dentro de la mezcla) y valorarla. Es la prueba complementaria de Always Good.
 4. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
@@ -12,10 +12,11 @@ Registro vivo. Lo más reciente, arriba.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
 
-## 2026-11-29 · Yo te perdí y descarga de tomas
+## 2026-11-29 · Llegaste tarde y descarga de tomas
 
-- **Tercera cumbia, en modo referencias (nivel A, solo nombres):** Agua Marina como base (el sonido del norte, con guitarra y sintetizador en vez de metales) y Tony Rosado como rasgo (la voz quebrada, sin sus partes habladas). El reparto y el tema los propuso la IA y el usuario los aceptó.
-- **Tema:** la culpa del que perdió el amor por descuido. En las dos cumbias anteriores él era la víctima.
+- **Tercera cumbia, en modo referencias (nivel A, solo nombres):** Agua Marina como base (el sonido del norte, con guitarra y sintetizador en vez de metales) y Tony Rosado como rasgo (la voz sufrida, sin sus partes habladas). El reparto lo propuso la IA y el usuario lo aceptó.
+- **Yo te perdí, descartada antes de generarla:** la culpa del que perdió el amor por descuido, con la casa que se cae como metáfora. Al usuario no le gustó. Lectura de la IA, sin confirmar: era otra cumbia de lamento, y la metáfora sostenida sonaba elaborada para el género.
+- **Llegaste tarde, en su lugar:** despecho con orgullo (ella vuelve y él le dice que no), lenguaje directo y coloquial y 100 BPM, algo más bailable.
 - **Sin *norteña* en el estilo,** para que Suno no lo lea como norteño mexicano con acordeón.
 - **Web:** botón *Download* en la página de cada canción. Descarga la toma que se muestra, como `Título (Take A).mp3`, y cambia al cambiar de toma.
 
