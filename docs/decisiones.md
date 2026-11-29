@@ -6,11 +6,16 @@ Registro vivo. Lo más reciente, arriba.
 
 1. **Generar Always Good en Suno** (trip-hop, voz femenina grave dentro de la mezcla) y valorarla. Qué escuchar, en su `notas.md`.
 2. **Generar へたくそ en Suno** (rock indie japonés, voz masculina ronca dentro de la mezcla) y valorarla. Es la prueba complementaria de Always Good.
-3. **Generar No me sale en Suno** (cumbia peruana sufrida, una sola voz sin coros) y valorarla: ¿sin coros se nota menos la IA que en Mentira?
-4. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
-5. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
+3. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
+4. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-11-29 · No me sale valorada; los coros no son el problema
+
+- **Favorita: v1b.** Suno añadió coros aunque se pidió una sola voz, y los usó bien: la voz y el coro se reparten las frases. v1a, con una sola voz, quedó correcta, pero la voz se nota algo más a IA.
+- **Se corrige la regla de Mentira:** los coros no delatan la IA por sí mismos; depende de cómo salen en cada toma. En español, lo que decide la toma es la voz.
+- **Tempo y menor exactos** (96 BPM, Sol menor), dos de dos en cumbia. La favorita es la que crece hacia el gancho.
 
 ## 2026-11-29 · Que no pase nada valorada; la favorita va primero en la web
 
