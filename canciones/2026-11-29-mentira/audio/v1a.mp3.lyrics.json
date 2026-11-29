@@ -1,0 +1,186 @@
+{
+ "model": "whisper-small",
+ "language": "es",
+ "lines": [
+  {
+   "text": "Les digo a todos que ya pasó,",
+   "start": 21.14,
+   "end": 23.2
+  },
+  {
+   "text": "que ni me acuerdo de tu nombre,",
+   "start": 23.2,
+   "end": 26.02
+  },
+  {
+   "text": "me río fuerte, pido otra,",
+   "start": 26.02,
+   "end": 28.42
+  },
+  {
+   "text": "y el corazón se me rompe.",
+   "start": 28.48,
+   "end": 32.4
+  },
+  {
+   "text": "Mentira (¡mentira!), mentira,",
+   "start": 32.4,
+   "end": 34.46
+  },
+  {
+   "text": "yo no te he olvidado,",
+   "start": 34.46,
+   "end": 36.6
+  },
+  {
+   "text": "te busco en cada esquina,",
+   "start": 36.6,
+   "end": 39.12
+  },
+  {
+   "text": "te lloro en cada trago,",
+   "start": 39.12,
+   "end": 41.76
+  },
+  {
+   "text": "mentira (¡mentira!), mentira,",
+   "start": 42.26,
+   "end": 44.34
+  },
+  {
+   "text": "que ya no te quiero,",
+   "start": 44.46,
+   "end": 46.58
+  },
+  {
+   "text": "si cada noche juro olvidarte",
+   "start": 46.62,
+   "end": 48.68
+  },
+  {
+   "text": "y cada noche me muero.",
+   "start": 49.2,
+   "end": 66.12
+  },
+  {
+   "text": "Borré tus fotos del teléfono,",
+   "start": 71.24,
+   "end": 74.34
+  },
+  {
+   "text": "pero me las sé de memoria,",
+   "start": 74.96,
+   "end": 77.2
+  },
+  {
+   "text": "y si alguien pregunta por ti",
+   "start": 77.28,
+   "end": 79.22
+  },
+  {
+   "text": "le digo que eres historia.",
+   "start": 79.88,
+   "end": 83.68
+  },
+  {
+   "text": "Mentira (¡mentira!), mentira,",
+   "start": 83.68,
+   "end": 85.68
+  },
+  {
+   "text": "yo no te he olvidado,",
+   "start": 85.68,
+   "end": 87.8
+  },
+  {
+   "text": "te busco en cada esquina,",
+   "start": 87.8,
+   "end": 90.28
+  },
+  {
+   "text": "te lloro en cada trago,",
+   "start": 90.28,
+   "end": 92.72
+  },
+  {
+   "text": "mentira (¡mentira!), mentira,",
+   "start": 95.08,
+   "end": 95.76
+  },
+  {
+   "text": "que ya no te quiero,",
+   "start": 95.76,
+   "end": 97.56
+  },
+  {
+   "text": "si cada noche juro olvidarte",
+   "start": 97.56,
+   "end": 99.96
+  },
+  {
+   "text": "y cada noche me muero.",
+   "start": 100.4,
+   "end": 103.86
+  },
+  {
+   "text": "Si me ves feliz, no me creas,",
+   "start": 103.86,
+   "end": 107.76
+  },
+  {
+   "text": "si me ves riendo, no es verdad,",
+   "start": 108.98,
+   "end": 112.76
+  },
+  {
+   "text": "que el que dice que te olvida",
+   "start": 113.18,
+   "end": 115.6
+  },
+  {
+   "text": "es el que te quiere más.",
+   "start": 115.88,
+   "end": 139.68
+  },
+  {
+   "text": "Mentira (¡mentira!), mentira,",
+   "start": 140.1,
+   "end": 141.92
+  },
+  {
+   "text": "yo no te he olvidado,",
+   "start": 141.92,
+   "end": 143.48
+  },
+  {
+   "text": "te busco en cada esquina,",
+   "start": 143.98,
+   "end": 146.32
+  },
+  {
+   "text": "te lloro en cada trago,",
+   "start": 146.48,
+   "end": 148.94
+  },
+  {
+   "text": "mentira (¡mentira!), mentira,",
+   "start": 149.6,
+   "end": 151.84
+  },
+  {
+   "text": "que ya no te quiero,",
+   "start": 151.9,
+   "end": 153.98
+  },
+  {
+   "text": "si esta noche juré olvidarte",
+   "start": 154.1,
+   "end": 156.1
+  },
+  {
+   "text": "y otra vez me muero.",
+   "start": 156.44,
+   "end": 160.22
+  }
+ ]
+}

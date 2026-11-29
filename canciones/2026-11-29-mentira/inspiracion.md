@@ -5,6 +5,7 @@
 - **Modo:** charla. El usuario pidió una cumbia peruana sentimental y eligió el sentimiento entre tres que propuso la IA
 - **Género:** cumbia
 - **Fecha:** 2026-11-29
+- **Recomendada:** 3 · v1a
 
 ## Referencias
 | Canción · artista (año; créditos) | Fuente | Qué se pudo recuperar | Papel y qué tomamos |

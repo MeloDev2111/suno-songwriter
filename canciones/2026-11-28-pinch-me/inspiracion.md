@@ -5,7 +5,7 @@
 - **Modo:** charla, tema elegido por el usuario entre tres propuestos por la IA
 - **Género:** emo punk
 - **Fecha:** 2026-11-28
-- **Recomendada:** 3 · v1a
+- **Recomendada:** 2 · v1a
 
 ## Referencias
 | Canción · artista (año; créditos) | Fuente | Qué se pudo recuperar | Papel y qué tomamos |
