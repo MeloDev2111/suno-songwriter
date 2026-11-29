@@ -5,15 +5,21 @@ Registro vivo. Lo más reciente, arriba.
 ## Pendientes (próximos pasos)
 
 1. **Generar Bailo por ti en Suno** (festejo afroperuano, voz femenina terrosa y coro que responde) y valorarla. Lista en su `notas.md`.
-2. **Recibir las tomas de Llegaste tarde y Dime con quién** (ya generadas; de la primera gustó la instrumental, la segunda le pareció pasable), guardarlas en `audio/` y analizarlas.
+2. **Recibir la toma de Llegaste tarde** (gustó la instrumental), guardarla, analizarla y sincronizar su letra. Va al catálogo, en lugar de Dime con quién.
 3. **Escuchar la letra sincronizada de 空を砕いて:** el puente no se alineó (sus dos líneas caen pegadas al segundo estribillo). Si molesta, borrar su `v1a.mp3.lyrics.json`.
 4. **Generar へたくそ en Suno** (rock indie japonés, voz masculina ronca dentro de la mezcla) y valorarla. Es la prueba complementaria de Always Good.
 5. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
 6. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
 7. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Por ahora solo está Entre pisos.
-8. **Sincronizar la letra de las tomas nuevas** (Llegaste tarde, Dime con quién, Bailo por ti, へたくそ) al guardarlas.
+8. **Sincronizar la letra de las tomas nuevas** (Llegaste tarde, Bailo por ti, へたくそ) al guardarlas.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-11-29 · Dime con quién, al archivo
+
+- **Se guardó solo la toma A** (pasable). Salió casi idéntica al estilo pedido (menor, 99 BPM, 2:59).
+- **Pasa al archivo para no cargar la galería con cumbias:** ya están Mentira y No me sale, y Llegaste tarde merece más el lugar. Es el primer archivo elegido por el usuario y por equilibrio de géneros, no solo por calidad.
+- **Sin letra sincronizada,** a pedido del usuario: en el archivo no hace falta.
 
 ## 2026-11-29 · Letra sincronizada en todas las tomas y Song Workshop en el foro
 
