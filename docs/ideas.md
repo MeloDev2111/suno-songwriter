@@ -63,4 +63,4 @@ Descartados al elegir *Still One* (la espera del mensaje). *Same Pose* usó la t
 
 - **Una nueva BZRP Music Session:** simular la próxima sesión de Bizarrap, con la creatividad del formato. Recomendación de la IA: cantada y melódica, con cambio de base a mitad y caída fuerte, sin rap (la voz medio hablada delata la IA).
 - **Inspirada en *Estar enamorado* (Golpe a Golpe):** reguetón romántico colombiano de 2011.
-- **Estado:** pendientes, después del K-pop. Ver `banco-referencias.md`.
+- **Estado:** usadas en `canciones/2026-11-29-que-se-entere/` (Que se entere) y `canciones/2026-11-29-ridiculo/` (Ridículo).

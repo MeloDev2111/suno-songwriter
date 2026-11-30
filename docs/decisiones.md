@@ -10,13 +10,19 @@ Registro vivo. Lo más reciente, arriba.
 4. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
 5. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
 6. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Ya están Entre pisos, Dime con quién y Llegaste tarde.
-7. **Sincronizar la letra de las tomas nuevas** (Te quedaste, Bailo por ti, Still One, Same Pose) al guardarlas, salvo las que vayan al archivo.
+7. **Sincronizar la letra de las tomas nuevas** (Te quedaste, Bailo por ti, Still One, Same Pose, Que se entere, Ridículo) al guardarlas, salvo las que vayan al archivo.
 8. **Comprobar de oído el inicio de la letra sincronizada de へたくそ v1a:** la estrofa arranca en el segundo 1 (en la B, a los 15 s).
 9. **Generar Still One y Same Pose en Suno** (K-pop en coreano; listas en sus `notas.md`) y valorarlas.
-10. **Después del K-pop:** una nueva BZRP Music Session (cantada, sin rap) y una canción inspirada en *Estar enamorado* (ver `docs/ideas.md`).
+10. **Generar Que se entere y Ridículo en Suno** (urbano latino en español; listas en sus `notas.md`) y valorarlas.
 11. **Pasar el detector de Impeccable por la web:** no está instalado en este equipo y los cambios para el coreano no pasaron por él.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-11-29 · Dos urbanas en español: Que se entere y Ridículo
+
+- **Que se entere (base: el formato BZRP Music Sessions):** sesión cantada, no rapeada, como las más exitosas (Quevedo, dance-pop; Shakira, electropop oscuro). Lleva arranque mínimo y cambio a una base de house a mitad (`[Beat Switch]`), voz masculina grave, en menor a 120 BPM. El tema es el orgullo de estar bien tras una ruptura, con la grieta en el puente. Que el formato tenga un cambio de base es un supuesto de la IA: las fuentes leídas no lo describen.
+- **Ridículo (base: Estar enamorado, Golpe a Golpe):** reguetón romántico de principios de los 2010, con dos voces masculinas dulces, a 94 BPM y sin autotune. El tema es el enamoramiento que te vuelve ridículo. El sonido de la referencia es un supuesto: no hay audio ni fuente que lo describa.
+- **El usuario delegó** el tema y lo musical de las dos.
 
 ## 2026-11-29 · Dos K-pop en coreano y la web lista para el coreano
 
