@@ -57,7 +57,7 @@ Descartadas al elegir *Te quedaste*. Las dos, sin doble sentido.
 Descartados al elegir *Still One* (la espera del mensaje). *Same Pose* usó la tercera idea (la amiga que se aleja), con otra forma.
 
 - **Not Your Type:** le dicen que no es su tipo y ella contesta «mejor». Orgullo con humor, más actitud que ternura.
-- **Estado:** sin usar.
+- **Estado:** usada en `canciones/2026-12-01-not-your-type/` (Not Your Type), con el orgullo como fachada: el registro de *TT*.
 
 ## Urbano latino (2026-11-29, del usuario)
 

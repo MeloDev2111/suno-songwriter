@@ -91,7 +91,7 @@ Coreano con ganchos y frases en inglés (un 20–30 %), voces que se turnan, gan
 
 | Canción · artista | Link | Créditos | Datos | Qué tiene | Usada en |
 |---|---|---|---|---|---|
-| TT · Twice (2016) | [Wikipedia](https://en.wikipedia.org/wiki/TT_(song)), [The Bias List](https://thebiaslist.com/2016/10/24/song-review-twice-tt/) | música de Black Eyed Pilseung, arreglo de Rado, letra de Sam Lewis (JYP) | ⚠️ ~130 BPM (bases automáticas); tonalidad no encontrada | electropop sobre *deep house* entrecortado, gancho-emoticón, melodía que esquiva el clímax, frustración tierna con humor | Still One (base) |
+| TT · Twice (2016) | [Wikipedia](https://en.wikipedia.org/wiki/TT_(song)), [The Bias List](https://thebiaslist.com/2016/10/24/song-review-twice-tt/) | música de Black Eyed Pilseung, arreglo de Rado, letra de Sam Lewis (JYP) | ⚠️ ~130 BPM (bases automáticas); tonalidad no encontrada | electropop sobre *deep house* entrecortado, gancho-emoticón, melodía que esquiva el clímax, frustración tierna con humor | Still One, Not Your Type (base). Still One salió en menor y oscura: pedir `major key` |
 | Ditto · NewJeans (2022) | [Wikipedia](https://en.wikipedia.org/wiki/Ditto_(song)), [NPR](https://www.npr.org/sections/now-playing/2022/12/20/1144466773/newjeans-ditto) | producción de 250, música de 250 y Ylva Dimberg (ADOR) | ⚠️ ~130–134 BPM; Fa# menor según [Hooktheory](https://hooktheory.com/theorytab/view/newjeans/ditto) | Baltimore club suavizado, voz aireada y contenida, nostalgia de invierno | Same Pose (base) |
 
 ## Urbano latino
