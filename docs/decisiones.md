@@ -4,19 +4,25 @@ Registro vivo. Lo más reciente, arriba.
 
 ## Pendientes (próximos pasos)
 
-1. **Generar Bailo por ti en Suno** (festejo afroperuano, voz femenina terrosa y coro que responde) y valorarla. Lista en su `notas.md`.
+1. **Generar A ver si aguantas en Suno** (festejo en 6/8, voz femenina seca y al frente, coro que contesta) y valorarla. Sustituye a Bailo por ti. Lista en su `notas.md`.
 2. **Generar Te quedaste en Suno** (cumbia peruana alegre: teclado y metales al frente, sin guitarra; voz de tenor seca) y valorarla. Si funciona, entra al catálogo, sincronizada. Lista en su `notas.md`.
 3. **Escuchar la letra sincronizada de 空を砕いて:** el puente no se alineó (sus dos líneas caen pegadas al segundo estribillo). Si molesta, borrar su `v1a.mp3.lyrics.json`.
 4. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
 5. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
-6. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Ya están Entre pisos, Dime con quién y Llegaste tarde.
-7. **Sincronizar la letra de las tomas nuevas** (Te quedaste, Bailo por ti, Still One, Same Pose, Que se entere, Ridículo) al guardarlas, salvo las que vayan al archivo.
+6. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Ya están Entre pisos, Dime con quién, Llegaste tarde y Bailo por ti.
+7. **Sincronizar la letra de las tomas nuevas** (Te quedaste, A ver si aguantas, Still One, Same Pose, Que se entere, Ridículo) al guardarlas, salvo las que vayan al archivo.
 8. **Comprobar de oído el inicio de la letra sincronizada de へたくそ v1a:** la estrofa arranca en el segundo 1 (en la B, a los 15 s).
 9. **Generar Still One y Same Pose en Suno** (K-pop en coreano; listas en sus `notas.md`) y valorarlas.
 10. **Generar Que se entere y Ridículo en Suno** (urbano latino en español; listas en sus `notas.md`) y valorarlas.
 11. **Pasar el detector de Impeccable por la web:** no está instalado en este equipo y los cambios para el coreano no pasaron por él.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-12-01 · Bailo por ti, al archivo; A ver si aguantas, lista
+
+- **Bailo por ti v3a:** se guardó la toma A. La instrumental mejoró (sin la quijada, ya no hay instrumentos raros), pero la voz empeoró y se nota mucho la IA, y no suena a festejo. La letra tampoco ayudaba. Pasa al archivo, a pedido del usuario.
+- **Diagnóstico:** Suno convirtió *soulful, strong chest voice* en *crooning, legato* y *slapback echo*: la voz de balada de Llegaste tarde. Ningún estilo pidió el compás del festejo (6/8 o 12/8), y el tema (un duelo) no es lo que canta el género. Lo del compás es una hipótesis: sin audio, no se puede comprobar.
+- **A ver si aguantas:** un reto de baile como excusa para coquetear, sin doble sentido. Va en 6/8 y sin BPM, con voz seca y al frente, picardía en vez de potencia, coplas, coro que contesta y una fuga final. El tema lo eligió la IA entre tres, porque el usuario pidió dejar la propuesta lista. Los otros dos van a `docs/ideas.md`.
 
 ## 2026-11-29 · Dos urbanas en español: Que se entere y Ridículo
 

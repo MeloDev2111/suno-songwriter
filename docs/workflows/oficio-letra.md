@@ -94,6 +94,7 @@ Usar al menos tres a propósito en cada letra y decir cuáles al presentar el bo
   - Anime rock: órdenes cortas, gritos de gancho, imágenes de fuerza y velocidad.
   - Balada de ending: detalles cotidianos que duelen, preguntas sin respuesta.
   - Cumbia peruana sentimental (Grupo 5, Hermanos Yaipén, según el usuario): despecho sufrido, nada pícaro ni de doble sentido. Al revés que la regla general, el estribillo dice el sentimiento en voz alta, con hipérbole (*me muero*, *te lloro*), y el detalle concreto queda para las estrofas. Sentimientos generales, no situaciones demasiado específicas. Pregunta y respuesta con el coro y con los metales. Esto es conocimiento general de la IA, sin verificar en letras reales (2026-11-29).
+  - Festejo afroperuano: fiesta, humor, coqueteo y barrio, no duelo (Bailo por ti, un duelo bailado, no ayudó al género, según el usuario). Coplas cortas, coro que contesta cada verso del estribillo, gritos de ánimo y una fuga final de preguntas y respuestas. Sin doble sentido. Las fuentes son descripciones del género (ver `banco-referencias.md`), no letras leídas (2026-12-01).
 
 ## Pasada de oficio (antes de mostrar un borrador)
 - [ ] Ningún verso explica la metáfora ni el título.

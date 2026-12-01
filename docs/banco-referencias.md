@@ -66,11 +66,11 @@ Cumbia sufrida, de despecho, en tonalidad menor (~96 BPM en las tomas propias), 
 | Tony Rosado (sin canción concreta) | [musica.com](https://www.musica.com/tony-rosado/biografia) | — | — (sin audio) | voz sufrida y orgullosa; en vivo mete saludos y partes habladas, que no se toman | Llegaste tarde (rasgo) |
 
 ## Música afroperuana: festejo
-Alegre y para bailar, en mayor, con cajón, quijada y guitarra criolla, voz femenina potente y coro que responde.
+Alegre y para bailar, en mayor, con cajón, quijada y guitarra criolla, voz femenina potente y coro que responde. **Compás ternario** (6/8 o 12/8), sincopado y con palmas. Los temas son la fiesta, el humor, el coqueteo y el barrio, con pregunta y respuesta entre la solista y el coro; la forma es estrofa, coro y fuga (la parte final, de frases cortas que se contestan). En la conga, una variante, el estribillo se repite entre cuartetas. Fuentes: [Wikipedia](https://en.wikipedia.org/wiki/Festejo), [Smithsonian](https://music.si.edu/story/afro-peruvian-music-and-dance), [EcuRed](https://www.ecured.cu/Danzas_afroperuanas) y una [tesis de la UPC](https://repositorioacademico.upc.edu.pe/handle/10757/669301) (solo el resumen). **En Suno (Bailo por ti, 2026-12-01):** sin pedir el 6/8 no sonó a festejo, y *soulful* convirtió la voz en *crooning* de balada.
 
 | Canción · artista | Link | Créditos | Datos | Qué tiene | Usada en |
 |---|---|---|---|---|---|
-| Ritmo, color y sabor · Eva Ayllón (años 90) | [Caretas](https://caretas.pe/cultura/eva-ayllon-relanza-ritmo-color-y-sabor/) | letra y música: Carlos Rincón y Moisés Vargas | — (sin audio) | lo que gusta al usuario: la voz terrosa y potente, el ritmo y el coro que responde | Bailo por ti (base única) |
+| Ritmo, color y sabor · Eva Ayllón (años 90) | [Caretas](https://caretas.pe/cultura/eva-ayllon-relanza-ritmo-color-y-sabor/) | letra y música: Carlos Rincón y Moisés Vargas | — (sin audio) | lo que gusta al usuario: la voz terrosa y potente, el ritmo y el coro que responde | Bailo por ti, A ver si aguantas (base única) |
 
 ## Vals peruano
 Compás de 3, guitarra criolla y cajón.
