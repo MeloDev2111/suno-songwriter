@@ -108,6 +108,9 @@ Lo aprendido canción a canción (detalle en el `notas.md` de cada una).
   - **La receta vigente vale en las dos mitades:** inglés con voz femenina lenta y japonés con voz masculina a tempo medio.
   - **Sin palabras de intensidad, v6-mini no aceleró el rock:** se pidieron 132 BPM y salieron 136 y 129. El margen de 10 BPM de la receta quizá sobre cuando el género es crudo y de pocas capas.
   - **La favorita salió en mayor** (pedida en menor) **y con voz alta y susurrada**, según Suno. La intimidad y la ronquera pesaron más que el registro medio que pide la receta. Es un solo caso: no cambia la regla.
+- **Still One (K-pop en coreano, base *TT*, 2026-12-01) salió aceptable, pero al archivo:** Suno copió el estilo casi palabra por palabra y el tempo (129 BPM), pero salió en menor, y la favorita, con voces graves y oscuras en las estrofas. No se pareció a la referencia, que es luminosa. **Lecciones:**
+  - si la referencia es alegre y no se conoce su tonalidad, pedir `major key` de todas formas: un ánimo doble (*playful lovesick*) deja a Suno elegir el lado triste;
+  - un gancho que es la frase entera, repetido 17 veces, cansa. Ver `oficio-letra.md`.
 - **Ranking del usuario hasta ahora (2026-11-27):** Pink Now (bien) > 避雷針 (ok, algo mejor) ≥ 乗り遅れろ (aceptable) > ノイズ > Entre pisos (lamentable). Lo que mejor ha funcionado: un género poco gastado, la voz hundida en la mezcla, tempo medio, inglés o japonés.
 - **El plan Pro no es la solución mágica.** v6 respeta mejor el tempo y la tonalidad, pero la muestra de ノイズ con v6 también sonó «a IA». Lo que más mejoró los resultados en el plan gratis fue elegir bien el género y la voz.
 - **Ring of Its Own (bedroom pop, ~2:40, estructura corta) respetó a la vez el tempo (108) y la duración (2:39 / 2:34)** y salió la más oscura del proyecto (1353–1607 Hz). El canto gustó: «mejora mucho». Lo flojo sigue siendo la letra, por el tema (2026-11-27).

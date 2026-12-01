@@ -9,14 +9,19 @@ Registro vivo. Lo más reciente, arriba.
 3. **Escuchar la letra sincronizada de 空を砕いて:** el puente no se alineó (sus dos líneas caen pegadas al segundo estribillo). Si molesta, borrar su `v1a.mp3.lyrics.json`.
 4. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
 5. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
-6. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Ya están Entre pisos, Dime con quién, Llegaste tarde y Bailo por ti.
-7. **Sincronizar la letra de las tomas nuevas** (Te quedaste, A ver si aguantas, Still One, Same Pose, Que se entere, Ridículo) al guardarlas, salvo las que vayan al archivo.
+6. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Ya están Entre pisos, Dime con quién, Llegaste tarde, Bailo por ti y Still One.
+7. **Sincronizar la letra de las tomas nuevas** (Te quedaste, A ver si aguantas, Same Pose, Que se entere, Ridículo) al guardarlas, salvo las que vayan al archivo.
 8. **Comprobar de oído el inicio de la letra sincronizada de へたくそ v1a:** la estrofa arranca en el segundo 1 (en la B, a los 15 s).
-9. **Generar Still One y Same Pose en Suno** (K-pop en coreano; listas en sus `notas.md`) y valorarlas.
+9. **Recibir las tomas de Same Pose** (ya generada; salió mucho mejor que Still One), guardarlas, analizarlas, sincronizar la letra y valorarlas. Va al catálogo.
 10. **Generar Que se entere y Ridículo en Suno** (urbano latino en español; listas en sus `notas.md`) y valorarlas.
 11. **Pasar el detector de Impeccable por la web:** no está instalado en este equipo y los cambios para el coreano no pasaron por él.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-12-01 · Still One, al archivo
+
+- **Se guardaron las dos tomas** (favorita v1a). El K-pop salió aceptable, con margen para mejorar. Pero no se parece a *TT*, y el gancho se repite demasiado (*still one*, 17 veces). Pasa al archivo, a pedido del usuario. De las dos K-pop se queda Same Pose, que salió mucho mejor.
+- **Diagnóstico:** Suno respetó el estilo y el tempo (129 BPM). La distancia con *TT* está en el ánimo (salió en menor, con voces graves en v1a) y en la letra, no en los instrumentos.
 
 ## 2026-12-01 · Bailo por ti, al archivo; A ver si aguantas, lista
 

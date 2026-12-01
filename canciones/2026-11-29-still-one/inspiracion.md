@@ -5,6 +5,7 @@
 - **Modo:** referencias, nivel A (sin audio). El usuario pidió un K-pop inspirado en Twice y en *TT*, en coreano con el inglés habitual del género. El tema y lo musical los decidió la IA, a pedido del usuario
 - **Género:** K-pop
 - **Fecha:** 2026-11-29
+- **Estado:** archivo. Género aceptable, pero no se parece a *TT* y el gancho *still one* se repite demasiado; de las dos K-pop se queda Same Pose
 
 ## Referencias
 | Canción · artista (año; créditos) | Fuente | Qué se pudo recuperar | Papel y qué tomamos |
