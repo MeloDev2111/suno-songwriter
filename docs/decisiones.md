@@ -10,14 +10,19 @@ Registro vivo. Lo más reciente, arriba.
 4. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
 5. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
 6. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Ya están Entre pisos, Dime con quién, Llegaste tarde, Bailo por ti y Still One.
-7. **Sincronizar la letra de las tomas nuevas** (Te quedaste, A ver si aguantas, Same Pose, Not Your Type, Que se entere, Ridículo) al guardarlas, salvo las que vayan al archivo.
+7. **Sincronizar la letra de las tomas nuevas** (Te quedaste, A ver si aguantas, Not Your Type, Que se entere, Ridículo) al guardarlas, salvo las que vayan al archivo.
 8. **Comprobar de oído el inicio de la letra sincronizada de へたくそ v1a:** la estrofa arranca en el segundo 1 (en la B, a los 15 s).
-9. **Recibir las tomas de Same Pose** (ya generada; salió mucho mejor que Still One), guardarlas, analizarlas, sincronizar la letra y valorarlas. Va al catálogo.
-10. **Generar Not Your Type en Suno** (K-pop en coreano sobre *TT*, en mayor y alegre; sustituye a Still One) y valorarla: ¿se parece más a la referencia? Lista en su `notas.md`.
-11. **Generar Que se entere y Ridículo en Suno** (urbano latino en español; listas en sus `notas.md`) y valorarlas.
-12. **Pasar el detector de Impeccable por la web:** no está instalado en este equipo y los cambios para el coreano no pasaron por él.
+9. **Generar Not Your Type en Suno** (K-pop en coreano sobre *TT*, en mayor y alegre; sustituye a Still One) y valorarla: ¿se parece más a la referencia? Lista en su `notas.md`. Con ella y Same Pose, el K-pop queda cubierto; una tercera propuesta, solo si Not Your Type no funciona.
+10. **Generar Que se entere y Ridículo en Suno** (urbano latino en español; listas en sus `notas.md`) y valorarlas.
+11. **Pasar el detector de Impeccable por la web:** no está instalado en este equipo y los cambios para el coreano no pasaron por él.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-12-01 · Same Pose, al catálogo
+
+- **Se guardaron las dos tomas, con la letra sincronizada** (favorita v1a). Es la K-pop que se queda: mejor que Still One, y gustó el coro de *same pose, same place*. Salió como se pidió (menor, 129 BPM, 3:00, mezcla oscura).
+- **Lo mejorable:** los efectos de voz de v1a (repite el final de algunas palabras y hace efectos de boca de más). Suno añadió *clipped rhythmic staccato phrasing* sin que se pidiera; lo más probable es que vengan de ahí. v1b se distorsiona más: Suno le puso *powerful full-voice belt*.
+- **¿Otra propuesta de K-pop?** El usuario la planteó como opción. La IA recomienda no hacerla todavía: Not Your Type ya está lista y prueba lo que falta (alegre y en mayor, el otro lado de Same Pose). Si funciona, el K-pop queda refinado en sus dos registros.
 
 ## 2026-12-01 · Still One, al archivo
 

@@ -1,0 +1,231 @@
+{
+ "model": "whisper-small",
+ "language": "ko",
+ "lines": [
+  {
+   "text": "Same pose, same place",
+   "start": 0.9,
+   "end": 2.92
+  },
+  {
+   "text": "냉장고에 붙은 네 컷 사진",
+   "start": 14.64,
+   "end": 18.08
+  },
+  {
+   "text": "교복 입은 너랑 나",
+   "start": 18.32,
+   "end": 20.12
+  },
+  {
+   "text": "똑같은 브이, 똑같은 표정",
+   "start": 21.26,
+   "end": 24.68
+  },
+  {
+   "text": "그땐 그게 다였어",
+   "start": 24.86,
+   "end": 27.68
+  },
+  {
+   "text": "언제부터였을까",
+   "start": 29.56,
+   "end": 31.56
+  },
+  {
+   "text": "싸운 적도 없는데",
+   "start": 33.76,
+   "end": 35.74
+  },
+  {
+   "text": "약속이 한 번, 두 번",
+   "start": 36.72,
+   "end": 39.76
+  },
+  {
+   "text": "미뤄지다 계절이 됐어",
+   "start": 40.2,
+   "end": 43.18
+  },
+  {
+   "text": "Same pose, same place",
+   "start": 44.92,
+   "end": 46.74
+  },
+  {
+   "text": "아직 거기 있어?",
+   "start": 47.58,
+   "end": 51.04
+  },
+  {
+   "text": "Same pose, same place",
+   "start": 52.64,
+   "end": 54.18
+  },
+  {
+   "text": "나는 여기 있어",
+   "start": 54.72,
+   "end": 57.7
+  },
+  {
+   "text": "보고 싶다는 말",
+   "start": 59.5,
+   "end": 60.96
+  },
+  {
+   "text": "입 안에서 또 삼켜",
+   "start": 61.88,
+   "end": 63.14
+  },
+  {
+   "text": "Same pose, same place",
+   "start": 63.46,
+   "end": 65.14
+  },
+  {
+   "text": "너도 그래?",
+   "start": 65.36,
+   "end": 74.84
+  },
+  {
+   "text": "너 없이 간 그 떡볶이 집",
+   "start": 74.84,
+   "end": 76.8
+  },
+  {
+   "text": "맛은 그대로인데",
+   "start": 77.12,
+   "end": 78.52
+  },
+  {
+   "text": "맞은편 의자가",
+   "start": 78.9,
+   "end": 80.34
+  },
+  {
+   "text": "너무 조용해",
+   "start": 80.84,
+   "end": 82.56
+  },
+  {
+   "text": "언제부터였을까",
+   "start": 82.64,
+   "end": 84.88
+  },
+  {
+   "text": "싸운 적도 없는데",
+   "start": 85.38,
+   "end": 86.76
+  },
+  {
+   "text": "약속이 한 번, 두 번",
+   "start": 87.24,
+   "end": 88.76
+  },
+  {
+   "text": "미뤄지다 계절이 됐어",
+   "start": 88.9,
+   "end": 91.06
+  },
+  {
+   "text": "Same pose, same place",
+   "start": 91.18,
+   "end": 92.88
+  },
+  {
+   "text": "아직 거기 있어?",
+   "start": 93.46,
+   "end": 97.38
+  },
+  {
+   "text": "Same pose, same place",
+   "start": 98.34,
+   "end": 100.28
+  },
+  {
+   "text": "나는 여기 있어",
+   "start": 101.52,
+   "end": 103.68
+  },
+  {
+   "text": "보고 싶다는 말",
+   "start": 104.22,
+   "end": 107.18
+  },
+  {
+   "text": "입 안에서 또 삼켜",
+   "start": 107.38,
+   "end": 109.36
+  },
+  {
+   "text": "Same pose, same place",
+   "start": 109.6,
+   "end": 111.3
+  },
+  {
+   "text": "너도 그래?",
+   "start": 122.35,
+   "end": 122.69
+  },
+  {
+   "text": "혼자 들어간 부스 안",
+   "start": 122.69,
+   "end": 125.21
+  },
+  {
+   "text": "하나, 둘, 셋 소리에",
+   "start": 125.81,
+   "end": 128.21
+  },
+  {
+   "text": "옆자리를 비워 두고",
+   "start": 128.61,
+   "end": 131.69
+  },
+  {
+   "text": "똑같이 브이를 했어",
+   "start": 132.45,
+   "end": 136.07
+  },
+  {
+   "text": "Same pose, same place",
+   "start": 137.23,
+   "end": 138.97
+  },
+  {
+   "text": "빈자리 그대로",
+   "start": 140.57,
+   "end": 141.91
+  },
+  {
+   "text": "Same pose, same place",
+   "start": 144.51,
+   "end": 146.49
+  },
+  {
+   "text": "나는 여기 있어",
+   "start": 147.37,
+   "end": 149.79
+  },
+  {
+   "text": "보고 싶다는 말",
+   "start": 152.07,
+   "end": 153.35
+  },
+  {
+   "text": "이번엔 안 삼켜",
+   "start": 153.59,
+   "end": 155.41
+  },
+  {
+   "text": "Same pose, same place",
+   "start": 155.75,
+   "end": 157.49
+  },
+  {
+   "text": "보고 싶어",
+   "start": 157.63,
+   "end": 159.15
+  }
+ ]
+}
