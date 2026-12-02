@@ -13,10 +13,10 @@
 ```
 
 ## Opciones avanzadas
-Solo las que el plan gratis deja tocar (ver `guia-suno.md`).
+Las que se envían por el MCP (ver `guia-suno.md`, sección 5); en la web, las equivalentes.
 - **Vocal gender:** {{Female / Male / sin indicar}}
 - **Duración:** {{m:ss, si conviene fijarla}}
-- **Variety y Personalize:** por defecto, sin tocar.
+- **Controles:** ninguno (estándar); solo en experimentos. En la web, Variety y Personalize por defecto.
 
 ## Letra
 ```

@@ -14,7 +14,7 @@ Lee `docs/traspaso.md` (nota de la última sesión) y `docs/decisiones.md` (empi
 | Charla | el usuario trae un tema o quiere conversar | `docs/workflows/modo-charla.md` | `/cancion-charla` |
 | Importar | documentar una canción ya hecha en Suno | `docs/workflows/importar-cancion.md` | — |
 
-Toda letra se escribe con `docs/workflows/oficio-letra.md`. Ambos terminan en un **paquete** (`docs/workflows/paquete-cancion.md`) y siguen `docs/workflows/guia-suno.md`.
+Toda letra se escribe con `docs/workflows/oficio-letra.md`. En `guia-suno.md` se leen las reglas comunes, el perfil de voz y la ficha de la familia que toque; si la canción es de un artista, también su archivo en `artistas/`. Ambos terminan en un **paquete** (`docs/workflows/paquete-cancion.md`) y siguen `docs/workflows/guia-suno.md`.
 
 ## Reglas
 
@@ -45,5 +45,7 @@ Toda letra se escribe con `docs/workflows/oficio-letra.md`. Ambos terminan en un
 | `docs/workflows/` | modos, paquete, oficio de la letra y guía de Suno |
 | `docs/decisiones.md` | decisiones del proyecto |
 | `docs/traspaso.md` | nota de traspaso entre sesiones (se reemplaza, no se acumula) |
+| `artistas/` | identidades musicales ficticias (sonido fijo, rango de variación, temas); plantilla en `plantillas/artista.md` |
+| `docs/workflows/historial-generaciones.md` | canciones borradas y lecciones de la guía anterior; no se lee por defecto |
 | `docs/ideas.md` | banco de ideas para futuras canciones |
 | `docs/banco-referencias.md` | referencias ya revisadas, agrupadas por estilo |

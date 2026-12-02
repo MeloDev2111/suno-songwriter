@@ -13,13 +13,32 @@ Cómo escribir letras que se canten, no que se lean. Esta guía va antes de `gui
 - **Imágenes forzadas que no tienen sentido** (Entre pisos, 2026-11-26): «tu paraguas llueve en mi zapato», «el espejo nos junta a los dos». Una personificación o una imagen rara tiene que entenderse a la primera escucha. Si hay que explicarla, sobra. Por evitar los clichés, se cayó en lo contrario.
 - **Escrita para leerse:** frases de prosa cortadas en versos, sin pensar en la boca ni en el pulso.
 
+## La prueba que va primero: tensión en presente
+Revisión del 2026-12-02 (Fable, comparando No me sale con Te quedaste): Te quedaste cumplía casi toda la pasada de oficio y aun así falló. Lo que separa a las dos no estaba en la lista:
+
+| | No me sale (funcionó) | Te quedaste (falló) |
+|---|---|---|
+| Motor | conflicto en presente («quiero… y no me sale») | cronología de antes y ahora |
+| Lenguaje | frases que se dicen tal cual | resumen biográfico que exige trasfondo |
+| Estribillo | el sentimiento, con hipérbole | con decorado de la escena |
+| Detalle | un solo objeto cotidiano | varios, de circunstancia |
+
+- **El estribillo es un deseo o una contradicción de ahora, en primera persona.** Si la letra necesita una línea de tiempo, o se resume como «primero pasó X, luego Y», es una historia contada: se rehace. `[H · 1 par]`
+- Recurso que funcionó: **el giro dicho como autocorrección** («no, mejor que…»). `[A]`
+
+## Dos modos de letra, según el perfil de voz
+Los perfiles están en `guia-suno.md`.
+- **Letra dicha** (P2, voz expuesta en español: cumbia, bolero, urbano): estribillo sin decorado, como mucho un objeto cotidiano en toda la canción, habla de la calle. La voz se entiende entera: cada frase tiene que poder decirse.
+- **Letra de imagen** (P1, voz dentro de la mezcla: inglés atmosférico, rock japonés, K-pop): lo de *Principios* tal cual, con imágenes y subtexto.
+- **Dónde poner el esfuerzo:** en japonés y coreano el usuario no puede juzgar la letra; el pulido fino va al español y al inglés.
+
 ## Antes de escribir: el ancla
-Fijar en 5 líneas, antes del primer verso (técnica contra la letra genérica):
-- **dónde** (un lugar con nombre o un objeto),
+Fijar en pocas líneas, antes del primer verso (técnica contra la letra genérica):
 - **quién** le habla a quién,
-- **qué cambió** justo antes de la canción,
+- **qué siente** y **qué lo contradice** (la tensión en presente),
 - **qué no se dice** (el subtexto),
-- **un solo ángulo emocional**.
+- **un solo ángulo emocional**,
+- en P1, además, **dónde** (un lugar o un objeto) y **qué cambió** justo antes. En P2 son opcionales: tienden a fabricar trama.
 
 **Elegir la forma: ¿un momento o una historia?** Las letras del proyecto han salido todas con la misma plantilla: escena concreta, objeto que vuelve, giro en el puente, estribillo con una palabra cambiada y final circular. Funciona, pero repetida suena a fórmula, y Pink Now gustó por la música, no por la letra (2026-11-27). Alternar con:
 - **un solo momento** mirado desde varios ángulos (una habitación, una luz, un gesto), sin trama. Es lo mejor para el shoegaze, el dream pop y las baladas;
@@ -43,7 +62,7 @@ Valoración del usuario (2026-11-27): lo más flojo ya no es el sonido ni la té
 - **Las mejores semillas son verosímiles:** algo que se vive, se oye o se piensa. Un detalle real vale más que un escenario inventado. Lo que trae el usuario son ideas, no confesiones: **en el repo y en la web nunca se escriben como vivencias o sentimientos suyos** («idea del usuario», no «lo que él sintió»). La IA también puede proponer el tema por su cuenta.
 
 ## Principios
-1. **Mostrar, no contar.** La emoción entra por un gesto, un objeto o una sensación. Prueba: si un verso cabría en el resumen de la historia, es narración y hay que convertirlo en imagen.
+1. **Mostrar, no contar** (sobre todo en P1; en P2 manda *Mostrar y decir*). La emoción entra por un gesto, un objeto o una sensación. Prueba: si un verso cabría en el resumen de la historia, es narración y hay que convertirlo en imagen.
 2. **La metáfora se vive, no se nombra.** Elegir una imagen que contenga la idea y desarrollarla sin decir nunca la idea literal (ni explicar el título).
 3. **Que la letra pertenezca a la música.** Sacar las imágenes del mundo del género (en el bolero: el baile, la cintura, el compás, la noche, la boca). Mejor aún si la letra también puede leerse como si hablara de la propia canción o del baile.
 4. **Subtexto.** Dejar huecos que el oyente complete. Lo más importante a veces no se dice.
@@ -67,7 +86,7 @@ Valoración de No One's Fault (2026-11-27): partes de la letra sonaban demasiado
 - **Prueba:** ¿lo diría alguien en voz alta, en una conversación? Si suena a texto escrito, se simplifica.
 
 ## Técnicas de oficio profesional
-Fuentes: Pat Pattison (*Writing Better Lyrics*, vía Sound On Sound y Berklee) y Jeff Tweedy (*How to Write One Song*, vía Rolling Stone).
+Opcionales: herramientas para desatascar, no pasos obligatorios. Fuentes: Pat Pattison (*Writing Better Lyrics*, vía Sound On Sound y Berklee) y Jeff Tweedy (*How to Write One Song*, vía Rolling Stone).
 - **Escribir sobre un objeto con siete sentidos (*object writing*):** los cinco de siempre, más el cuerpo por dentro (pulso, estómago) y el movimiento y el equilibrio. Se hace un borrador así antes de la letra y se rescatan las imágenes.
 - **Prosodia:** la forma sostiene el sentido. ABAB y versos parejos suenan asentados; ABBA, un número impar de versos o un verso cortado suenan inquietos. Un duelo en cuartetas AABB iguales suena a informe.
 - **Rima lejana** (asonante o imperfecta) por defecto. La rima perfecta, solo donde se busca cierre.
@@ -84,7 +103,7 @@ Fuentes: Pat Pattison (*Writing Better Lyrics*, vía Sound On Sound y Berklee) y
 - **Arreglo:** el ancla concreta, cada sección escrita por separado y una pasada de pulido. El cliché se cambia por un hábito o una acción pequeña.
 
 ## Caja de recursos
-Usar al menos tres a propósito en cada letra y decir cuáles al presentar el borrador.
+Herramientas, no una cuota: se usan las que sirvan a la canción.
 - **De sentido:** paradoja y antítesis («me fui para quedarme»), hipérbole, personificación, sinestesia, la imagen que vuelve transformada al final.
 - **De voz:** apóstrofe (hablarle al «tú»), imperativo («no me sueltes»), pregunta retórica, cambio de pronombre o de tiempo verbal.
 - **De sonido:** anáfora, rima asonante sostenida, rima interna, aliteración, eco, encabalgamiento.
@@ -95,26 +114,15 @@ Usar al menos tres a propósito en cada letra y decir cuáles al presentar el bo
   - Balada de ending: detalles cotidianos que duelen, preguntas sin respuesta.
   - Cumbia peruana sentimental (Grupo 5, Hermanos Yaipén, según el usuario): despecho sufrido, nada pícaro ni de doble sentido. Al revés que la regla general, el estribillo dice el sentimiento en voz alta, con hipérbole (*me muero*, *te lloro*), y el detalle concreto queda para las estrofas. Sentimientos generales, no situaciones demasiado específicas. Pregunta y respuesta con el coro y con los metales. Esto es conocimiento general de la IA, sin verificar en letras reales (2026-11-29). **Confirmado al revés con Te quedaste (2026-12-01):** una historia contada con detalle (la luz cortada, el pan en la mesa) no ayudó a la canción, aunque la instrumental funcionó.
   - K-pop: el gancho engancha por repetición, pero de un sonido corto dentro de frases que cambian, no de la misma frase una y otra vez. Still One repitió *still one* 17 veces (y *one*, 35), y al usuario le cansó (2026-12-01). Fijar un tope: el gancho entero, como mucho dos veces por estribillo, y que el resto del estribillo diga algo nuevo.
-  - Festejo afroperuano: fiesta, humor, coqueteo y barrio, no duelo (Bailo por ti, un duelo bailado, no ayudó al género, según el usuario). Coplas cortas, coro que contesta cada verso del estribillo, gritos de ánimo y una fuga final de preguntas y respuestas. Sin doble sentido. Las fuentes son descripciones del género (ver `banco-referencias.md`), no letras leídas (2026-12-01). Género en pausa: v6-mini no lo saca.
+  - Festejo afroperuano (en pausa: v6-mini no saca el género): fiesta, humor, coqueteo y barrio, no duelo; coplas cortas y coro que contesta.
 
 ## Pasada de oficio (antes de mostrar un borrador)
-- [ ] Ningún verso explica la metáfora ni el título.
-- [ ] Ninguna lista o conteo empuja la trama. Si hay uno, cambiarlo por una imagen.
-- [ ] Cada estrofa tiene al menos una imagen concreta: algo que se ve, se toca o se oye.
-- [ ] El estribillo se puede cantar de memoria tras una escucha.
-- [ ] Hay al menos tres recursos de la caja, usados a propósito.
-- [ ] Sin clichés, o con el cliché dado la vuelta.
-- [ ] Cada imagen rara se entiende a la primera escucha: si un verso hay que explicarlo, se reescribe.
-- [ ] Leída en voz alta al tempo de la canción, nada se atropella.
-- [ ] Una sola semilla de tema, no dos mezcladas.
-- [ ] El tema es un sentimiento reconocible, no un juego de palabras ni una situación curiosa, y lo eligió el usuario.
-- [ ] El estribillo tiene al menos un verso de sentimiento directo y se entiende solo. Las estrofas no llevan una microescena por verso. Nada críptico.
-- [ ] Antes de escribir, quedó fijado el ancla (dónde, quién, qué cambió, qué no se dice, un ángulo).
-- [ ] La forma no repite la plantilla de siempre sin motivo: ¿un momento o una historia?
-- [ ] Cada estrofa usa al menos dos sentidos además de la vista.
-- [ ] Ninguna palabra de la lista de IA, ni un sinónimo cercano.
-- [ ] Verbos de acción. La estrofa y el estribillo tienen temperatura distinta.
-- [ ] Las sílabas tónicas caen en los tiempos fuertes y las notas largas van en vocales abiertas. En japonés, contar las moras por frase.
-- [ ] Shoegaze: si solo se entendieran tres palabras, ¿sostendrían la canción?
-- [ ] Cada verso se podría decir en una conversación: nada de lenguaje literario.
-- [ ] Al presentar: una línea por sección con qué dice y qué recurso usa.
+Reducida de 20 a 8 puntos el 2026-12-02: la lista larga no distinguía una letra buena de una mala (Te quedaste la pasaba casi entera).
+- [ ] **Tensión en presente:** el estribillo es un deseo o una contradicción de ahora. Nada de «primero pasó X, luego Y».
+- [ ] **El tema es un sentimiento reconocible** (no un juego de palabras ni una situación curiosa), con una sola semilla, y lo eligió el usuario.
+- [ ] **El estribillo se entiende solo,** con al menos un verso de sentimiento directo, y se canta de memoria tras una escucha.
+- [ ] **El modo según el perfil:** en P2, letra dicha (sin decorado, un objeto como mucho); en P1, imágenes con subtexto, como mucho uno o dos detalles por estrofa.
+- [ ] **Nada se explica:** ni la metáfora, ni el título, ni una imagen rara que no se entienda a la primera.
+- [ ] **Cada verso se podría decir en una conversación;** sin palabras de la lista de IA ni sus sinónimos, y sin clichés sin darles la vuelta.
+- [ ] **Para la boca:** leída al tempo, nada se atropella; las tónicas caen en los tiempos fuertes y las notas largas van en vocales abiertas (en japonés, contar moras).
+- [ ] **Al presentar:** una línea por sección en español con qué dice (el usuario no habla japonés ni coreano).

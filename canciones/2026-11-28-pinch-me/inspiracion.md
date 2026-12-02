@@ -6,6 +6,7 @@
 - **Género:** emo punk
 - **Fecha:** 2026-11-28
 - **Recomendada:** 2 · v1a
+- **Artista:** ceiling-view
 
 ## Referencias
 | Canción · artista (año; créditos) | Fuente | Qué se pudo recuperar | Papel y qué tomamos |

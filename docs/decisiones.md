@@ -5,9 +5,9 @@ Registro vivo. Lo más reciente, arriba.
 ## Pendientes (próximos pasos)
 
 1. **Revisar con el análisis de Suno las lecciones de «salió en mayor aunque se pidió menor»** (ノイズ, 乗り遅れろ, へたくそ, Llegaste tarde v1a, Pinch Me): salen de la tonalidad de `analizar_audio.py`, que en Always Good no coincidió con la de Suno. Es gratis y sin créditos. Si Suno dice otra cosa, corregir la lección.
-2. **Generar Como que no y Tu mamá ya me quiere en Suno** (urbano en español, las dos con voz con autotune; sustituyen a Que se entere y Ridículo) y valorarlas. Lo que se prueba es si el autotune quita el sonido a IA de la voz. Listas en sus `notas.md`.
-3. **Generar Not Your Type en Suno** (K-pop en coreano sobre *TT*, en mayor y alegre; sustituye a Still One) y valorarla: ¿se parece más a la referencia? Lista en su `notas.md`. Con ella y Same Pose, el K-pop queda cubierto; una tercera propuesta, solo si Not Your Type no funciona.
-4. **Generar Se me nota en Suno** (cumbia romántica: la instrumental de Te quedaste, voz de tenor descrita solo por timbre, letra de sentimiento general con hipérbole) y valorarla. Lista en su `notas.md`.
+2. **Experimentos de la voz en español** (`guia-suno.md`, sección 7), en orden y de uno en uno, con permiso y escucha a ciegas: Se me nota → Como que no → Se me nota con `negative_style` → Tu mamá ya me quiere → Not Your Type → la tercera de Se me nota según los resultados. Como mucho 3 generaciones de Se me nota.
+3. **Aprobar el artista piloto, Ceiling View** (`artistas/ceiling-view.md`, nace de Pinch Me): nombre, sonido fijo y temas. Después, su segunda canción con uno de los temas en cola (unos 10–20 créditos).
+4. **Fable (le quedan unos 3 USD):** guardarlo para analizar los resultados de los experimentos y del piloto, cuando haya datos nuevos.
 5. **Escuchar la letra sincronizada de 空を砕いて:** el puente no se alineó (sus dos líneas caen pegadas al segundo estribillo). Si molesta, borrar su `v1a.mp3.lyrics.json`.
 6. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
 7. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
@@ -17,6 +17,18 @@ Registro vivo. Lo más reciente, arriba.
 11. **Pasar el detector de Impeccable por la web:** no está instalado en este equipo y los cambios para el coreano no pasaron por él.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-12-02 · Revisión del flujo con Fable y capa de artistas
+
+- **Fable** (Claude Fable 5.2, lanzado como subagente con un encargo acotado, sin editar) analizó la guía de Suno, el inicio de este archivo y la guía de letra. Claude implementó su plan con los ajustes del usuario.
+- **`guia-suno.md` reorganizada:** reglas comunes → dos perfiles de voz (P1, voz dentro de la mezcla; P2, voz expuesta en español) → fichas por familia de géneros (cuatro probadas, dos en prueba, el festejo en pausa y los sueltos). Cada regla lleva su nivel (regla, hipótesis o anécdota) y su número de casos. Las lecciones leídas en el estilo que reescribía Variety van marcadas. La historia y las canciones borradas pasan a `historial-generaciones.md`.
+- **La idea del usuario de dividir por géneros, con un eje que faltaba:** la voz. La receta anterior pedía «voz dentro de la mezcla» a todos y la cumbia necesita lo contrario: ese choque era el entorpecimiento que preocupaba.
+- **Contradicciones resueltas:** los créditos se leen en `account-usage` (100 al mes en la cuenta); el estándar por el MCP es sin `controls`; ya no hay idioma por defecto; *bright* se evita en la mezcla y la voz, no en un instrumento líder.
+- **Experimentos de la voz en español:** una variable por generación, de una en una, con escucha a ciegas. **Como mucho 3 generaciones de la misma canción** (decisión del usuario; Fable proponía hasta 5).
+- **«Si tienes Pro» se queda** (Fable proponía quitarla): el usuario considera pasarse a Pro, porque con el MCP el flujo queda automatizado de punta a punta. Pasa a ser la *Ruta Pro* de la guía, separando lo comprobado de lo que sale de la comunidad.
+- **El análisis de Suno no se guarda en archivos:** solo cuatro líneas en `notas.md` ante dudas de género o compás, o en los experimentos (gasta mucho contexto).
+- **`oficio-letra.md`:** la prueba de *tensión en presente* va primero (lo que separó a No me sale de Te quedaste), con dos modos de letra según el perfil (dicha en P2, de imagen en P1). La pasada de oficio baja de 20 a 8 puntos, y las técnicas y la caja de recursos pasan a ser opcionales.
+- **Artistas (idea del usuario):** una capa sobre las fichas. Un artista ficticio fija un sonido que funcionó y define qué varía, para sacar varias canciones con la misma identidad sin caer en la copia (la lección de Dime con quién). Un archivo por artista en `artistas/` y `- **Artista:**` en el `inspiracion.md`; las carpetas no se mueven. **Piloto propuesto: Ceiling View**, desde Pinch Me. Se descartó el nombre *Almost Here*, que es el disco debut de una banda emo real. Pink Now como solista queda para después. La web los agrupará cuando un artista tenga 2 canciones.
 
 ## 2026-12-01 · A ver si aguantas, descartada; el festejo se deja; cómo se evalúan las tomas
 
