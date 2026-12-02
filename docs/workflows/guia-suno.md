@@ -65,7 +65,8 @@ J-rock, anime rock, trance rock, indie rock, anime ballad. 空を砕いて, ノ�
 Mentira, No me sale (recomendada 3), Llegaste tarde, Dime con quién, Te quedaste. Se me nota, pendiente.
 - **Plantilla:** el estilo de `canciones/2026-11-29-no-me-sale/suno.md`; la instrumental de Te quedaste para la versión con metales.
 - **La melodía la llevan el teclado y los metales,** no la guitarra eléctrica. `[R · 1 fallo, 3 aciertos]`
-- Voz de tenor en registro medio; los coros salen bien o mal según la toma: se elige de oído. `[H]`
+- **La voz con emoción es parte del género** (solo en la cumbia, según el usuario): las dos cumbias que gustaron piden `heartfelt male vocals in mid register` con `warm natural mix`; la voz de tenor nasal, seca y al frente (Te quedaste, Se me nota v1) sonó a IA. Se prueba en Se me nota v2. `[H · n=2 a favor, 2 en contra]`
+- Los coros salen bien o mal según la toma: se elige de oído. `[H]`
 - Letra: sentimiento general con hipérbole en el estribillo (`oficio-letra.md`). `[H · 1 a favor, 1 en contra]`
 
 ### Bolero · P2 · probada
@@ -74,17 +75,20 @@ Vuelta entera, Nunca la mano, Casualidad, Que no pase nada.
 - Lento y con pocos instrumentos respeta el tempo; con muchos ingredientes, Casualidad aceleró de 80 a 112. `[H · n=2]`
 - Gustó la voz suave y sedosa; la ronca no encajó. `[A]`
 
-### K-pop · P1 · en prueba
-Same Pose (catálogo), Still One (archivo). Not Your Type, pendiente.
+### K-pop · P1 · probada
+Same Pose y Not Your Type (catálogo), Still One (archivo).
+- **Plantillas:** `canciones/2026-11-29-same-pose/suno.md` (oscura, Baltimore club) y `canciones/2026-12-01-not-your-type/suno.md` (alegre, en mayor). Not Your Type se acercó más a *TT* al cambiar la instrumental, aunque todavía le falta algo. `[A]`
 - Lo-fi, voz aireada dentro de la mezcla y coros en unísono funcionaron (Same Pose). `[A]`
 - Si la referencia es alegre, `major key` explícito (Still One salió en menor y oscura). `[A]`
 - Gancho corto, como mucho dos veces por estribillo (`oficio-letra.md`). `[A]`
 - Si el estilo trae *clipped* o *staccato*, contar con efectos de voz (repeticiones, boca). `[A · (Variety)]`
 
-### Urbano en español · P2 · en prueba
-Que se entere y Ridículo (borradas: la voz sonó a IA). Como que no y Tu mamá ya me quiere, pendientes.
-- Pedir la base del género (dembow, 808), no *dance-pop*. `[H · n=1]`
-- Voz con autotune, que es parte del género. `[H · 0 casos]`
+### Urbano en español · P2 · probada
+Como que no (catálogo, muy buen resultado). Que se entere y Ridículo (borradas: la voz sonó a IA). Tu mamá ya me quiere, en la v2.
+- **Plantilla:** `canciones/2026-12-01-como-que-no/suno.md`.
+- **Voz con autotune,** que es parte del género: con ella, la voz dejó de sonar a IA en las dos canciones (Como que no y Tu mamá v1). `[H · n=2, 2 en contra sin autotune]`
+- Pedir la base del género (dembow, 808), no *dance-pop*. `[H · n=2]`
+- Contar escenas es parte del urbano: la regla de «letra dicha, un objeto como mucho» de la cumbia no se aplica aquí. Pero un nombre repetido de más suena mal (*tu mamá*, 6 veces en Tu mamá v1). `[A]`
 
 ### En pausa: festejo
 Bailo por ti (v1 y v3) y A ver si aguantas: el 6/8 llegó a salir, pero nunca sonó a afroperuano (sonó a chacarera, a balada o demasiado rápido). Se deja como **límite de v6-mini**; se retoma solo con otro modelo.

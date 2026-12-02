@@ -22,13 +22,13 @@ Solo las que el plan gratis deja tocar (ver `guia-suno.md`).
 ```
 [Intro]
 Na-na-na (na-na-na)
-Tu mamá ya me quiere, eh
+Todos ya me quieren, eh
 
 [Verse 1]
-Tu mamá me sirve doble,
-tu papá me da la mano,
+Tu papá me da la mano,
+me sirven doble en la mesa,
 tu hermanito ya pregunta
-que cuándo seré su cuñado.
+si me quedo pa' la cena.
 
 [Pre-Chorus]
 Y tú ahí, haciéndote la seria,
@@ -36,7 +36,7 @@ mirando pa' otro lado...
 
 [Chorus]
 Tu mamá ya me quiere, (¡ya me quiere!)
-tu papá ya me quiere, (¡ya me quiere!)
+tu familia ya me espera, (¡ya me espera!)
 y tu abuela me prende una vela,
 y tú, ¿cuándo me vas a querer?
 Na-na-na, ¿y tú cuándo? (na-na-na)
@@ -45,8 +45,8 @@ que yo ya me muero por ti.
 [Verse 2]
 Le arreglé la lavadora,
 le cargué las bolsas del mercado,
-y tu mamá, en la cocina,
-te dijo: «ese es pa' casarlo».
+y en la cocina, bajito,
+te dijeron: «ese es pa' casarlo».
 
 [Pre-Chorus]
 Y tú ahí, haciéndote la seria,
@@ -54,7 +54,7 @@ pero te ríes de lado...
 
 [Chorus]
 Tu mamá ya me quiere, (¡ya me quiere!)
-tu papá ya me quiere, (¡ya me quiere!)
+tu familia ya me espera, (¡ya me espera!)
 y tu abuela me prende una vela,
 y tú, ¿cuándo me vas a querer?
 Na-na-na, ¿y tú cuándo? (na-na-na)
@@ -62,13 +62,13 @@ que yo ya me muero por ti.
 
 [Bridge]
 Y si un día me dices que sí, (¡que sí!)
-que no sea por tu mamá,
+que no sea por quedar bien,
 que sea porque te ríes
 cuando me ves llegar.
 
 [Chorus]
-Tu mamá ya me quiere, (¡ya me quiere!)
-tu papá ya me quiere, (¡ya me quiere!)
+Ya me quiere tu casa entera, (¡entera!)
+ya me quiere hasta tu calle, (¡tu calle!)
 y tu abuela me prende una vela,
 y tú también, ya no lo escondas.
 Na-na-na, ya no lo escondas (na-na-na)

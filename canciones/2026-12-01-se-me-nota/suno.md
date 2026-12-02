@@ -9,7 +9,7 @@ Se me nota
 
 ## Estilo
 ```
-romantic Peruvian cumbia, minor key, 104 BPM, bright melodic keyboard lead, trumpet and trombone riffs answering the voice, timbales, congas, güiro, round electric bass, male tenor vocals, slightly nasal, light vibrato, dry upfront voice, Spanish lyrics, live band
+romantic Peruvian cumbia, minor key, 104 BPM, bright melodic keyboard lead, trumpet and trombone riffs answering the voice, timbales, congas, güiro, round electric bass, solo lead vocal, heartfelt male vocals in mid register, Spanish lyrics, live band, warm natural mix
 ```
 
 ## Opciones avanzadas

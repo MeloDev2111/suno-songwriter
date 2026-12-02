@@ -5,8 +5,8 @@ Registro vivo. Lo más reciente, arriba.
 ## Pendientes (próximos pasos)
 
 1. **Revisar con el análisis de Suno las lecciones de «salió en mayor aunque se pidió menor»** (ノイズ, 乗り遅れろ, へたくそ, Llegaste tarde v1a, Pinch Me): salen de la tonalidad de `analizar_audio.py`, que en Always Good no coincidió con la de Suno. Es gratis y sin créditos. Si Suno dice otra cosa, corregir la lección.
-2. **Escuchar y valorar Se me nota, Como que no, Tu mamá ya me quiere y Not Your Type** (generadas por el MCP el 2026-12-02; enlaces e ids en sus `notas.md`). Bajar desde la web solo las favoritas, sin renombrar. Las comparaciones de varias versiones quedan en pausa (`guia-suno.md`, sección 7).
-3. **Segunda canción de Borrowed Face** (`artistas/borrowed-face.md`, nace de Pinch Me; nombre aprobado): el usuario elige el tema entre tres.
+2. **Escuchar y valorar Se me nota v2, Tu mamá ya me quiere v2 y Move On** (Borrowed Face), generadas por el MCP el 2026-12-02; ids en sus `notas.md`. Se me nota v2 prueba si la voz *heartfelt* con mezcla cálida quita el sonido a IA en la cumbia.
+3. **Guardar Como que no y Not Your Type** (las dos se quedan): el usuario sube las descargas en la próxima sesión. Not Your Type, favorita v1a. Luego, análisis, letra sincronizada y web. Valorar si Como que no va como recomendada 4.
 4. **Fable (le quedan unos 3 USD):** guardarlo para analizar los resultados de los experimentos y del piloto, cuando haya datos nuevos.
 5. **Escuchar la letra sincronizada de 空を砕いて:** el puente no se alineó (sus dos líneas caen pegadas al segundo estribillo). Si molesta, borrar su `v1a.mp3.lyrics.json`.
 6. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
@@ -29,7 +29,11 @@ Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
 - **El análisis de Suno no se guarda en archivos:** solo cuatro líneas en `notas.md` ante dudas de género o compás, o en los experimentos (gasta mucho contexto).
 - **`oficio-letra.md`:** la prueba de *tensión en presente* va primero (lo que separó a No me sale de Te quedaste), con dos modos de letra según el perfil (dicha en P2, de imagen en P1). La pasada de oficio baja de 20 a 8 puntos, y las técnicas y la caja de recursos pasan a ser opcionales.
 - **Artistas (idea del usuario):** una capa sobre las fichas. Un artista ficticio fija un sonido que funcionó y define qué varía, para sacar varias canciones con la misma identidad sin caer en la copia (la lección de Dime con quién). Un archivo por artista en `artistas/` y `- **Artista:**` en el `inspiracion.md`; las carpetas no se mueven. **Piloto: Borrowed Face**, desde Pinch Me. El usuario lo eligió frente a *Ceiling View*. Se descartó *Almost Here*, que es el disco debut de una banda emo real.
-- **Las cuatro pendientes, generadas tal cual por el MCP** (con un ajuste en Not Your Type: la voz *sweet clear* pasa a *clear airy*), en vez de los experimentos de varias versiones, para no gastar créditos. Créditos: de 90 a 50. La cuenta gratis admite como mucho 2 generaciones a la vez. Pink Now como solista queda para después. La web los agrupará cuando un artista tenga 2 canciones.
+- **Las cuatro pendientes, generadas tal cual por el MCP** (con un ajuste en Not Your Type: la voz *sweet clear* pasa a *clear airy*), en vez de los experimentos de varias versiones, para no gastar créditos. Créditos: de 90 a 50. La cuenta gratis admite como mucho 2 generaciones a la vez.
+- **Valoraciones de esas cuatro:** Como que no, muy buen resultado y se queda (el autotune funcionó). Not Your Type, aceptable y se queda (favorita v1a), más cerca de *TT*. Se me nota: mejoraron la instrumental y la letra, pero la voz siguió sonando a IA, así que se descarta y se hace una v2 con la voz de Mentira y No me sale. Tu mamá ya me quiere: mejoraron la voz y la instrumental, pero la letra abusaba de «tu mamá», así que se descarta y se hace una v2 con la letra reescrita.
+- **La emoción en la voz es parte del género en la cumbia** (y solo en la cumbia, según el usuario). Se prueba en Se me nota v2.
+- **Move On,** segunda canción de Borrowed Face: rabia contra tu propia ciudad. El usuario eligió el tema entre tres y retiró el de «alivio culpable». Se generaron Se me nota v2, Move On y Tu mamá v2: quedan 20 créditos.
+- **Ideas para otra sesión:** una K-pop nueva con Same Pose y Not Your Type como referencias propias (quizá un grupo de chicas como artista) y la envidia del mejor amigo para Borrowed Face (`docs/ideas.md`). Pink Now como solista queda para después. La web los agrupará cuando un artista tenga 2 canciones.
 
 ## 2026-12-01 · A ver si aguantas, descartada; el festejo se deja; cómo se evalúan las tomas
 

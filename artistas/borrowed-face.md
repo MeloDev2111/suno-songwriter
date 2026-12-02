@@ -35,3 +35,4 @@ restless bittersweet emo punk, psychedelic edge, 130 BPM, twinkly clean guitars 
 | Canción | Nivel | Qué se varió | Lección |
 |---|---|---|---|
 | Pinch Me | recomendada 2 | — (origen) | salió a 152 BPM y en mayor pidiendo 140 y menor; gustó igual |
+| Move On | por valorar | ánimo *defiant* (rabia contra tu propia ciudad) | — |

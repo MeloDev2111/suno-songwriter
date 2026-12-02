@@ -10,25 +10,25 @@ Las indicaciones entre corchetes no se cantan; lo que va entre paréntesis lo ca
 
 **Original**
 Na-na-na (na-na-na)
-Tu mamá ya me quiere, eh
+Todos ya me quieren, eh
 
 **English**
 Na-na-na (na-na-na)
-Your mom already loves me, eh
+Everybody loves me already, eh
 
 ## [Verse 1]
 
 **Original**
-Tu mamá me sirve doble,
-tu papá me da la mano,
+Tu papá me da la mano,
+me sirven doble en la mesa,
 tu hermanito ya pregunta
-que cuándo seré su cuñado.
+si me quedo pa' la cena.
 
 **English**
-Your mom gives me seconds,
-your dad shakes my hand,
+Your dad shakes my hand,
+they give me seconds at the table,
 your little brother's already asking
-when I'll be his brother-in-law.
+if I'm staying for dinner.
 
 ## [Pre-Chorus]
 
@@ -44,7 +44,7 @@ looking the other way...
 
 **Original**
 Tu mamá ya me quiere, (¡ya me quiere!)
-tu papá ya me quiere, (¡ya me quiere!)
+tu familia ya me espera, (¡ya me espera!)
 y tu abuela me prende una vela,
 y tú, ¿cuándo me vas a querer?
 Na-na-na, ¿y tú cuándo? (na-na-na)
@@ -52,7 +52,7 @@ que yo ya me muero por ti.
 
 **English**
 Your mom already loves me, (she loves me!)
-your dad already loves me, (he loves me!)
+your family's already waiting for me, (they're waiting!)
 and your grandma lights a candle for me,
 and you, when are you gonna love me?
 Na-na-na, and you, when? (na-na-na)
@@ -63,14 +63,14 @@ Na-na-na, and you, when? (na-na-na)
 **Original**
 Le arreglé la lavadora,
 le cargué las bolsas del mercado,
-y tu mamá, en la cocina,
-te dijo: «ese es pa' casarlo».
+y en la cocina, bajito,
+te dijeron: «ese es pa' casarlo».
 
 **English**
 I fixed her washing machine,
 I carried her grocery bags,
-and your mom, in the kitchen,
-told you: "that one's a keeper."
+and in the kitchen, under their breath,
+they told you: "that one's a keeper."
 
 ## [Pre-Chorus] (second)
 
@@ -86,29 +86,29 @@ but smiling out of the corner of your mouth...
 
 **Original**
 Y si un día me dices que sí, (¡que sí!)
-que no sea por tu mamá,
+que no sea por quedar bien,
 que sea porque te ríes
 cuando me ves llegar.
 
 **English**
 And if one day you tell me yes, (yes!)
-don't let it be because of your mom,
+don't let it be just to please them,
 let it be because you smile
 when you see me coming.
 
 ## [Chorus] (final)
 
 **Original**
-Tu mamá ya me quiere, (¡ya me quiere!)
-tu papá ya me quiere, (¡ya me quiere!)
+Ya me quiere tu casa entera, (¡entera!)
+ya me quiere hasta tu calle, (¡tu calle!)
 y tu abuela me prende una vela,
 y tú también, ya no lo escondas.
 Na-na-na, ya no lo escondas (na-na-na)
 que te mueres por mí.
 
 **English**
-Your mom already loves me, (she loves me!)
-your dad already loves me, (he loves me!)
+Your whole house loves me already, (the whole house!)
+even your street loves me already, (your street!)
 and your grandma lights a candle for me,
 and you do too, stop hiding it.
 Na-na-na, stop hiding it (na-na-na)

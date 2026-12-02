@@ -4,7 +4,9 @@ Registro de lo que pasó en Suno. Los audios descargados van en `audio/`.
 
 | Fecha | Archivo en audio/ | Modelo de Suno | Cambios respecto a suno.md | ¿Qué tal? |
 |---|---|---|---|---|
-| 2026-12-02 | (por bajar) | v6-mini (gratis) | voz: *sweet clear* → *clear airy* (la voz por timbre, no por cualidad), por el MCP, sin `controls`; Female, 170 s | |
+| 2026-12-02 | (por bajar) | v6-mini (gratis) | voz: *sweet clear* → *clear airy* (la voz por timbre, no por cualidad), por el MCP, sin `controls`; Female, 170 s | aceptable y se queda: el cambio de instrumental la acerca a *TT*, aunque todavía le falta algo; la letra, aceptable y mejorable. Gustó más la A |
+
+**Favorita: v1a**
 
 **Tomas** (por el MCP; el estilo de los metadatos es igual al prompt en las dos):
 - v1a: `df932f4b-c890-4666-86e2-e4af1a842a39`

@@ -4,11 +4,17 @@ Registro de lo que pasó en Suno. Los audios descargados van en `audio/`.
 
 | Fecha | Archivo en audio/ | Modelo de Suno | Cambios respecto a suno.md | ¿Qué tal? |
 |---|---|---|---|---|
-| 2026-12-02 | (por bajar) | v6-mini (gratis) | — (por el MCP, sin `controls`; Male, 180 s) | |
+| 2026-12-02 | (no guardadas) | v6-mini (gratis) | — (por el MCP, sin `controls`; Male, 180 s) | la instrumental y la letra mejoraron mucho, pero la voz sigue sonando a IA en las dos tomas: se descarta y se prepara la v2, con otra voz |
 
-**Tomas** (por el MCP; el estilo de los metadatos es igual al prompt en las dos):
-- v1a: `e32ffb4b-35ac-4f82-afef-81aa886fd1d6` · 179.56 s
-- v1b: `c3bb6628-219c-4beb-8216-9dcb31c89a80` · 179.48 s
+| 2026-12-02 | (por bajar) | v6-mini (gratis) | **v2:** la voz de las cumbias que funcionaron (Mentira, No me sale): `solo lead vocal, heartfelt male vocals in mid register` y `warm natural mix`, en vez de `male tenor vocals, slightly nasal, light vibrato, dry upfront voice`. Letra e instrumental, iguales | |
+
+**Tomas v1** (descartadas): `e32ffb4b-35ac-4f82-afef-81aa886fd1d6`, `c3bb6628-219c-4beb-8216-9dcb31c89a80`.
+
+**Tomas v2** (por el MCP; el estilo de los metadatos es igual al prompt):
+- v2a: `42457657-f927-498e-b800-65b3de577009` · 179.48 s
+- v2b: `ce3c8870-4fe5-4858-92bc-d52fc55bb976` · 179.56 s
+
+**Hipótesis de la v2:** la voz sonaba a IA por estar expuesta (*dry upfront*) y descrita como la de Te quedaste, que ya había fallado, no por la falta de emoción. En la cumbia, la emoción en la voz es parte del género. El usuario lo ve así solo para la cumbia.
 
 ## Qué escuchar en la primera generación
 - **La instrumental:** debería sonar como la de Te quedaste (teclado y metales). Si cambia, comparar.

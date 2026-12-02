@@ -72,3 +72,13 @@ Descartados al elegir *A ver si aguantas* (el reto de baile). Los dos alegres, c
 - **Todavía:** la señora que les gana a los jóvenes en la pista. La alegría de no haber perdido el paso con los años.
 - **La jarana del vecino:** los vecinos que vienen a quejarse del ruido y acaban bailando. Humor de barrio.
 - **Estado:** sin usar.
+
+## Una K-pop nueva a partir de las dos que funcionaron (2026-12-02, propuesta del usuario)
+
+Con Same Pose (oscura, Baltimore club) y Not Your Type (alegre, en mayor) como referencias propias, más lo que se mejoró en las dos. Podría ser la semilla de un grupo de chicas como artista (`artistas/`), si una tercera canción sale bien.
+- **Estado:** para una próxima sesión.
+
+## Borrowed Face: temas en cola
+
+- **Envidia del mejor amigo:** alegrarte en público por su éxito y odiarlo un poco en privado (propuesta de la IA, no elegida para Move On).
+- **Estado:** sin usar.

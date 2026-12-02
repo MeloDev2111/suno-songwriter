@@ -4,7 +4,7 @@ Registro de lo que pasó en Suno. Los audios descargados van en `audio/`.
 
 | Fecha | Archivo en audio/ | Modelo de Suno | Cambios respecto a suno.md | ¿Qué tal? |
 |---|---|---|---|---|
-| 2026-12-02 | (por bajar) | v6-mini (gratis) | — (por el MCP, sin `controls`; Male, 180 s) | |
+| 2026-12-02 | (por bajar; el usuario las sube en la próxima sesión) | v6-mini (gratis) | — (por el MCP, sin `controls`; Male, 180 s) | muy buen resultado, mucho mejor que Que se entere: se queda, quizá como recomendada 4. Todavía hay detalles que mejorar |
 
 **Tomas** (por el MCP; el estilo de los metadatos es igual al prompt en las dos):
 - v1a: `a1bebc34-0f7c-49b7-af5e-ee018a7056bc` · 179.48 s
