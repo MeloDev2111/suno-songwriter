@@ -78,6 +78,11 @@ Descartados al elegir *A ver si aguantas* (el reto de baile). Los dos alegres, c
 Con Same Pose (oscura, Baltimore club) y Not Your Type (alegre, en mayor) como referencias propias, más lo que se mejoró en las dos. Podría ser la semilla de un grupo de chicas como artista (`artistas/`), si una tercera canción sale bien.
 - **Estado:** para una próxima sesión.
 
+## Cumbia nueva: «No soy celoso» (2026-12-02, propuesta de la IA)
+
+Sustituye a Se me nota (borrada). **Tema:** admitir los celos sin admitirlos: «no soy celoso… pero me muero si te vas con ese que te mira tanto». Es una contradicción en presente, con hipérbole en el estribillo, y los celos son un tema de la cumbia sentimental. **Receta:** la instrumental y la voz de No me sale (`warm trumpets and saxophones … soft keyboard`, `solo lead vocal, heartfelt male vocals in mid register`, `warm natural mix`), cambiando algo audible (tempo o ánimo) para que no sea una copia.
+- **Estado:** para la próxima sesión (créditos agotados el 2026-12-02).
+
 ## Borrowed Face: temas en cola
 
 - **Envidia del mejor amigo:** alegrarte en público por su éxito y odiarlo un poco en privado (propuesta de la IA, no elegida para Move On).

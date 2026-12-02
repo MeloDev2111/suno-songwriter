@@ -65,7 +65,8 @@ J-rock, anime rock, trance rock, indie rock, anime ballad. 空を砕いて, ノ�
 Mentira, No me sale (recomendada 3), Llegaste tarde, Dime con quién, Te quedaste. Se me nota, pendiente.
 - **Plantilla:** el estilo de `canciones/2026-11-29-no-me-sale/suno.md`; la instrumental de Te quedaste para la versión con metales.
 - **La melodía la llevan el teclado y los metales,** no la guitarra eléctrica. `[R · 1 fallo, 3 aciertos]`
-- **La voz con emoción es parte del género** (solo en la cumbia, según el usuario): las dos cumbias que gustaron piden `heartfelt male vocals in mid register` con `warm natural mix`; la voz de tenor nasal, seca y al frente (Te quedaste, Se me nota v1) sonó a IA. Se prueba en Se me nota v2. `[H · n=2 a favor, 2 en contra]`
+- **La voz con emoción es parte del género** (solo en la cumbia, según el usuario): `solo lead vocal, heartfelt male vocals in mid register` con `warm natural mix`. Confirmado en Se me nota v2: la voz mejoró mucho frente al tenor nasal, seco y al frente (Te quedaste, Se me nota v1), que sonó a IA. `[R · n=3 a favor, 2 en contra]`
+- **Los metales cambian entre generaciones con el mismo prompt:** en Se me nota v2, las trompetas sonaron sintéticas, y en la v1, no. La plantilla más segura es la instrumental de No me sale (`warm trumpets and saxophones … soft keyboard`). `[A]`
 - Los coros salen bien o mal según la toma: se elige de oído. `[H]`
 - Letra: sentimiento general con hipérbole en el estribillo (`oficio-letra.md`). `[H · 1 a favor, 1 en contra]`
 
@@ -84,9 +85,10 @@ Same Pose y Not Your Type (catálogo), Still One (archivo).
 - Si el estilo trae *clipped* o *staccato*, contar con efectos de voz (repeticiones, boca). `[A · (Variety)]`
 
 ### Urbano en español · P2 · probada
-Como que no (catálogo, muy buen resultado). Que se entere y Ridículo (borradas: la voz sonó a IA). Tu mamá ya me quiere, en la v2.
-- **Plantilla:** `canciones/2026-12-01-como-que-no/suno.md`.
-- **Voz con autotune,** que es parte del género: con ella, la voz dejó de sonar a IA en las dos canciones (Como que no y Tu mamá v1). `[H · n=2, 2 en contra sin autotune]`
+Como que no (catálogo, muy buen resultado). Que se entere y Ridículo (borradas: la voz sonó a IA). Tu mamá ya me quiere (borrada: falló el tema de la letra, no el sonido). Repítela, por valorar.
+- **Plantillas:** `canciones/2026-12-01-como-que-no/suno.md` (sesión, dembow electrónico) y `canciones/2026-12-02-repitela/suno.md` (reguetón romántico de los 2010, el estilo de Tu mamá ya me quiere).
+- **Voz con autotune,** que es parte del género: con ella, la voz dejó de sonar a IA en las tres generaciones que la llevaban (Como que no y las dos de Tu mamá). `[R · n=3, 2 en contra sin autotune]`
+- **Si el sonido gustó y la letra no, se cambia el tema, no solo las palabras** (Tu mamá v2 redujo la palabra repetida y siguió sin convencer). `[A]`
 - Pedir la base del género (dembow, 808), no *dance-pop*. `[H · n=2]`
 - Contar escenas es parte del urbano: la regla de «letra dicha, un objeto como mucho» de la cumbia no se aplica aquí. Pero un nombre repetido de más suena mal (*tu mamá*, 6 veces en Tu mamá v1). `[A]`
 

@@ -9,8 +9,8 @@ Nota para retomar el trabajo en otra sesión. **Se reemplaza en cada traspaso; n
 
 ## Siguiente paso
 1. **El usuario sube las descargas de Como que no y Not Your Type** (las dos se quedan; Not Your Type, favorita v1a). Guardarlas en `audio/` (emparejar A y B por duración), analizarlas, sincronizar la letra y regenerar la web.
-2. **Valorar Se me nota v2, Tu mamá ya me quiere v2 y Move On** (Borrowed Face); ids en sus `notas.md`. Quedan 20 créditos.
-3. Ideas en cola: una K-pop nueva a partir de Same Pose y Not Your Type, y la envidia del mejor amigo para Borrowed Face (`docs/ideas.md`).
+2. **Valorar Move On v2 (Borrowed Face) y Repítela;** ids en sus `notas.md`. Las dos tomas de Move On v2 duran lo mismo: preguntar cuál es cuál al guardarlas. **Créditos de Suno: 0** hasta que se renueven (consultar `account-usage`).
+3. Ideas en cola (`docs/ideas.md`): la cumbia «No soy celoso», una K-pop nueva a partir de Same Pose y Not Your Type, y la envidia del mejor amigo para Borrowed Face.
 4. Con resultados nuevos, una consulta corta a Fable para analizarlos (le quedan unos 3 USD). Pasarle solo un resumen de los resultados, no el repo.
 
 Los demás pendientes, en `decisiones.md`.

@@ -13,15 +13,16 @@ Una banda de emo punk con un borde psicodélico que canta lo que pasa por dentro
 Cuarteto: voz principal (masculina, tensa, dentro de la mezcla), guitarra (arpegios limpios que se vuelven fuzz), bajo melódico y batería en vivo. Los coros gritados del gancho los hacen los cuatro.
 
 ## Sonido fijo
-El estilo de Pinch Me con dos ajustes: sin `minor key` (salió en mayor y gustó) y 130 BPM para que quede cerca de 140 (v6-mini aceleró a 152).
+El estilo de Pinch Me con tres ajustes: sin `minor key` (salió en mayor y gustó), 130 BPM para que quede cerca de 140 (v6-mini aceleró a 152) y voces que responden en vez de `gang shouts` (en Move On v1, los gritos la llevaron al emo metal).
 ```
-restless bittersweet emo punk, psychedelic edge, 130 BPM, twinkly clean guitars into fuzz on the chorus, phaser and tape delay, driving live drums, melodic bass, strained male vocals sitting in the mix, gang shouts on the hook, small-room tape-saturated recording
+restless bittersweet emo punk, psychedelic edge, 130 BPM, twinkly clean guitars into fuzz on the chorus, phaser and tape delay, driving live drums, melodic bass, strained male vocals sitting in the mix, backing voices answer the hook, small-room tape-saturated recording
 ```
+- **Los gritos, acotados:** nunca en el intro ni en el outro; el gancho entre paréntesis y sin exclamación, salvo que una canción pida un grito puntual.
 - **Vocal gender:** Male
 
 ## Rango de variación
 - **Tempo:** 115–135 BPM pedidos. No subir: lo rápido y denso suena más a IA.
-- **Ánimo:** la primera palabra cambia por canción (*restless*, *numb*, *defiant*, *wistful*); *bittersweet* puede quedarse. El modo no se fuerza.
+- **Ánimo:** la primera palabra cambia por canción (*restless*, *numb*, *wistful*); *bittersweet* puede quedarse. Nada agresivo: *defiant*, junto con los gritos, empujó Move On v1 hacia el metal. La rabia va en la letra, no en el ánimo del estilo. El modo no se fuerza.
 - **Forma:** una de cada tres puede ser lenta (medio tiempo, la guitarra limpia casi entera y el fuzz solo al final).
 - **Textura:** la dosis psicodélica (phaser y delay) puede crecer en el puente o desaparecer; las guitarras de limpio a fuzz no se tocan: son la firma.
 
@@ -35,4 +36,5 @@ restless bittersweet emo punk, psychedelic edge, 130 BPM, twinkly clean guitars 
 | Canción | Nivel | Qué se varió | Lección |
 |---|---|---|---|
 | Pinch Me | recomendada 2 | — (origen) | salió a 152 BPM y en mayor pidiendo 140 y menor; gustó igual |
-| Move On | por valorar | ánimo *defiant* (rabia contra tu propia ciudad) | — |
+| Move On v1 | descartada | ánimo *defiant*, gritos en el intro y en cada gancho | los gritos, casi guturales, la sacaron de la línea de Pinch Me: sonó a emo metal |
+| Move On v2 | por valorar | *restless* y voces que responden, sin gritos en el intro ni en el outro | — |

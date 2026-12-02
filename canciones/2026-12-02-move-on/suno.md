@@ -9,7 +9,7 @@ Move On
 
 ## Estilo
 ```
-defiant bittersweet emo punk, psychedelic edge, 130 BPM, twinkly clean guitars into fuzz on the chorus, phaser and tape delay, driving live drums, melodic bass, strained male vocals sitting in the mix, gang shouts on the hook, small-room tape-saturated recording
+restless bittersweet emo punk, psychedelic edge, 130 BPM, twinkly clean guitars into fuzz on the chorus, phaser and tape delay, driving live drums, melodic bass, strained male vocals sitting in the mix, backing voices answer the hook, small-room tape-saturated recording
 ```
 
 ## Opciones avanzadas
@@ -20,8 +20,7 @@ Las que se envían por el MCP (ver `guia-suno.md`, sección 5); en la web, las e
 
 ## Letra
 ```
-[Intro]
-(Move on!)
+[Intro - clean guitar]
 
 [Verse 1]
 Walking home the long way round,
@@ -35,11 +34,11 @@ Every corner, every light,
 somebody turn them off tonight.
 
 [Chorus]
-Move on (move on!), that's what they say,
+Move on (move on), that's what they say,
 so I'd move the whole city away.
 Rip up the streets, sell off the park,
 I know every place you left a mark.
-Move on (move on!), I'm trying, I swear,
+Move on (move on), I'm trying, I swear,
 but you left your face everywhere.
 
 [Verse 2]
@@ -53,11 +52,11 @@ Every corner, every light,
 somebody turn them off tonight.
 
 [Chorus]
-Move on (move on!), that's what they say,
+Move on (move on), that's what they say,
 so I'd move the whole city away.
 Rip up the streets, sell off the park,
 I know every place you left a mark.
-Move on (move on!), I'm trying, I swear,
+Move on (move on), I'm trying, I swear,
 but you left your face everywhere.
 
 [Bridge]
@@ -67,15 +66,15 @@ I could blow them out like candles,
 make a wish... and stay again.
 
 [Final Chorus]
-Move on (move on!), that's what they say,
+Move on (move on), that's what they say,
 so I'd move the whole city away.
 Rip up the streets, sell off the park,
 I know every place you left a mark.
-Move on (move on!), I'm packing, I swear,
+Move on (move on), I'm packing, I swear,
 just one more walk past everywhere.
 
-[Outro]
-(Move on!)
+[Outro - clean guitar]
+(move on)
 
 [End]
 ```

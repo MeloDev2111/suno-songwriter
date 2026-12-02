@@ -6,14 +6,6 @@ Idioma original: inglés
 
 Las indicaciones entre corchetes no se cantan; lo que va entre paréntesis son los gritos del grupo. *Move on* es lo que se le dice a alguien para que supere una ruptura; aquí se toma al pie de la letra: si hay que moverse, que se mueva la ciudad.
 
-## [Intro]
-
-**Original**
-(Move on!)
-
-**Español**
-(¡Supéralo!)
-
 ## [Verse 1]
 
 **Original**
@@ -51,11 +43,11 @@ Move on (move on!), I'm trying, I swear,
 but you left your face everywhere.
 
 **Español**
-Supéralo (¡supéralo!), eso es lo que dicen,
+Supéralo (supéralo), eso es lo que dicen,
 así que movería la ciudad entera.
 Arrancar las calles, vender el parque,
 me sé cada sitio donde dejaste huella.
-Supéralo (¡supéralo!), lo intento, lo juro,
+Supéralo (supéralo), lo intento, lo juro,
 pero dejaste tu cara en todas partes.
 
 ## [Verse 2]
@@ -97,17 +89,17 @@ Move on (move on!), I'm packing, I swear,
 just one more walk past everywhere.
 
 **Español**
-Supéralo (¡supéralo!), eso es lo que dicen,
+Supéralo (supéralo), eso es lo que dicen,
 así que movería la ciudad entera.
 Arrancar las calles, vender el parque,
 me sé cada sitio donde dejaste huella.
-Supéralo (¡supéralo!), estoy haciendo las maletas, lo juro,
+Supéralo (supéralo), estoy haciendo las maletas, lo juro,
 solo un último paseo por todas partes.
 
 ## [Outro]
 
 **Original**
-(Move on!)
+(move on)
 
 **Español**
-(¡Supéralo!)
+(supéralo)
