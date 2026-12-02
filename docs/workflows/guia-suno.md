@@ -55,6 +55,26 @@ Regla del 2026-11-27, tras escuchar las tomas: los estribillos son lo mejor de l
 - **Menos estrofas:** dos como máximo, más un puente corto. Las estrofas son lo más flojo de las letras hasta ahora; mejor pocas y buenas.
 - **Estructura base:** `[Intro]` corto → `[Verse 1]` → `[Chorus]` → `[Verse 2]` → `[Chorus]` → `[Bridge]` → `[Chorus]` → `[End]`.
 
+## Generar y descargar con el MCP de Suno
+Suno tiene un MCP oficial (`https://api.suno.com/mcp`). Se conecta iniciando sesión con la cuenta de Suno (`/mcp` en Claude Code), sin clave, y funciona con todos los planes. Conexión verificada el 2026-12-01: lee la cuenta, los créditos y la biblioteca. **Ruta por defecto para generar:** Claude envía el paquete y el usuario escucha. Pegarlo a mano en la web sigue valiendo.
+
+**Generar**
+- `audio-create` en **modo custom**: `title`, `style` y `lyrics` copiados tal cual de `suno.md`. Nunca `description`: con ella, Suno escribe su propia letra y su propio estilo.
+- **Modelo:** el que permite el plan (`account-usage` → `allowed_models`; en el gratis, solo `v6-mini`). Hay que decirle al usuario cuál se usa.
+- **Cada llamada da 2 tomas y gasta créditos del plan.** Claude pide permiso al usuario antes de cada generación y manda una `idempotency_key`, para que un reintento no cobre dos veces.
+- **Opciones:** las mismas reglas que en la web. Sin `controls` (Variety queda en su valor por defecto), y `vocal_gender` solo si `suno.md` lo pide. El MCP expone opciones (weirdness, style influence, estilos excluidos) que la web del plan gratis no muestra: no se usan hasta probarlas.
+- Después, `audio-wait` avisa cuando las tomas se pueden escuchar y devuelve sus enlaces. El estilo que Suno usó en cada toma viene en sus metadatos y va a `notas.md`: ya no hace falta copiarlo de la web.
+
+**Descargar las tomas** (a `audio/` de la canción)
+- **Con créditos de descarga** (los planes de pago los traen; también se pueden conseguir de otras formas): `audio-download`. Si responde `requires_credit`, Claude pide permiso antes de gastar el crédito.
+- **Sin créditos de descarga:** se baja desde la web de Suno, como se pueda en ese momento, y el archivo se deja en `audio/` o se pasa por el chat.
+- Luego sigue igual: `analizar_audio.py --save`, `sincronizar_letra.py` y `build_web.py` (ver `paquete-cancion.md`).
+
+**Toma A y toma B** (`v1a`, `v1b`)
+- **Generada por el MCP:** la primera de las dos tomas que devuelve `audio-create` es la A, y la segunda, la B. El id de cada toma se anota en `notas.md` junto a su estilo.
+- **Generada en la web:** en la biblioteca (`library-search` por título), las dos tomas de una generación tienen la misma hora de creación, y la A sale primero (comprobado con Same Pose, cuyos estilos coinciden con los de su `notas.md`).
+- **Archivos bajados de la web:** Claude los empareja con su toma por la **duración**, que el MCP da con centésimas y suele ser distinta entre la A y la B (Same Pose: 179.96 s frente a 179.28 s), y los renombra. Si las duraciones coinciden, le pregunta al usuario. Renombrarlos antes sigue valiendo, pero ya no hace falta.
+
 ## Plan gratis
 **Opciones que se pueden tocar (lo que ve el usuario, 2026-11-26 y 2026-11-27):** Vocal gender, la duración, **Variety** y **Personalize**, sí. **Weirdness y Style influence, no.** Exclude Styles no le aparece.
 - **Variety** (Normal por defecto; también High, Extra y Max): según la interfaz, deja que cada toma varíe ligeramente el estilo. **Suno reescribe el estilo de cada toma** (Ring of Its Own: la toma A con voz aguda y entrecortada, la B con voz media y ligada) y puede quitar palabras pedidas (quitó el ánimo *wry melancholic*). **Regla (usuario, 2026-11-27): dejarlo por defecto (Normal).**
@@ -65,7 +85,7 @@ Regla del 2026-11-27, tras escuchar las tomas: los estribillos son lo mejor de l
 Verificado en suno.com/pricing el 2026-11-08:
 - Modelo: **v6-mini**, el único modelo gratuito desde el 2026-09-09. v6 y v6-wild son de pago (Pro y Premier).
 - **50 créditos al día**, que no se acumulan (unas 10 canciones). Cada generación da 2 versiones.
-- Sin descargas mensuales de canciones en el plan gratis (Pro tiene 20 al mes y Premier 60). Si no se puede descargar, anotarlo en `notas.md` y guardar el link de la canción.
+- Sin descargas mensuales de canciones en el plan gratis (Pro tiene 20 al mes y Premier 60). El MCP lo confirma: 0 créditos de descarga en la cuenta gratis (2026-12-01). Para bajar las tomas, ver *Generar y descargar con el MCP de Suno*. Si no se puede descargar, anotarlo en `notas.md` y guardar el link de la canción.
 - Sin derechos comerciales, sin separación de stems y sin comprar créditos extra.
 - **Uso no comercial.** Si algún día se publica o monetiza, hace falta un plan de pago al momento de generar. Ver `docs/decisiones.md`.
 

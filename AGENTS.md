@@ -1,6 +1,6 @@
 # suno-songwriter · guía para agentes
 
-Taller de composición: el usuario y la IA crean **canciones originales** y la IA entrega el input listo para Suno (título, estilo, letra) más las traducciones. Suno se usa a mano en la web (plan gratis, sin API).
+Taller de composición: el usuario y la IA crean **canciones originales** y la IA entrega el input listo para Suno (título, estilo, letra) más las traducciones. Para generar, Claude envía el paquete a Suno por su **MCP oficial**, siempre con permiso del usuario porque gasta créditos. Pegarlo a mano en la web sigue valiendo. Plan gratis por defecto (ver `guia-suno.md`).
 
 ## Antes de hacer nada
 

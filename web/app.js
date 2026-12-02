@@ -818,10 +818,10 @@ const PHASES = [
     ["Lyrics", ["claude"], "Written against a craft guide, with a final craft pass. I get a Spanish summary."],
     ["Style prompt", ["claude"], "Mood first, then genre, tempo and voice. No artist names."],
   ], output: ["The package", "suno.md · traducciones.md · inspiracion.md · notas.md"] },
-  { name: "Generate", goal: "Make it sound.", who: ["you", "suno"], moves: [
-    ["Paste into Suno", ["you"], "By hand, on the free plan. There is no API."],
-    ["Takes", ["suno"], "Each run gives two takes, each with its cover."],
-    ["Keep", ["you"], "The good takes go into the song's folder."],
+  { name: "Generate", goal: "Make it sound.", who: ["claude", "you", "suno"], files: "guia-suno.md", moves: [
+    ["Send to Suno", ["claude", "you"], "Claude sends the exact package through Suno's official MCP, once I approve the credits. Pasting it into the website still works."],
+    ["Takes", ["suno"], "Each run gives two takes, each with its cover and the style Suno actually used."],
+    ["Keep", ["you", "claude"], "The good takes go into the song's folder. With download credits, through the MCP. Without them, from Suno's website."],
   ] },
   { name: "Learn", goal: "Hear what worked.", who: ["you", "claude"], files: "decisiones.md · guia-suno.md · ideas.md", moves: [
     ["Listen", ["you"], "My verdict, as a listener."],

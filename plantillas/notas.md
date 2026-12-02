@@ -6,7 +6,7 @@ Registro de lo que pasó en Suno. Los audios descargados van en `audio/`.
 |---|---|---|---|---|
 | | v1a.mp3 | | — | |
 
-**Estilo final que mostró Suno** (Suno lo reescribe en cada toma; copiarlo de la página de la canción):
+**Estilo final que mostró Suno** (Suno lo reescribe en cada toma; Claude lo trae por el MCP, con el id de cada toma):
 - v1a:
 
 ## Qué escuchar en la primera generación

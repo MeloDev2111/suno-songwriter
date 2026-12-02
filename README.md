@@ -12,7 +12,7 @@ Cuatro fases, con tres participantes (yo como oyente, Claude y Suno):
 
 1. **Discover:** referencias musicales, una charla sobre un tema o una canción ya hecha en Suno.
 2. **Compose:** tema, ancla, letra con una guía de oficio y prompt de estilo. Termina en un paquete por canción.
-3. **Generate:** el paquete se pega a mano en Suno (no tiene API) y se guardan las mejores tomas.
+3. **Generate:** Claude envía el paquete a Suno por su MCP oficial, con el visto bueno del usuario (también se puede pegar a mano en la web), y las mejores tomas se guardan. Para descargarlas se usa el MCP si hay créditos de descarga, o la web de Suno si no los hay.
 4. **Learn:** escucha, medidas técnicas de cada toma y lecciones que vuelven a las guías.
 
 Con Claude Code:

@@ -15,8 +15,18 @@ Registro vivo. Lo más reciente, arriba.
 9. **Sincronizar la letra de las tomas nuevas** (A ver si aguantas, Not Your Type, Como que no, Tu mamá ya me quiere, Se me nota) al guardarlas, salvo las que vayan al archivo.
 10. **Comprobar de oído el inicio de la letra sincronizada de へたくそ v1a:** la estrofa arranca en el segundo 1 (en la B, a los 15 s).
 11. **Pasar el detector de Impeccable por la web:** no está instalado en este equipo y los cambios para el coreano no pasaron por él.
+12. **Primera generación por el MCP de Suno** (con la próxima de los pendientes 1–4): comprobar que la toma respeta el título, el estilo y la letra enviados, y que el estilo que Suno usó viene en los metadatos.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-12-01 · El MCP de Suno, parte del flujo
+
+- **Conexión verificada:** el MCP oficial lee la cuenta, los créditos (100 al mes en el plan gratis) y la biblioteca. La cuenta gratis solo permite `v6-mini` y tiene 0 créditos de descarga.
+- **Respuesta a lo que estaba abierto:** `audio-create` tiene un modo custom que acepta título, estilo y letra exactos. El paquete se envía tal cual.
+- **Generate pasa a hacerse por el MCP** a pedido del usuario: Claude envía el paquete, siempre con permiso, porque cada llamada gasta créditos. La web de Suno sigue valiendo. Detalle en `guia-suno.md`.
+- **Descarga, dos caminos:** con créditos de descarga (planes de pago, o créditos conseguidos de otra forma), por el MCP; sin ellos, desde la web de Suno, y el archivo se deja en `audio/`.
+- **Estilos y tomas sin pasos a mano:** Claude trae por el MCP el estilo que Suno usó en cada toma; el usuario ya no lo copia. La A y la B se distinguen por el orden en que Suno las devuelve, y los archivos bajados de la web, por su duración. Renombrarlos ya no hace falta.
+- **Actualizados:** `guia-suno.md`, `paquete-cancion.md`, `plantillas/notas.md`, `AGENTS.md`, `README.md`, las dos skills y la fase *Generate* del diagrama del proceso en la web.
 
 ## 2026-12-01 · Se me nota, la cumbia nueva
 

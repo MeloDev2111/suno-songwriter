@@ -14,6 +14,6 @@ Sigue `docs/workflows/modo-referencias.md`, `docs/workflows/guia-suno.md` y `doc
 5. Tema: el que dé el usuario, o propón 2–3 con metáfora central, ángulo, frase ancla y giro (mira `docs/ideas.md`). Confirma el idioma del canto.
 6. Escribe el borrador (título, estilo, letra) con un resumen en español de cada sección, aplica las reglas de pronunciación y ajústalo con el usuario.
 7. Al aprobarlo, crea `canciones/AAAA-MM-DD-slug/` a partir de `plantillas/`, actualiza `docs/decisiones.md` y haz commit.
-8. Cierra mostrando el contenido de `suno.md`, listo para copiar.
+8. Cierra mostrando el contenido de `suno.md`, listo para copiar, y ofrece generarlo por el MCP de Suno (`guia-suno.md`). Gasta créditos: solo con el permiso del usuario.
 
 Las letras de las referencias se leen enteras para analizar, pero nunca se guardan en el repo ni se copian en la letra nueva. Nunca pongas nombres de artistas en el estilo.
