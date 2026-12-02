@@ -5,6 +5,7 @@
 - **Modo:** referencias, nivel A (solo nombres y datos de prensa, sin audio). Tras archivar Llegaste tarde y Dime con quién, el usuario pidió investigar la cumbia peruana (bandas y temas principales) y dejar lista una cumbia digna de la galería. Lo musical y el tema los decidió la IA
 - **Género:** cumbia
 - **Fecha:** 2026-11-29
+- **Estado:** archivo. La instrumental funcionó, pero la letra no ayudó (demasiado narrativa); Suno además subió la voz a *belt*
 
 ## Referencias
 | Canción · artista (año; créditos) | Fuente | Qué se pudo recuperar | Papel y qué tomamos |

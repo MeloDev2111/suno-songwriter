@@ -5,18 +5,25 @@ Registro vivo. Lo más reciente, arriba.
 ## Pendientes (próximos pasos)
 
 1. **Generar A ver si aguantas en Suno** (festejo en 6/8, voz femenina seca y al frente, coro que contesta) y valorarla. Sustituye a Bailo por ti. Lista en su `notas.md`.
-2. **Generar Te quedaste en Suno** (cumbia peruana alegre: teclado y metales al frente, sin guitarra; voz de tenor seca) y valorarla. Si funciona, entra al catálogo, sincronizada. Lista en su `notas.md`.
-3. **Escuchar la letra sincronizada de 空を砕いて:** el puente no se alineó (sus dos líneas caen pegadas al segundo estribillo). Si molesta, borrar su `v1a.mp3.lyrics.json`.
-4. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
-5. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
-6. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Ya están Entre pisos, Dime con quién, Llegaste tarde, Bailo por ti y Still One.
-7. **Sincronizar la letra de las tomas nuevas** (Te quedaste, A ver si aguantas, Not Your Type, Que se entere, Ridículo) al guardarlas, salvo las que vayan al archivo.
-8. **Comprobar de oído el inicio de la letra sincronizada de へたくそ v1a:** la estrofa arranca en el segundo 1 (en la B, a los 15 s).
-9. **Generar Not Your Type en Suno** (K-pop en coreano sobre *TT*, en mayor y alegre; sustituye a Still One) y valorarla: ¿se parece más a la referencia? Lista en su `notas.md`. Con ella y Same Pose, el K-pop queda cubierto; una tercera propuesta, solo si Not Your Type no funciona.
-10. **Generar Que se entere y Ridículo en Suno** (urbano latino en español; listas en sus `notas.md`) y valorarlas.
+2. **Generar Como que no y Tu mamá ya me quiere en Suno** (urbano en español, las dos con voz con autotune; sustituyen a Que se entere y Ridículo) y valorarlas. Lo que se prueba es si el autotune quita el sonido a IA de la voz. Listas en sus `notas.md`.
+3. **Generar Not Your Type en Suno** (K-pop en coreano sobre *TT*, en mayor y alegre; sustituye a Still One) y valorarla: ¿se parece más a la referencia? Lista en su `notas.md`. Con ella y Same Pose, el K-pop queda cubierto; una tercera propuesta, solo si Not Your Type no funciona.
+4. **¿Una cumbia nueva?** Te quedaste dejó una instrumental que funciona (teclado y metales). Falta una letra de cumbia de verdad: sentimiento general y estribillo con hipérbole, no una historia contada. Se hace si el usuario la pide.
+5. **Escuchar la letra sincronizada de 空を砕いて:** el puente no se alineó (sus dos líneas caen pegadas al segundo estribillo). Si molesta, borrar su `v1a.mp3.lyrics.json`.
+6. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
+7. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
+8. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Ya están Entre pisos, Dime con quién, Llegaste tarde, Bailo por ti, Still One y Te quedaste.
+9. **Sincronizar la letra de las tomas nuevas** (A ver si aguantas, Not Your Type, Como que no, Tu mamá ya me quiere) al guardarlas, salvo las que vayan al archivo.
+10. **Comprobar de oído el inicio de la letra sincronizada de へたくそ v1a:** la estrofa arranca en el segundo 1 (en la B, a los 15 s).
 11. **Pasar el detector de Impeccable por la web:** no está instalado en este equipo y los cambios para el coreano no pasaron por él.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-12-01 · Te quedaste, al archivo; Que se entere y Ridículo, borradas; dos urbanas nuevas
+
+- **Te quedaste:** se guardó la toma A. La instrumental funcionó (teclado y metales, la receta de cumbia se confirma), pero la letra no ayudó: demasiado narrativa y concreta, cuando la cumbia pide sentimientos generales con hipérbole. Pasa al archivo.
+- **Que se entere y Ridículo, borradas** a pedido del usuario, sin guardar tomas: en las dos, la voz sonó muy a IA. Que se entere, además, no sonó a sesión; Ridículo tenía algo del ambiente. Es una excepción a la regla de no borrar paquetes generados: las lecciones quedan aquí y en `guia-suno.md`.
+- **Diagnóstico común (los estilos que mostró Suno):** en español, Suno añade adornos a la voz cuando se la describe con una emoción o una cualidad (*melodic* → *crooning legato*; *sweet melodic* → *smooth silky*; *heartfelt* → *powerful belt*). Van cinco casos: Llegaste tarde, Bailo por ti, Te quedaste, Que se entere y Ridículo.
+- **Las sustitutas:** *Como que no* (sesión al estilo BZRP: arranque casi sin base, caída a dembow electrónico con 808; fingir indiferencia ante el ex en una fiesta) y *Tu mamá ya me quiere* (reguetón romántico de los 2010, con la instrumental de Ridículo; el que ya conquistó a toda la familia de ella, menos a ella). **Las dos piden la voz con autotune**, que es parte del urbano, en lugar de evitarlo. Es una hipótesis: que una voz con autotune suene al género y no a IA. El tema y lo musical los decidió la IA.
 
 ## 2026-12-01 · Same Pose, al catálogo
 
