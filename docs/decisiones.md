@@ -23,7 +23,7 @@ Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
 - **A pedido del usuario,** una cumbia que aproveche lo avanzado: la instrumental de Te quedaste (teclado y metales, 104 BPM) se mantiene entera.
 - **Cambian la voz y la letra:** la voz se describe solo por timbre (sin *heartfelt*, que Suno subió a *belt*), y la letra sigue la guía del género: sentimiento general, estribillo con hipérbole y estrofas sin historia contada. En menor, como la cumbia romántica y lo que v6-mini respeta.
 - **Tema:** *Te quiero y se me nota*, de `docs/ideas.md`. El enamorado que ya no puede disimular, y ella tampoco.
-- **Automatizar Suno, evaluado:** no hay API pública oficial (solo una beta para socios, sin fecha) ni MCP oficial, y los términos prohíben bots y scraping. Las APIs de terceros usan la cuenta con cookies: no son oficiales y arriesgan la cuenta. Se descartan. Lo que sí se puede automatizar es lo local; queda como propuesta para el usuario.
+- **Automatizar Suno, evaluado:** no hay API pública oficial (solo una beta para socios, sin fecha), y las APIs de terceros con cookies no son oficiales y arriesgan la cuenta: se descartan. **Corrección:** Suno sí tiene un MCP oficial (suno.com/mcp, servidor `https://api.suno.com/mcp`, acceso iniciando sesión en la cuenta, sin clave). Según su FAQ, funciona con todos los planes, incluido el gratis, y gasta los créditos del plan. La documentación no aclara si acepta título, estilo y letra exactos (solo habla de describir la idea en texto) ni qué modelo usa: hay que conectarlo y ver sus herramientas. La automatización local (botones de copiar, script de ingesta) se descarta: la web ya cubre parte.
 
 ## 2026-12-01 · Te quedaste, al archivo; Que se entere y Ridículo, borradas; dos urbanas nuevas
 
