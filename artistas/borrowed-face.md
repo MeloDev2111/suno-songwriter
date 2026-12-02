@@ -1,13 +1,13 @@
-# Ceiling View
+# Borrowed Face
 
-> Identidad musical ficticia y original. Hereda las reglas de P1 y de la ficha *Inglés atmosférico* (`guia-suno.md`); aquí va solo lo propio. **Propuesta del 2026-12-02, pendiente de que el usuario la apruebe.**
+> Identidad musical ficticia y original. Hereda las reglas de P1 y de la ficha *Inglés atmosférico* (`guia-suno.md`); aquí va solo lo propio. Aprobada por el usuario el 2026-12-02 (eligió el nombre entre dos).
 
 - **Estado:** en prueba (1 canción)
 - **Perfil de voz:** P1 · **Familia:** inglés atmosférico (emo punk)
 - **Nace de:** Pinch Me (recomendada 2)
 
 ## Concepto
-Una banda de emo punk con un borde psicodélico que canta lo que pasa por dentro mientras por fuera todo parece normal: la fiesta en la que uno no está, la sonrisa que trabaja sola. El nombre sale del puente de Pinch Me: verse desde el techo. Guitarras que pasan de limpias a fuzz, como quien aguanta y luego revienta.
+Una banda de emo punk con un borde psicodélico que canta lo que pasa por dentro mientras por fuera todo parece normal: la fiesta en la que uno no está, la sonrisa que trabaja sola. El nombre sale del puente de Pinch Me: *who let him wear my face?*, la cara que se pone para que nadie pregunte. Guitarras que pasan de limpias a fuzz, como quien aguanta y luego revienta.
 
 ## Formación
 Cuarteto: voz principal (masculina, tensa, dentro de la mezcla), guitarra (arpegios limpios que se vuelven fuzz), bajo melódico y batería en vivo. Los coros gritados del gancho los hacen los cuatro.
@@ -29,7 +29,7 @@ restless bittersweet emo punk, psychedelic edge, 130 BPM, twinkly clean guitars 
 - **Territorio:** la distancia entre lo que se muestra y lo que se siente: anestesia, rabia sin objeto, envidia de uno mismo, la incomodidad social. Humor oscuro, nunca autocompasión.
 - **Voz que habla:** primera persona, presente, un solo momento por canción (letra de imagen, P1). Inglés de la calle.
 - **Marcas propias:** el título es una frase de todos los días dicha al revés y es el grito del gancho (*pinch me!*); el último estribillo cambia una palabra y deja un atisbo de salida sin resolverla.
-- **Temas en cola** (los dos que no se eligieron para Pinch Me): la envidia del que eras a los 17; la rabia de que toda la ciudad te recuerde a alguien.
+- **Temas en cola:** la rabia de que toda la ciudad te recuerde a alguien (no elegido para Pinch Me). La envidia del que eras a los 17, el otro tema no elegido, ya se usó en へたくそ.
 
 ## Canciones
 | Canción | Nivel | Qué se varió | Lección |

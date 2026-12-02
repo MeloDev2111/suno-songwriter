@@ -5,8 +5,8 @@ Registro vivo. Lo más reciente, arriba.
 ## Pendientes (próximos pasos)
 
 1. **Revisar con el análisis de Suno las lecciones de «salió en mayor aunque se pidió menor»** (ノイズ, 乗り遅れろ, へたくそ, Llegaste tarde v1a, Pinch Me): salen de la tonalidad de `analizar_audio.py`, que en Always Good no coincidió con la de Suno. Es gratis y sin créditos. Si Suno dice otra cosa, corregir la lección.
-2. **Experimentos de la voz en español** (`guia-suno.md`, sección 7), en orden y de uno en uno, con permiso y escucha a ciegas: Se me nota → Como que no → Se me nota con `negative_style` → Tu mamá ya me quiere → Not Your Type → la tercera de Se me nota según los resultados. Como mucho 3 generaciones de Se me nota.
-3. **Aprobar el artista piloto, Ceiling View** (`artistas/ceiling-view.md`, nace de Pinch Me): nombre, sonido fijo y temas. Después, su segunda canción con uno de los temas en cola (unos 10–20 créditos).
+2. **Escuchar y valorar Se me nota, Como que no, Tu mamá ya me quiere y Not Your Type** (generadas por el MCP el 2026-12-02; enlaces e ids en sus `notas.md`). Bajar desde la web solo las favoritas, sin renombrar. Las comparaciones de varias versiones quedan en pausa (`guia-suno.md`, sección 7).
+3. **Segunda canción de Borrowed Face** (`artistas/borrowed-face.md`, nace de Pinch Me; nombre aprobado): el usuario elige el tema entre tres.
 4. **Fable (le quedan unos 3 USD):** guardarlo para analizar los resultados de los experimentos y del piloto, cuando haya datos nuevos.
 5. **Escuchar la letra sincronizada de 空を砕いて:** el puente no se alineó (sus dos líneas caen pegadas al segundo estribillo). Si molesta, borrar su `v1a.mp3.lyrics.json`.
 6. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
@@ -28,7 +28,8 @@ Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
 - **«Si tienes Pro» se queda** (Fable proponía quitarla): el usuario considera pasarse a Pro, porque con el MCP el flujo queda automatizado de punta a punta. Pasa a ser la *Ruta Pro* de la guía, separando lo comprobado de lo que sale de la comunidad.
 - **El análisis de Suno no se guarda en archivos:** solo cuatro líneas en `notas.md` ante dudas de género o compás, o en los experimentos (gasta mucho contexto).
 - **`oficio-letra.md`:** la prueba de *tensión en presente* va primero (lo que separó a No me sale de Te quedaste), con dos modos de letra según el perfil (dicha en P2, de imagen en P1). La pasada de oficio baja de 20 a 8 puntos, y las técnicas y la caja de recursos pasan a ser opcionales.
-- **Artistas (idea del usuario):** una capa sobre las fichas. Un artista ficticio fija un sonido que funcionó y define qué varía, para sacar varias canciones con la misma identidad sin caer en la copia (la lección de Dime con quién). Un archivo por artista en `artistas/` y `- **Artista:**` en el `inspiracion.md`; las carpetas no se mueven. **Piloto propuesto: Ceiling View**, desde Pinch Me. Se descartó el nombre *Almost Here*, que es el disco debut de una banda emo real. Pink Now como solista queda para después. La web los agrupará cuando un artista tenga 2 canciones.
+- **Artistas (idea del usuario):** una capa sobre las fichas. Un artista ficticio fija un sonido que funcionó y define qué varía, para sacar varias canciones con la misma identidad sin caer en la copia (la lección de Dime con quién). Un archivo por artista en `artistas/` y `- **Artista:**` en el `inspiracion.md`; las carpetas no se mueven. **Piloto: Borrowed Face**, desde Pinch Me. El usuario lo eligió frente a *Ceiling View*. Se descartó *Almost Here*, que es el disco debut de una banda emo real.
+- **Las cuatro pendientes, generadas tal cual por el MCP** (con un ajuste en Not Your Type: la voz *sweet clear* pasa a *clear airy*), en vez de los experimentos de varias versiones, para no gastar créditos. Créditos: de 90 a 50. La cuenta gratis admite como mucho 2 generaciones a la vez. Pink Now como solista queda para después. La web los agrupará cuando un artista tenga 2 canciones.
 
 ## 2026-12-01 · A ver si aguantas, descartada; el festejo se deja; cómo se evalúan las tomas
 

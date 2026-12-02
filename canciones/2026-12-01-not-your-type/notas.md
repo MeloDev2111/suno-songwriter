@@ -4,11 +4,11 @@ Registro de lo que pasó en Suno. Los audios descargados van en `audio/`.
 
 | Fecha | Archivo en audio/ | Modelo de Suno | Cambios respecto a suno.md | ¿Qué tal? |
 |---|---|---|---|---|
-| | v1a.mp3 | v6-mini (gratis) | — | |
+| 2026-12-02 | (por bajar) | v6-mini (gratis) | voz: *sweet clear* → *clear airy* (la voz por timbre, no por cualidad), por el MCP, sin `controls`; Female, 170 s | |
 
-**Estilo final que mostró Suno** (Suno lo reescribe en cada toma; copiarlo de la página de la canción):
-- v1a:
-- v1b:
+**Tomas** (por el MCP; el estilo de los metadatos es igual al prompt en las dos):
+- v1a: `df932f4b-c890-4666-86e2-e4af1a842a39`
+- v1b: `a325145b-313d-4c0e-a0e9-d0435e30cd36`
 
 ## Qué escuchar en la primera generación
 - **¿Se parece más a *TT* que Still One?** Lo que se prueba: alegre y luminosa, no oscura. Mirar si el estilo que muestra Suno dice *dark*, *low* o *minor*: si lo dice, esa toma perdió el ánimo.

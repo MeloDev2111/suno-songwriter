@@ -114,6 +114,7 @@ Suno tiene un MCP oficial (`https://api.suno.com/mcp`). Se conecta iniciando ses
 - **Modelo:** el que permite el plan (`account-usage` → `allowed_models`; gratis: `v6-mini`). Decirle al usuario cuál se usa.
 - **Cada generación da 2 tomas y gasta créditos** (10 en el plan gratis). Claude pide permiso antes de cada una y manda una `idempotency_key`. Créditos: consultar `account-usage` (2026-12-01: 100 al mes; la web decía 50 al día en noviembre: vale lo que diga la cuenta).
 - **Estándar: sin `controls`.** Así Suno no reescribe el estilo `[H · n=1, se comprueba en cada generación]`. `vocal_gender` y `duration` (sin `duration_strict`), los de `suno.md`. `negative_style`, `style_influence`, `variety` y `weirdness` solo en experimentos, de uno en uno.
+- **Como mucho 2 generaciones a la vez** en la cuenta gratis: una tercera devuelve `concurrency_limit_exceeded` sin cobrar. Se espera a que terminen y se reintenta con la misma `idempotency_key`. `[R · 2026-12-02]`
 - Después, `audio-wait` (con los dos ids) devuelve los enlaces; el estilo de los metadatos se compara con el prompt y va a `notas.md` con el id de cada toma.
 
 **Toma A y toma B** (`v1a`, `v1b`)
@@ -155,6 +156,8 @@ Suno tiene un MCP oficial (`https://api.suno.com/mcp`). Se conecta iniciando ses
 Si ninguna toma pasa los puntos 1 a 3, no se descarga y quedan 3 líneas en `notas.md`.
 
 ## 7. Experimentos en curso
+**En pausa (2026-12-02):** el usuario prefirió no gastar créditos en varias versiones de una misma canción. Las cuatro pendientes se generaron tal cual (equivalen a los experimentos 1, 2, 4 y 5), y las comparaciones (3 y 6) quedan para cuando una canción lo merezca.
+
 Objetivo: que la voz en español (P2) deje de sonar a IA. **Una variable por generación, de una en una:** Claude genera, el usuario escucha a ciegas y decide la siguiente. **Como mucho 3 generaciones de la misma canción** (decisión del usuario, 2026-12-02). Créditos al 2026-12-01: 90.
 
 | # | Canción | Parámetros | Hipótesis | Qué mirar |

@@ -4,11 +4,11 @@ Registro de lo que pasó en Suno. Los audios descargados van en `audio/`.
 
 | Fecha | Archivo en audio/ | Modelo de Suno | Cambios respecto a suno.md | ¿Qué tal? |
 |---|---|---|---|---|
-| | v1a.mp3 | v6-mini (gratis) | — | |
+| 2026-12-02 | (por bajar) | v6-mini (gratis) | — (por el MCP, sin `controls`; Male, 180 s) | |
 
-**Estilo final que mostró Suno** (Suno lo reescribe en cada toma; copiarlo de la página de la canción):
-- v1a:
-- v1b:
+**Tomas** (por el MCP; el estilo de los metadatos es igual al prompt en las dos):
+- v1a: `e32ffb4b-35ac-4f82-afef-81aa886fd1d6` · 179.56 s
+- v1b: `c3bb6628-219c-4beb-8216-9dcb31c89a80` · 179.48 s
 
 ## Qué escuchar en la primera generación
 - **La instrumental:** debería sonar como la de Te quedaste (teclado y metales). Si cambia, comparar.

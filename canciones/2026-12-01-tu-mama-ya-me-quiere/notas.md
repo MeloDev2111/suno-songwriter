@@ -4,11 +4,11 @@ Registro de lo que pasó en Suno. Los audios descargados van en `audio/`.
 
 | Fecha | Archivo en audio/ | Modelo de Suno | Cambios respecto a suno.md | ¿Qué tal? |
 |---|---|---|---|---|
-| | v1a.mp3 | v6-mini (gratis) | — | |
+| 2026-12-02 | (por bajar) | v6-mini (gratis) | — (por el MCP, sin `controls`; Male, 180 s) | |
 
-**Estilo final que mostró Suno** (Suno lo reescribe en cada toma; copiarlo de la página de la canción):
-- v1a:
-- v1b:
+**Tomas** (por el MCP; el estilo de los metadatos es igual al prompt en las dos):
+- v1a: `a53234f2-6f18-46fa-824f-80c72d1547c2`
+- v1b: `3e24954f-2a6f-400a-9a33-8f96c086865d`
 
 ## Qué escuchar en la primera generación
 - **La voz (lo que se prueba):** con autotune, ¿suena a reguetón de principios de los 2010 o sigue sonando a IA, como Ridículo? Copiar el estilo que muestre Suno: si añade *smooth*, *silky*, *crooning* o *belt*, esa es la pista.

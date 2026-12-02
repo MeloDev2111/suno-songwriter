@@ -9,7 +9,7 @@ Not Your Type
 
 ## Estilo
 ```
-cheerful playful K-pop girl group dance-pop, major key, 126 BPM, minimal electro beat on a steady deep house pulse, choppy snares, funky synth stabs, warm synth strings, sweet clear female vocals trading lines in mid register, cute chant-like English hook, Korean lyrics, warm soft mix
+cheerful playful K-pop girl group dance-pop, major key, 126 BPM, minimal electro beat on a steady deep house pulse, choppy snares, funky synth stabs, warm synth strings, clear airy female vocals trading lines in mid register, cute chant-like English hook, Korean lyrics, warm soft mix
 ```
 
 ## Opciones avanzadas
