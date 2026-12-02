@@ -9,7 +9,7 @@ Registro de lo que pasó en Suno. Los audios descargados van en `audio/`.
 
 **Favorita: v3a** (la única guardada)
 
-**Al archivo (2026-12-01):** el usuario la pasa al archivo y pide una propuesta nueva de festejo: *A ver si aguantas* (`canciones/2026-12-01-a-ver-si-aguantas/`).
+**Al archivo (2026-12-01):** el usuario la pasa al archivo y pide una propuesta nueva de festejo: *A ver si aguantas*. Se generó por el MCP y se descartó sin guardar tomas: muy rápida, voz que no convenció y sonido de chacarera. El festejo se deja (ver `guia-suno.md`).
 
 **Valoración del usuario (2026-11-29), v1:** el tempo es muy rápido para algo parecido a la referencia, y la voz sale muy aguda. Error de la IA: subió el tempo a un supuesto de 112 sin medida, y *powerful* empuja la voz hacia arriba aunque se pida *low-mid*.
 

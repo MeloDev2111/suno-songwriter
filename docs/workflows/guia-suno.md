@@ -64,6 +64,28 @@ Suno tiene un MCP oficial (`https://api.suno.com/mcp`). Se conecta iniciando ses
 - **Cada llamada da 2 tomas y gasta créditos del plan.** Claude pide permiso al usuario antes de cada generación y manda una `idempotency_key`, para que un reintento no cobre dos veces.
 - **Opciones:** las mismas reglas que en la web. Sin `controls` (Variety queda en su valor por defecto), y `vocal_gender` solo si `suno.md` lo pide. El MCP expone opciones (weirdness, style influence, estilos excluidos) que la web del plan gratis no muestra: no se usan hasta probarlas.
 - Después, `audio-wait` avisa cuando las tomas se pueden escuchar y devuelve sus enlaces. El estilo que Suno usó en cada toma viene en sus metadatos y va a `notas.md`: ya no hace falta copiarlo de la web.
+- **Sin `controls`, Suno no reescribe el estilo** (A ver si aguantas, la primera generación por el MCP, 2026-12-01): las dos tomas usan el prompt tal cual. En la web, Variety Normal sí lo reescribía. Así se queda: más fiel a lo pedido.
+- **Coste:** 10 créditos por generación (2 tomas) en el plan gratis.
+- **`audio-analysis`** (gratis, sin descargar): ver *Evaluar las tomas*, abajo.
+
+**Evaluar las tomas: tres fuentes que se complementan** (comparadas el 2026-12-01 con Same Pose v1a y Always Good v1b, que tienen audio en el repo y están en la biblioteca de Suno)
+
+| | Análisis de Suno (`audio-analysis`) | `analizar_audio.py` (librosa) | El oído del usuario |
+|---|---|---|---|
+| Cuándo | en cuanto salen las tomas, sin descargar y gratis | con el archivo en `audio/` | siempre: decide |
+| Tempo | sí (130 y 86; coincide con el nuestro ±1) | sí (129 y 86) | si se siente apurada |
+| Tonalidad | sí | sí, pero menos fiable: en Always Good v1b dijo Re# mayor y Suno, Si♭ menor (se pidió menor) | — |
+| Compás | **solo aquí** (3 o 4) | no | — |
+| Secciones | **solo aquí** (las que se repiten llevan la misma letra: el estribillo) | no | — |
+| Qué suena | **solo aquí**: etiquetas de voz, instrumentos y género (detectó la chacarera que oyó el usuario) | no | sí |
+| Brillo, curva de energía, densidad | no | **solo aquí** (la base de las lecciones del brillo y de la toma que crece) | — |
+| Audios de referencia | no (solo canciones de la biblioteca) | **sí** | sí |
+| Letra por palabra | `audio-lyrics-alignment`: gratis y por palabra; coincide con la nuestra por línea a ±1 s | `sincronizar_letra.py`: local y por línea; es lo que usa la web | — |
+
+**Orden:**
+1. Al salir las tomas, Claude trae el análisis de Suno y lo resume en `notas.md` junto a cada toma: compás, tonalidad, secciones y lo que suena frente a lo pedido (otro género, voces que no se pidieron). Sirve para saber qué escuchar, no para descartar: decide el oído.
+2. Las tomas que el usuario guarda pasan por `analizar_audio.py --save` (brillo, energía y densidad para la web) y `sincronizar_letra.py`.
+3. **Si las dos tonalidades no coinciden,** se anotan las dos y no se saca ninguna lección del modo (mayor o menor) hasta oírlo. Si `sincronizar_letra.py` falla en una parte, se prueba la alineación de Suno para esa parte.
 
 **Descargar las tomas** (a `audio/` de la canción)
 - **Con créditos de descarga** (los planes de pago los traen; también se pueden conseguir de otras formas): `audio-download`. Si responde `requires_credit`, Claude pide permiso antes de gastar el crédito.
@@ -121,7 +143,8 @@ Lo aprendido canción a canción (detalle en el `notas.md` de cada una).
   - *powerful* lleva la voz hacia arriba aunque se pida un registro medio. Para una voz grave, nombrar el tipo y no pedir potencia.
   - **v2:** *husky* se volvió susurro (*hushed, close-mic, whispered ad-libs*): una voz ronca no es una voz baja de volumen, pero Suno las confunde. Para una voz grave que canta fuerte, probar *full-bodied alto, strong chest voice* (v3, sin verificar).
   - **La quijada sonó «como resortes»:** v6-mini no imita bien la percusión poco común. Mejor nombrar solo los instrumentos que sabe hacer y dejar que el género ponga el resto.
-  - **v3 (2026-12-01, al archivo):** sin la quijada, la instrumental ya no sonó rara. Pero la voz empeoró y no sonó a festejo. Suno convirtió *soulful, strong chest voice* en *crooning, legato* y *slapback echo*, los adornos de Llegaste tarde. **Lecciones:** *soulful* (como *raw* o *belted*) lleva la voz a la balada; para una voz de género popular, pedir *dry upfront voice*, el registro y una actitud (*teasing*, *playful*), no una potencia. Y **nombrar el compás cuando el género lo define** (el festejo es 6/8): *mid-tempo sway* no basta, y el nombre del género tampoco (hipótesis, sin verificar). Se prueba en A ver si aguantas.
+  - **v3 (2026-12-01, al archivo):** sin la quijada, la instrumental ya no sonó rara. Pero la voz empeoró y no sonó a festejo. Suno convirtió *soulful, strong chest voice* en *crooning, legato* y *slapback echo*, los adornos de Llegaste tarde. **Lecciones:** *soulful* (como *raw* o *belted*) lleva la voz a la balada; para una voz de género popular, pedir *dry upfront voice*, el registro y una actitud (*teasing*, *playful*), no una potencia. Y **nombrar el compás cuando el género lo define** (el festejo es 6/8): *mid-tempo sway* no basta, y el nombre del género tampoco (hipótesis, sin verificar). Se probó en A ver si aguantas.
+  - **A ver si aguantas (2026-12-01, descartada sin guardar tomas):** el 6/8 sí salió (el análisis de Suno midió compás ternario en las dos tomas), pero la canción quedó muy rápida, la voz no convenció y sonó a chacarera, no a afroperuano. El etiquetador de Suno dijo lo mismo que el oído (*chacarera*, charango). **Se deja el festejo:** con v6-mini no sale el género, ni con el compás, ni con la voz seca, ni con los instrumentos nombrados. Si se retoma, que sea con otro modelo.
 - **Always Good (trip-hop en inglés, voz femenina grave dentro de la mezcla) dio buenos resultados** (2026-11-29, v1b). Tempo y duración exactos (86 BPM, 2:44) y una mezcla oscura (1722–2051 Hz). Con tres casos (Mentira v1b, Always Good v1a y la contraria, No me sale v1b), **dos patrones de las tomas**:
   - **La voz medio hablada (*half-spoken talk-sing*) delata la IA.** Suno la elige solo, aunque no se pida. La toma que sale así se descarta.
   - **Gana la toma que cambia dentro de la canción:** la voz que crece hacia el estribillo, un arco de energía. Pierde la correcta pero plana.

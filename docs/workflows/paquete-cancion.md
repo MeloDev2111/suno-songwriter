@@ -16,6 +16,7 @@ canciones/AAAA-MM-DD-slug-del-titulo/
 - `suno.md` debe poder copiarse tal cual: nada de comentarios dentro de los bloques.
 - Si se itera la letra o el estilo, `suno.md` siempre contiene **la versión vigente**; los cambios importantes se anotan en `notas.md`.
 - Las traducciones cubren siempre español e inglés (salvo el idioma original). Para alfabetos no latinos, también la romanización (japonés: bloques **Hiragana** y **Romaji**; coreano: bloque **Romanization**, con la romanización revisada). En `traducciones.md`, el idioma va como `Idioma original: coreano` (o `japonés`), y la web y la sincronización lo reconocen.
+- En cuanto salen las tomas, y antes de bajarlas, el análisis de Suno (`audio-analysis`) va resumido a `notas.md`: ver `guia-suno.md`, *Evaluar las tomas*.
 - Tras guardar audios, analizarlos con `uv run herramientas/analizar_audio.py --save audio/<archivo>` (deja el `.analysis.json` que muestra la web).
 - Tras guardar audios o una canción nueva, regenerar la web: `uv run herramientas/build_web.py`.
 - **Letra sincronizada (todas las tomas):** `uv run herramientas/sincronizar_letra.py audio/<archivo>` alinea la letra de `suno.md` con la toma y deja `<archivo>.lyrics.json`. La build acota los versos que se comen un instrumental y empareja el hiragana de `suno.md` con el kanji de las traducciones. Revisar lo que imprime: varias líneas pegadas en el mismo segundo, o el aviso *failed to align*, indican una parte cantada fuera del guion; probar `--model medium` y, si sigue mal, borrar el `.lyrics.json` (la web vuelve a la vista por secciones).

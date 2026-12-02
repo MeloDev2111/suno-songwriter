@@ -4,7 +4,7 @@ Registro vivo. Lo más reciente, arriba.
 
 ## Pendientes (próximos pasos)
 
-1. **Generar A ver si aguantas en Suno** (festejo en 6/8, voz femenina seca y al frente, coro que contesta) y valorarla. Sustituye a Bailo por ti. Lista en su `notas.md`.
+1. **Revisar con el análisis de Suno las lecciones de «salió en mayor aunque se pidió menor»** (ノイズ, 乗り遅れろ, へたくそ, Llegaste tarde v1a, Pinch Me): salen de la tonalidad de `analizar_audio.py`, que en Always Good no coincidió con la de Suno. Es gratis y sin créditos. Si Suno dice otra cosa, corregir la lección.
 2. **Generar Como que no y Tu mamá ya me quiere en Suno** (urbano en español, las dos con voz con autotune; sustituyen a Que se entere y Ridículo) y valorarlas. Lo que se prueba es si el autotune quita el sonido a IA de la voz. Listas en sus `notas.md`.
 3. **Generar Not Your Type en Suno** (K-pop en coreano sobre *TT*, en mayor y alegre; sustituye a Still One) y valorarla: ¿se parece más a la referencia? Lista en su `notas.md`. Con ella y Same Pose, el K-pop queda cubierto; una tercera propuesta, solo si Not Your Type no funciona.
 4. **Generar Se me nota en Suno** (cumbia romántica: la instrumental de Te quedaste, voz de tenor descrita solo por timbre, letra de sentimiento general con hipérbole) y valorarla. Lista en su `notas.md`.
@@ -12,12 +12,19 @@ Registro vivo. Lo más reciente, arriba.
 6. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
 7. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
 8. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Ya están Entre pisos, Dime con quién, Llegaste tarde, Bailo por ti, Still One y Te quedaste.
-9. **Sincronizar la letra de las tomas nuevas** (A ver si aguantas, Not Your Type, Como que no, Tu mamá ya me quiere, Se me nota) al guardarlas, salvo las que vayan al archivo.
+9. **Sincronizar la letra de las tomas nuevas** (Not Your Type, Como que no, Tu mamá ya me quiere, Se me nota) al guardarlas, salvo las que vayan al archivo.
 10. **Comprobar de oído el inicio de la letra sincronizada de へたくそ v1a:** la estrofa arranca en el segundo 1 (en la B, a los 15 s).
 11. **Pasar el detector de Impeccable por la web:** no está instalado en este equipo y los cambios para el coreano no pasaron por él.
-12. **Primera generación por el MCP de Suno** (con la próxima de los pendientes 1–4): comprobar que la toma respeta el título, el estilo y la letra enviados, y que el estilo que Suno usó viene en los metadatos.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-12-01 · A ver si aguantas, descartada; el festejo se deja; cómo se evalúan las tomas
+
+- **A ver si aguantas, borrada sin guardar tomas,** a pedido del usuario: muy rápida, una voz que no convenció y sonido de chacarera, no de afroperuano. No vale gastar créditos de descarga. Como con Que se entere y Ridículo, el paquete se borra y las lecciones quedan en `guia-suno.md`.
+- **El festejo se deja.** En tres intentos (Bailo por ti v1 y v3, A ver si aguantas), v6-mini no lo sacó, ni con el compás nombrado, ni con la voz seca, ni con los instrumentos uno por uno. El usuario lo ve como un límite del modelo; la IA coincide. Si se retoma, que sea con otro modelo.
+- **El análisis de Suno acertó:** etiquetó la toma A como chacarera, lo mismo que oyó el usuario. Es el primer caso en que una medida anticipa el veredicto sobre el género.
+- **Evaluar las tomas, tres fuentes** (detalle en `guia-suno.md`, *Evaluar las tomas*): el análisis de Suno (compás, secciones, lo que suena; sin descargar), `analizar_audio.py` (brillo, energía, densidad; también para audios de referencia) y el oído, que decide. Comparadas con Same Pose v1a y Always Good v1b: el tempo coincide (±1); la tonalidad, no en Always Good (Re# mayor la nuestra, Si♭ menor la de Suno). La alineación de letra de Suno coincide con la nuestra a ±1 s y queda de reserva.
+- **Orden de las tomas, segunda confirmación:** en Always Good, la biblioteca también devuelve primero la A (la de voz medio hablada, según su `notas.md`).
 
 ## 2026-12-01 · El MCP de Suno, parte del flujo
 
@@ -26,6 +33,8 @@ Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
 - **Generate pasa a hacerse por el MCP** a pedido del usuario: Claude envía el paquete, siempre con permiso, porque cada llamada gasta créditos. La web de Suno sigue valiendo. Detalle en `guia-suno.md`.
 - **Descarga, dos caminos:** con créditos de descarga (planes de pago, o créditos conseguidos de otra forma), por el MCP; sin ellos, desde la web de Suno, y el archivo se deja en `audio/`.
 - **Estilos y tomas sin pasos a mano:** Claude trae por el MCP el estilo que Suno usó en cada toma; el usuario ya no lo copia. La A y la B se distinguen por el orden en que Suno las devuelve, y los archivos bajados de la web, por su duración. Renombrarlos ya no hace falta.
+- **Primera generación por el MCP (A ver si aguantas):** título, estilo y letra llegaron exactos. Costó 10 créditos (2 tomas). **Sin `controls`, Suno no reescribió el estilo**: Variety no se aplicó, a diferencia de la web. Las tomas siguen el prompt más al pie de la letra, pero se pierde el estilo reescrito que servía de diagnóstico. Se mantiene así: es más fiel a lo pedido, y la diferencia entre tomas sigue saliendo de la propia generación. Descargar por el MCP pide un crédito de descarga (`requires_credit`).
+- **`audio-analysis` del MCP, gratis y sin descargar:** da el compás, la tonalidad, las secciones y etiquetas de lo que suena (voces, instrumentos, género). Sirve para valorar las tomas antes de bajarlas, sobre todo el compás, que `analizar_audio.py` no mide.
 - **Actualizados:** `guia-suno.md`, `paquete-cancion.md`, `plantillas/notas.md`, `AGENTS.md`, `README.md`, las dos skills y la fase *Generate* del diagrama del proceso en la web.
 
 ## 2026-12-01 · Se me nota, la cumbia nueva

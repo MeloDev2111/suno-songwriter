@@ -4,7 +4,7 @@ Taller de composición: el usuario y la IA crean **canciones originales** y la I
 
 ## Antes de hacer nada
 
-Lee `docs/decisiones.md` (empieza por **Pendientes**, que es el estado actual y los próximos pasos) y el workflow del modo que toque.
+Lee `docs/traspaso.md` (nota de la última sesión) y `docs/decisiones.md` (empieza por **Pendientes**, que es el estado actual y los próximos pasos), y luego el workflow del modo que toque.
 
 ## Modos
 
@@ -44,5 +44,6 @@ Toda letra se escribe con `docs/workflows/oficio-letra.md`. Ambos terminan en un
 | `docs/diseno-web.md` | dirección y reglas de diseño de la web: leer antes de tocar la interfaz |
 | `docs/workflows/` | modos, paquete, oficio de la letra y guía de Suno |
 | `docs/decisiones.md` | decisiones del proyecto |
+| `docs/traspaso.md` | nota de traspaso entre sesiones (se reemplaza, no se acumula) |
 | `docs/ideas.md` | banco de ideas para futuras canciones |
 | `docs/banco-referencias.md` | referencias ya revisadas, agrupadas por estilo |

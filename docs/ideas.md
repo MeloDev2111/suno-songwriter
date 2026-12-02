@@ -67,7 +67,7 @@ Descartados al elegir *Still One* (la espera del mensaje). *Same Pose* usó la t
 
 ## Dos festejos (2026-12-01, propuesta de la IA)
 
-Descartados al elegir *A ver si aguantas* (el reto de baile). Los dos alegres, como pide el género.
+Descartados al elegir *A ver si aguantas* (el reto de baile). Los dos alegres, como pide el género. **En pausa:** el festejo se deja tras A ver si aguantas, porque v6-mini no saca el género (2026-12-01).
 
 - **Todavía:** la señora que les gana a los jóvenes en la pista. La alegría de no haber perdido el paso con los años.
 - **La jarana del vecino:** los vecinos que vienen a quejarse del ruido y acaban bailando. Humor de barrio.

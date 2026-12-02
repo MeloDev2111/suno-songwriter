@@ -5,7 +5,7 @@
 - **Modo:** referencias, una sola referencia, nivel A (sin audio y sin leer la letra). Al usuario le gustan la voz, el ritmo y el coro; el resto lo delegó en la IA
 - **Género:** festejo
 - **Fecha:** 2026-11-29
-- **Estado:** archivo. La voz sonó a IA (Suno la llevó al *crooning* de balada) y no suena a festejo; la sustituye A ver si aguantas
+- **Estado:** archivo. La voz sonó a IA (Suno la llevó al *crooning* de balada) y no suena a festejo; su sustituta, A ver si aguantas, tampoco funcionó y se descartó. El festejo se deja (2026-12-01)
 
 ## Referencias
 | Canción · artista (año; créditos) | Fuente | Qué se pudo recuperar | Papel y qué tomamos |

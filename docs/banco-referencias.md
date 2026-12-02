@@ -70,7 +70,7 @@ Alegre y para bailar, en mayor, con cajón, quijada y guitarra criolla, voz feme
 
 | Canción · artista | Link | Créditos | Datos | Qué tiene | Usada en |
 |---|---|---|---|---|---|
-| Ritmo, color y sabor · Eva Ayllón (años 90) | [Caretas](https://caretas.pe/cultura/eva-ayllon-relanza-ritmo-color-y-sabor/) | letra y música: Carlos Rincón y Moisés Vargas | — (sin audio) | lo que gusta al usuario: la voz terrosa y potente, el ritmo y el coro que responde | Bailo por ti, A ver si aguantas (base única) |
+| Ritmo, color y sabor · Eva Ayllón (años 90) | [Caretas](https://caretas.pe/cultura/eva-ayllon-relanza-ritmo-color-y-sabor/) | letra y música: Carlos Rincón y Moisés Vargas | — (sin audio) | lo que gusta al usuario: la voz terrosa y potente, el ritmo y el coro que responde | Bailo por ti (base única); A ver si aguantas, descartada sin guardar tomas. El festejo se deja: v6-mini no lo saca (2026-12-01) |
 
 ## Vals peruano
 Compás de 3, guitarra criolla y cajón.
