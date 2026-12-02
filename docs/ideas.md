@@ -48,7 +48,7 @@ Ideas de temas para futuras canciones. Al usar una, se anota en qué canción.
 
 Descartadas al elegir *Te quedaste*. Las dos, sin doble sentido.
 
-- **Te quiero y se me nota:** el enamorado que no sabe disimular; todos se dan cuenta menos ella. Alegre, pero hay que encontrarle una verdad que no sea obvia.
+- **Te quiero y se me nota:** el enamorado que no sabe disimular; todos se dan cuenta menos ella. Alegre, pero hay que encontrarle una verdad que no sea obvia. **Usada** en `canciones/2026-12-01-se-me-nota/` (Se me nota).
 - **Quédate:** la súplica antes de que ella se vaya. Es otra vez despecho, como Mentira y No me sale: solo si el catálogo pierde alguna de las dos.
 - **Estado:** sin usar.
 

@@ -7,16 +7,23 @@ Registro vivo. Lo más reciente, arriba.
 1. **Generar A ver si aguantas en Suno** (festejo en 6/8, voz femenina seca y al frente, coro que contesta) y valorarla. Sustituye a Bailo por ti. Lista en su `notas.md`.
 2. **Generar Como que no y Tu mamá ya me quiere en Suno** (urbano en español, las dos con voz con autotune; sustituyen a Que se entere y Ridículo) y valorarlas. Lo que se prueba es si el autotune quita el sonido a IA de la voz. Listas en sus `notas.md`.
 3. **Generar Not Your Type en Suno** (K-pop en coreano sobre *TT*, en mayor y alegre; sustituye a Still One) y valorarla: ¿se parece más a la referencia? Lista en su `notas.md`. Con ella y Same Pose, el K-pop queda cubierto; una tercera propuesta, solo si Not Your Type no funciona.
-4. **¿Una cumbia nueva?** Te quedaste dejó una instrumental que funciona (teclado y metales). Falta una letra de cumbia de verdad: sentimiento general y estribillo con hipérbole, no una historia contada. Se hace si el usuario la pide.
+4. **Generar Se me nota en Suno** (cumbia romántica: la instrumental de Te quedaste, voz de tenor descrita solo por timbre, letra de sentimiento general con hipérbole) y valorarla. Lista en su `notas.md`.
 5. **Escuchar la letra sincronizada de 空を砕いて:** el puente no se alineó (sus dos líneas caen pegadas al segundo estribillo). Si molesta, borrar su `v1a.mp3.lyrics.json`.
 6. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
 7. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
 8. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Ya están Entre pisos, Dime con quién, Llegaste tarde, Bailo por ti, Still One y Te quedaste.
-9. **Sincronizar la letra de las tomas nuevas** (A ver si aguantas, Not Your Type, Como que no, Tu mamá ya me quiere) al guardarlas, salvo las que vayan al archivo.
+9. **Sincronizar la letra de las tomas nuevas** (A ver si aguantas, Not Your Type, Como que no, Tu mamá ya me quiere, Se me nota) al guardarlas, salvo las que vayan al archivo.
 10. **Comprobar de oído el inicio de la letra sincronizada de へたくそ v1a:** la estrofa arranca en el segundo 1 (en la B, a los 15 s).
 11. **Pasar el detector de Impeccable por la web:** no está instalado en este equipo y los cambios para el coreano no pasaron por él.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-12-01 · Se me nota, la cumbia nueva
+
+- **A pedido del usuario,** una cumbia que aproveche lo avanzado: la instrumental de Te quedaste (teclado y metales, 104 BPM) se mantiene entera.
+- **Cambian la voz y la letra:** la voz se describe solo por timbre (sin *heartfelt*, que Suno subió a *belt*), y la letra sigue la guía del género: sentimiento general, estribillo con hipérbole y estrofas sin historia contada. En menor, como la cumbia romántica y lo que v6-mini respeta.
+- **Tema:** *Te quiero y se me nota*, de `docs/ideas.md`. El enamorado que ya no puede disimular, y ella tampoco.
+- **Automatizar Suno, evaluado:** no hay API pública oficial (solo una beta para socios, sin fecha) ni MCP oficial, y los términos prohíben bots y scraping. Las APIs de terceros usan la cuenta con cookies: no son oficiales y arriesgan la cuenta. Se descartan. Lo que sí se puede automatizar es lo local; queda como propuesta para el usuario.
 
 ## 2026-12-01 · Te quedaste, al archivo; Que se entere y Ridículo, borradas; dos urbanas nuevas
 
