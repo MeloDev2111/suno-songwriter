@@ -125,7 +125,8 @@ Suno tiene un MCP oficial (`https://api.suno.com/mcp`). Se conecta iniciando ses
 
 **Toma A y toma B** (`v1a`, `v1b`)
 - Por el MCP: la primera toma que devuelve `audio-create` es la A. En la biblioteca (`library-search`), las dos tomas de una generación tienen la misma hora y la A sale primero. `[R · n=2: Same Pose, Always Good]`
-- Archivos bajados de la web: Claude los empareja por la **duración** (el MCP la da con centésimas) y los renombra; si coinciden, pregunta. No hace falta renombrarlos.
+- Archivos bajados de la web: **la «A» y la «B» de la web no son las del MCP.** En Como que no y en Not Your Type venían cruzadas: la «A» de la web era v1b. `[H · n=2, 2026-12-03]` Como el usuario dice cuál prefiere con las letras de la web, se traducen antes de anotar la favorita.
+- Para emparejarlos, la duración no basta: puede coincidir al centésimo y el mp3 añade unas décimas. Lo que decide son los **cortes de sección** de `audio-analysis` (gratis), comparados con la letra sincronizada de cada archivo. El estribillo cae en el mismo segundo, ±0.5 s. La tonalidad de librosa sirve de apoyo cuando coincide con la de Suno. Los archivos se nombran según el orden del MCP. `[R · n=2]`
 
 **Descargar**
 - **Con créditos de descarga:** `audio-download`; si responde `requires_credit`, pedir permiso antes de gastarlo.

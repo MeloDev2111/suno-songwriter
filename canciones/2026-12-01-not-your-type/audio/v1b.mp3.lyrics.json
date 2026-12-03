@@ -1,0 +1,206 @@
+{
+ "model": "whisper-small",
+ "language": "ko",
+ "lines": [
+  {
+   "text": "Okay, okay",
+   "start": 0.8,
+   "end": 1.36
+  },
+  {
+   "text": "Oh-oh-oh",
+   "start": 6.42,
+   "end": 8.98
+  },
+  {
+   "text": "니 친구가 다 말해줬어",
+   "start": 9.52,
+   "end": 12.52
+  },
+  {
+   "text": "내가 니 스타일이 아니라며",
+   "start": 12.54,
+   "end": 15.82
+  },
+  {
+   "text": "그래서 뭐, 아무렇지 않아",
+   "start": 17.02,
+   "end": 19.54
+  },
+  {
+   "text": "머리만 세 번 다시 묶었어",
+   "start": 19.9,
+   "end": 22.84
+  },
+  {
+   "text": "Oh-oh-oh, 진짜야",
+   "start": 23.46,
+   "end": 26.1
+  },
+  {
+   "text": "하나도 안 궁금해",
+   "start": 27.04,
+   "end": 29.68
+  },
+  {
+   "text": "Oh-oh-oh, 근데",
+   "start": 30.82,
+   "end": 33.24
+  },
+  {
+   "text": "너 지금 어디 봐?",
+   "start": 33.46,
+   "end": 36.04
+  },
+  {
+   "text": "Not your type? Okay, okay",
+   "start": 36.04,
+   "end": 40.1
+  },
+  {
+   "text": "나도 너 별로야, 별로",
+   "start": 40.44,
+   "end": 42.1
+  },
+  {
+   "text": "근데 왜 니 앞에서만",
+   "start": 42.36,
+   "end": 43.88
+  },
+  {
+   "text": "내 목소리가 높아져",
+   "start": 43.98,
+   "end": 45.64
+  },
+  {
+   "text": "Not your type? Okay, okay",
+   "start": 45.88,
+   "end": 47.62
+  },
+  {
+   "text": "괜찮아, 진짜 괜찮아",
+   "start": 47.96,
+   "end": 50.16
+  },
+  {
+   "text": "새로 산 립스틱 바르고",
+   "start": 52.88,
+   "end": 56.44
+  },
+  {
+   "text": "일부러 니 옆을 지나가",
+   "start": 57.96,
+   "end": 60.62
+  },
+  {
+   "text": "눈 마주치면 하품하고",
+   "start": 62.0,
+   "end": 64.6
+  },
+  {
+   "text": "돌아서서 숨을 참아",
+   "start": 64.98,
+   "end": 68.5
+  },
+  {
+   "text": "Oh-oh-oh, 진짜야",
+   "start": 68.84,
+   "end": 70.88
+  },
+  {
+   "text": "하나도 안 궁금해",
+   "start": 71.06,
+   "end": 75.5
+  },
+  {
+   "text": "Oh-oh-oh, 근데",
+   "start": 75.72,
+   "end": 78.1
+  },
+  {
+   "text": "너 지금 어디 봐?",
+   "start": 78.46,
+   "end": 81.62
+  },
+  {
+   "text": "Not your type? Okay, okay",
+   "start": 81.62,
+   "end": 85.0
+  },
+  {
+   "text": "나도 너 별로야, 별로",
+   "start": 85.2,
+   "end": 86.82
+  },
+  {
+   "text": "근데 왜 니 앞에서만",
+   "start": 87.06,
+   "end": 88.52
+  },
+  {
+   "text": "내 목소리가 높아져",
+   "start": 88.82,
+   "end": 90.3
+  },
+  {
+   "text": "Not your type? Okay, okay",
+   "start": 90.3,
+   "end": 92.24
+  },
+  {
+   "text": "괜찮아, 진짜 괜찮아",
+   "start": 92.74,
+   "end": 98.9
+  },
+  {
+   "text": "뭐? 다시 말해 봐",
+   "start": 98.9,
+   "end": 100.88
+  },
+  {
+   "text": "이제 내가 니 type이라고?",
+   "start": 101.04,
+   "end": 105.56
+  },
+  {
+   "text": "음... 생각 좀 해볼게",
+   "start": 105.86,
+   "end": 109.72
+  },
+  {
+   "text": "Now I'm your type? Okay, okay",
+   "start": 110.88,
+   "end": 114.38
+  },
+  {
+   "text": "난 아직 모르겠어, 글쎄",
+   "start": 114.5,
+   "end": 116.48
+  },
+  {
+   "text": "근데 왜 자꾸 웃음이 나와",
+   "start": 116.58,
+   "end": 118.16
+  },
+  {
+   "text": "입술을 깨물어도",
+   "start": 118.38,
+   "end": 119.74
+  },
+  {
+   "text": "Now I'm your type? Okay, okay",
+   "start": 119.76,
+   "end": 121.7
+  },
+  {
+   "text": "조금만 기다려 봐",
+   "start": 121.98,
+   "end": 124.36
+  },
+  {
+   "text": "(Okay, okay)",
+   "start": 126.12,
+   "end": 127.14
+  }
+ ]
+}

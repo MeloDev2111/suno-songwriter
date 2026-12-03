@@ -6,18 +6,26 @@ Registro vivo. Lo más reciente, arriba.
 
 1. **Revisar con el análisis de Suno las lecciones de «salió en mayor aunque se pidió menor»** (ノイズ, 乗り遅れろ, へたくそ, Llegaste tarde v1a, Pinch Me): salen de la tonalidad de `analizar_audio.py`, que en Always Good no coincidió con la de Suno. Es gratis y sin créditos. Si Suno dice otra cosa, corregir la lección.
 2. **Escuchar y valorar Move On v2 (Borrowed Face) y Repítela** (reguetón), generadas por el MCP el 2026-12-02; ids en sus `notas.md`. Las dos tomas de Move On v2 duran lo mismo: al bajarlas, hay que decir cuál es cuál. Los créditos del mes se agotaron.
-3. **Guardar Como que no y Not Your Type** (las dos se quedan): el usuario sube las descargas en la próxima sesión. Not Your Type, favorita v1a. Luego, análisis, letra sincronizada y web. Valorar si Como que no va como recomendada 4.
-4. **Cumbia nueva, «No soy celoso»** (`docs/ideas.md`), con la voz y la instrumental de No me sale: cuando vuelva a haber créditos.
-5. **Fable (le quedan unos 3 USD):** guardarlo para analizar los resultados de los experimentos y del piloto, cuando haya datos nuevos.
-6. **Escuchar la letra sincronizada de 空を砕いて:** el puente no se alineó (sus dos líneas caen pegadas al segundo estribillo). Si molesta, borrar su `v1a.mp3.lyrics.json`.
-7. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
-8. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
-9. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Ya están Entre pisos, Dime con quién, Llegaste tarde, Bailo por ti, Still One y Te quedaste.
-10. **Sincronizar la letra de las tomas nuevas** (Not Your Type, Como que no, Move On, Repítela) al guardarlas, salvo las que vayan al archivo.
-11. **Comprobar de oído el inicio de la letra sincronizada de へたくそ v1a:** la estrofa arranca en el segundo 1 (en la B, a los 15 s).
-12. **Pasar el detector de Impeccable por la web:** no está instalado en este equipo y los cambios para el coreano no pasaron por él.
+3. **Cumbia nueva, «No soy celoso»** (`docs/ideas.md`), con la voz y la instrumental de No me sale: cuando vuelva a haber créditos.
+4. **Fable (le quedan unos 3 USD):** guardarlo para analizar los resultados de los experimentos y del piloto, cuando haya datos nuevos.
+5. **Escuchar la letra sincronizada de 空を砕いて:** el puente no se alineó (sus dos líneas caen pegadas al segundo estribillo). Si molesta, borrar su `v1a.mp3.lyrics.json`.
+6. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
+7. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
+8. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Ya están Entre pisos, Dime con quién, Llegaste tarde, Bailo por ti, Still One y Te quedaste.
+9. **Sincronizar la letra de las tomas nuevas** (Move On, Repítela) al guardarlas, salvo las que vayan al archivo.
+10. **Comprobar de oído el inicio de la letra sincronizada de へたくそ v1a:** la estrofa arranca en el segundo 1 (en la B, a los 15 s).
+11. **Pasar el detector de Impeccable por la web:** no está instalado en este equipo y los cambios para el coreano no pasaron por él.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-12-03 · Como que no y Not Your Type, guardadas
+
+- **Créditos renovados:** 100 (consultado en `account-usage`).
+- **Como que no no entra en las recomendadas:** según el usuario, todavía no está al nivel de las tres actuales.
+- **Tomas guardadas,** con análisis y letra sincronizada. Favoritas, según el usuario: **Como que no v1a** y **Not Your Type v1b**.
+- **La «A» y la «B» de la web estaban cruzadas respecto al MCP en las dos canciones:** la «A» de la web era v1b. La duración no las distinguía, porque coincidía casi al centésimo. Se emparejaron con los cortes de sección de `audio-analysis` y la letra sincronizada, y los archivos se nombran según el orden del MCP. La regla está en `guia-suno.md` (*Toma A y toma B*). La «A» que el usuario prefirió en Not Your Type el 2026-12-02 era la v1b.
+- **Not Your Type v1b, la favorita, salió en Fa menor según Suno,** y es la única que Suno etiqueta como K-pop. La hipótesis de que «en menor pierde el ánimo» no se cumplió aquí.
+- **Tonalidad de librosa frente a la de Suno:** no coincide en ninguna toma de Como que no, y sí en Not Your Type v1a. Es un dato más para el pendiente 1.
 
 ## 2026-12-02 · Revisión del flujo con Fable y capa de artistas
 

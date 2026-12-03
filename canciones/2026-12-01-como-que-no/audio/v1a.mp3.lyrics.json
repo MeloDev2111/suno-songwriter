@@ -1,0 +1,226 @@
+{
+ "model": "whisper-small",
+ "language": "es",
+ "lines": [
+  {
+   "text": "Tú en la cocina, yo en el balcón,",
+   "start": 1.66,
+   "end": 5.4
+  },
+  {
+   "text": "la misma casa, otra canción.",
+   "start": 5.4,
+   "end": 10.3
+  },
+  {
+   "text": "Saludaste a todos menos a mí,",
+   "start": 10.3,
+   "end": 12.58
+  },
+  {
+   "text": "te reíste fuerte pa' que te oyera,",
+   "start": 12.76,
+   "end": 14.94
+  },
+  {
+   "text": "y yo mirando el celular",
+   "start": 15.18,
+   "end": 17.0
+  },
+  {
+   "text": "como si alguien me escribiera.",
+   "start": 17.56,
+   "end": 19.94
+  },
+  {
+   "text": "Y cada vez que pasas cerca",
+   "start": 19.94,
+   "end": 22.46
+  },
+  {
+   "text": "se me olvida lo que decía...",
+   "start": 24.36,
+   "end": 29.02
+  },
+  {
+   "text": "Hagamos como que no,",
+   "start": 29.26,
+   "end": 31.72
+  },
+  {
+   "text": "como que no nos conocemos,",
+   "start": 32.06,
+   "end": 34.16
+  },
+  {
+   "text": "como que no me sé de memoria",
+   "start": 34.36,
+   "end": 35.96
+  },
+  {
+   "text": "el lunar que tienes en el cuello.",
+   "start": 36.22,
+   "end": 38.9
+  },
+  {
+   "text": "Hagamos como que no (como que no),",
+   "start": 39.2,
+   "end": 41.86
+  },
+  {
+   "text": "que somos buenos fingiendo:",
+   "start": 41.88,
+   "end": 43.68
+  },
+  {
+   "text": "tú haces que no me miras,",
+   "start": 43.96,
+   "end": 46.3
+  },
+  {
+   "text": "yo, que ya no te quiero.",
+   "start": 46.56,
+   "end": 58.84
+  },
+  {
+   "text": "Pusieron la que bailábamos",
+   "start": 58.84,
+   "end": 60.24
+  },
+  {
+   "text": "y tú saliste a fumar,",
+   "start": 60.42,
+   "end": 63.46
+  },
+  {
+   "text": "yo me la canté completa",
+   "start": 63.46,
+   "end": 64.82
+  },
+  {
+   "text": "pa' no tener que pensar.",
+   "start": 65.74,
+   "end": 68.02
+  },
+  {
+   "text": "Y cada vez que pasas cerca",
+   "start": 68.02,
+   "end": 70.42
+  },
+  {
+   "text": "se me olvida lo que decía...",
+   "start": 72.38,
+   "end": 77.04
+  },
+  {
+   "text": "Hagamos como que no,",
+   "start": 77.34,
+   "end": 79.76
+  },
+  {
+   "text": "como que no nos conocemos,",
+   "start": 79.88,
+   "end": 82.22
+  },
+  {
+   "text": "como que no me sé de memoria",
+   "start": 82.34,
+   "end": 84.0
+  },
+  {
+   "text": "el lunar que tienes en el cuello.",
+   "start": 84.36,
+   "end": 86.98
+  },
+  {
+   "text": "Hagamos como que no (como que no),",
+   "start": 87.0,
+   "end": 89.96
+  },
+  {
+   "text": "que somos buenos fingiendo:",
+   "start": 90.0,
+   "end": 91.7
+  },
+  {
+   "text": "tú haces que no me miras,",
+   "start": 92.06,
+   "end": 94.5
+  },
+  {
+   "text": "yo, que ya no te quiero.",
+   "start": 94.5,
+   "end": 97.7
+  },
+  {
+   "text": "Son las cuatro, ya no queda nadie,",
+   "start": 97.7,
+   "end": 100.36
+  },
+  {
+   "text": "solo tú y yo junto a la puerta,",
+   "start": 100.44,
+   "end": 102.94
+  },
+  {
+   "text": "me pides fuego, yo no fumo,",
+   "start": 103.0,
+   "end": 105.14
+  },
+  {
+   "text": "y busco igual en la chaqueta.",
+   "start": 105.2,
+   "end": 108.42
+  },
+  {
+   "text": "Hagamos como que sí,",
+   "start": 108.54,
+   "end": 111.08
+  },
+  {
+   "text": "como que nunca nos fuimos,",
+   "start": 111.08,
+   "end": 113.44
+  },
+  {
+   "text": "como que todavía me sé",
+   "start": 113.5,
+   "end": 115.18
+  },
+  {
+   "text": "el lunar que tienes en el cuello.",
+   "start": 115.76,
+   "end": 118.16
+  },
+  {
+   "text": "Hagamos como que sí (como que sí),",
+   "start": 118.2,
+   "end": 121.16
+  },
+  {
+   "text": "que somos buenos fingiendo:",
+   "start": 121.18,
+   "end": 122.9
+  },
+  {
+   "text": "tú haces que fue sin querer,",
+   "start": 123.2,
+   "end": 125.08
+  },
+  {
+   "text": "yo, que no lo estaba esperando.",
+   "start": 125.1,
+   "end": 127.86
+  },
+  {
+   "text": "Como que no... (como que sí)",
+   "start": 128.64,
+   "end": 132.34
+  },
+  {
+   "text": "Como que no...",
+   "start": 132.7,
+   "end": 134.12
+  }
+ ]
+}
