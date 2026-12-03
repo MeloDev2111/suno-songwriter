@@ -11,7 +11,7 @@ La historia canción a canción está en el `notas.md` de cada una, y lo de las 
 ## 1. Reglas comunes
 
 ### Formato
-- **Estilo:** en inglés, sin nombres de artistas, bandas ni canciones; 1 o 2 géneros; 300 caracteres como máximo; orden orientativo `ánimo + género, instrumentos clave, tempo, voz, producción`. `[R]`
+- **Estilo:** en inglés, sin nombres de artistas, bandas ni canciones; 1 o 2 géneros; 300 caracteres como máximo en la web (por el MCP se aceptan 1000: no recortar algo que funcionó solo para cumplir los 300, como pasó en Move On v3); orden orientativo `ánimo + género, instrumentos clave, tempo, voz, producción`. `[R]`
 - **Describir la grabación en positivo** (`close-mic'd vocal`, `small room`, `tape-saturated`), no pedir que «suene real». `[H · n=varias]`
 - **Nada en negativo dentro del estilo** (con `no autotune`, Suno se queda con *autotune*). Lo negativo va en `negative_style` (MCP) o Exclude Styles. `[H · 0 casos propios]`
 - **Letra:** etiquetas entre corchetes (`[Verse 1]`, `[Chorus]`, `[Bridge]`, `[End]`), indicaciones breves en la etiqueta con moderación, paréntesis para ecos o coros, versos de largo parecido, nada que no se cante, 3000 caracteres como máximo. `[R]`
@@ -102,7 +102,7 @@ Bailo por ti (v1 y v3) y A ver si aguantas: el 6/8 llegó a salir, pero nunca so
 | dance-punk en español | Entre pisos | muy mal: estilo gastado por la IA, voz inexpresiva y medio hablada. `[A]` |
 | pop rock latino | Esta noche no | por debajo de lo esperado: voz femenina expuesta y aguda. Confirma P2. `[A]` |
 | soul en inglés | Call It Even | gustó como experimento; el tema no sostuvo. `[A]` |
-| electro house | Louder Than My Head | por valorar: P1 con voz femenina como gancho, *drops* instrumentales, 126 BPM y una sola palabra de intensidad. |
+| electro house | Louder Than My Head | aceptable al primer intento (P1, voz femenina como gancho, 126 BPM, una sola palabra de intensidad), aunque el drop tarda. Una v2 con drop temprano y gancho acotado gustó menos. `[A]` |
 
 ## 4. Artistas
 Una capa sobre las fichas, a partir de lo que funcionó: **un artista fija un sonido probado y define qué varía**, para hacer varias canciones con la misma identidad sin caer en la copia (la lección de Dime con quién).

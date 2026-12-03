@@ -85,5 +85,6 @@ Sustituye a Se me nota (borrada). **Tema:** admitir los celos sin admitirlos: «
 
 ## Borrowed Face: temas en cola
 
-- **Envidia del mejor amigo:** alegrarte en público por su éxito y odiarlo un poco en privado (propuesta de la IA, no elegida para Move On).
+- ~~**Envidia del mejor amigo**~~: retirada por el usuario (2026-12-03); no volver a proponerla.
+- **Leave It on Read** y **Small Talk** (Borrowed Face, propuestas el 2026-12-03 y no elegidas): la rabia contigo mismo por seguir mirando si te escribió alguien que ya pasó, y hablar del clima mientras por dentro gritas.
 - **Estado:** sin usar.

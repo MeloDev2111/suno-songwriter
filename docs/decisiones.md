@@ -5,19 +5,40 @@ Registro vivo. Lo más reciente, arriba.
 ## Pendientes (próximos pasos)
 
 1. **Revisar con el análisis de Suno las lecciones de «salió en mayor aunque se pidió menor»** (ノイズ, 乗り遅れろ, へたくそ, Llegaste tarde v1a, Pinch Me): salen de la tonalidad de `analizar_audio.py`, que en Always Good no coincidió con la de Suno. Es gratis y sin créditos. Si Suno dice otra cosa, corregir la lección.
-2. **Escuchar y valorar Move On v3 (Borrowed Face) y Louder Than My Head (electro house),** generadas por el MCP el 2026-12-03; ids en sus `notas.md`. Al guardar las descargas, emparejar las tomas como dice *Toma A y toma B* en `guia-suno.md`. Si Move On v3 no convence, va al archivo con la v2a. Créditos: 70.
-3. **Una K-pop nueva que llegue al nivel de Same Pose,** el estándar del género según el usuario. Not Your Type y Still One, las dos alegres sobre *TT*, quedaron por debajo y están en el archivo. Partir de lo que funcionó en Same Pose (lo-fi, voz aireada dentro de la mezcla, coros en unísono).
-4. **Cumbia nueva, «No soy celoso»** (`docs/ideas.md`), con la voz y la instrumental de No me sale: cuando vuelva a haber créditos.
-5. **Fable (le quedan unos 3 USD):** guardarlo para analizar los resultados de los experimentos y del piloto, cuando haya datos nuevos.
-6. **Escuchar la letra sincronizada de 空を砕いて:** el puente no se alineó (sus dos líneas caen pegadas al segundo estribillo). Si molesta, borrar su `v1a.mp3.lyrics.json`.
-7. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
-8. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
-9. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Ya están Entre pisos, Dime con quién, Llegaste tarde, Bailo por ti, Still One y Te quedaste.
-10. **Sincronizar la letra de la favorita** de las tomas nuevas (Move On v3, Louder Than My Head) al guardarlas, salvo si van al archivo.
-11. **Comprobar de oído el inicio de la letra sincronizada de へたくそ v1a:** la estrofa arranca en el segundo 1 (en la B, a los 15 s).
-12. **Pasar el detector de Impeccable por la web:** no está instalado en este equipo y los cambios para el coreano no pasaron por él.
+2. **Una K-pop nueva que llegue al nivel de Same Pose,** el estándar del género según el usuario. Not Your Type y Still One, las dos alegres sobre *TT*, quedaron por debajo y están en el archivo. Partir de lo que funcionó en Same Pose (lo-fi, voz aireada dentro de la mezcla, coros en unísono).
+3. **Cumbia nueva, «No soy celoso»** (`docs/ideas.md`), con la voz y la instrumental de No me sale. Pendiente de un arreglo para los metales, que sonaron sintéticos en Se me nota v2.
+4. **Fable (le quedan unos 3 USD):** guardarlo para analizar los resultados de los experimentos y del piloto, cuando haya datos nuevos.
+5. **Escuchar la letra sincronizada de 空を砕いて:** el puente no se alineó (sus dos líneas caen pegadas al segundo estribillo). Si molesta, borrar su `v1a.mp3.lyrics.json`.
+6. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
+7. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
+8. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Ya están Entre pisos, Dime con quién, Llegaste tarde, Bailo por ti, Still One y Te quedaste.
+9. **Comprobar de oído el inicio de la letra sincronizada de へたくそ v1a:** la estrofa arranca en el segundo 1 (en la B, a los 15 s).
+10. **Pasar el detector de Impeccable por la web:** no está instalado en este equipo y los cambios para el coreano no pasaron por él.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-12-03 · Sleep It Off, guardada; sonido fijo de Borrowed Face
+
+- **Aceptable; favorita, la v1b** (la «B» de la web): el coro pega más y tiene más la vibra de la banda. La voz está casi al mismo nivel en las dos (la A, algo más limpia). Solo la v1b lleva letra sincronizada.
+- **El estilo de Pinch Me v1a, tal cual por el MCP, pasa a ser el *Sonido fijo* de Borrowed Face:** la voz salió cerca de Pinch Me en las dos tomas, y el ritmo no se perdió como en Move On v3.
+
+## 2026-12-03 · Louder Than My Head se queda con la v1b
+
+- **La v2 no gustó tanto** (drop temprano y gancho acotado): se queda la v1b, que entra al catálogo sin letra sincronizada (el EDM va con voz cortada). `suno.md` vuelve a la letra de la v1.
+- **Lección:** los ajustes razonados (drop antes, menos repetición) no garantizan una toma mejor. Con un género nuevo, una buena primera toma puede valer más que su iteración.
+
+## 2026-12-03 · Sleep It Off, tercera canción de Borrowed Face
+
+- **La envidia del mejor amigo, retirada** por el usuario: no volver a proponerla.
+- **Tema elegido por la IA** (a pedido del usuario) entre *Sleep It Off*, *Leave It on Read* y *Small Talk*. Ganó *Sleep It Off*, rabia sin motivo a las tres de la mañana: es el territorio de la banda y no es otra canción de ex.
+- **Estilo: el que Suno escribió para Pinch Me v1a,** tal cual por el MCP (373 caracteres), con voces que responden en vez de gritos, sin *minor-key* y a 130 BPM. **El tope de 300 caracteres no se aplica por el MCP,** que acepta 1000: recortar por él probablemente le costó el ritmo a Move On v3.
+- Generada: 10 créditos, quedan 50.
+
+## 2026-12-03 · Move On se queda con la v2; Louder Than My Head v2
+
+- **Move On v3:** la voz salió mucho más cerca de Pinch Me, pero el ritmo y el resto gustaron más en la v2. Move On se queda en el catálogo con la v2a; no hay v4. **Error de método:** la v3 cambió dos cosas (la voz y quitar `psychedelic edge`), así que no se sabe qué movió el ritmo.
+- **Louder Than My Head:** aceptable en el primer intento. Pero el drop tardaba, el gancho sonaba 7 veces, y gustó más la voz de la A y la producción de la B. La v2 (generada, 10 créditos) adelanta el primer drop a antes de la estrofa, deja el gancho una vez por estribillo y hace instrumentales los demás drops.
+- **Corrección del usuario:** Pink Now y Pinch Me (las recomendadas 1 y 2) salieron muy buenas al primer intento, así que Louder Than My Head no es el mejor primer intento de un género nuevo. **Patrón:** los tres son P1 (inglés, voz dentro de la mezcla). Los primeros intentos que fallan se concentran en P2 (español, voz expuesta). Esto refuerza el perfil P1 de la guía.
 
 ## 2026-12-03 · Hoy te lo digo, guardada
 

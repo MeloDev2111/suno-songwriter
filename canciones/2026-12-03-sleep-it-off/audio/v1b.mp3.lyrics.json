@@ -1,0 +1,181 @@
+{
+ "model": "whisper-small",
+ "language": "en",
+ "lines": [
+  {
+   "text": "Three a.m., the fridge is humming,",
+   "start": 15.54,
+   "end": 17.32
+  },
+  {
+   "text": "the neighbor's dog gave up an hour ago,",
+   "start": 18.0,
+   "end": 20.66
+  },
+  {
+   "text": "I'm counting cracks across the ceiling",
+   "start": 22.42,
+   "end": 24.3
+  },
+  {
+   "text": "like they owe me something I should know.",
+   "start": 25.0,
+   "end": 28.52
+  },
+  {
+   "text": "Nothing happened, nothing's wrong,",
+   "start": 28.52,
+   "end": 31.82
+  },
+  {
+   "text": "so why's my jaw been clenched so long?",
+   "start": 31.96,
+   "end": 35.74
+  },
+  {
+   "text": "Sleep it off (sleep it off), that's what you said,",
+   "start": 35.74,
+   "end": 38.88
+  },
+  {
+   "text": "then you rolled over in the bed.",
+   "start": 38.88,
+   "end": 40.88
+  },
+  {
+   "text": "I'm not sad and I'm not drunk,",
+   "start": 40.88,
+   "end": 43.06
+  },
+  {
+   "text": "I'm just mad at the moon for staying up.",
+   "start": 43.5,
+   "end": 46.78
+  },
+  {
+   "text": "Wide awake,",
+   "start": 46.9,
+   "end": 48.34
+  },
+  {
+   "text": "I flip the pillow for the cold side's sake.",
+   "start": 48.8,
+   "end": 53.18
+  },
+  {
+   "text": "I could yell into the hallway,",
+   "start": 57.92,
+   "end": 59.96
+  },
+  {
+   "text": "I could write it down and burn the page,",
+   "start": 61.22,
+   "end": 64.32
+  },
+  {
+   "text": "but what would the page even say?",
+   "start": 64.6,
+   "end": 67.94
+  },
+  {
+   "text": "\"Dear nobody, I'm mad. Okay.\"",
+   "start": 67.94,
+   "end": 71.8
+  },
+  {
+   "text": "Nothing happened, nothing's wrong,",
+   "start": 71.98,
+   "end": 75.28
+  },
+  {
+   "text": "so why's my jaw been clenched so long?",
+   "start": 75.38,
+   "end": 79.12
+  },
+  {
+   "text": "Sleep it off (sleep it off), that's what you said,",
+   "start": 79.14,
+   "end": 82.26
+  },
+  {
+   "text": "then you rolled over in the bed.",
+   "start": 82.34,
+   "end": 84.26
+  },
+  {
+   "text": "I'm not sad and I'm not drunk,",
+   "start": 84.26,
+   "end": 86.4
+  },
+  {
+   "text": "I'm just mad at the moon for staying up.",
+   "start": 86.76,
+   "end": 90.12
+  },
+  {
+   "text": "Wide awake,",
+   "start": 90.12,
+   "end": 91.9
+  },
+  {
+   "text": "I flip the pillow for the cold side's sake.",
+   "start": 92.16,
+   "end": 108.34
+  },
+  {
+   "text": "Blue light creeping through the blinds,",
+   "start": 108.34,
+   "end": 111.38
+  },
+  {
+   "text": "first bus coughing down the road,",
+   "start": 111.54,
+   "end": 114.98
+  },
+  {
+   "text": "maybe mad is just a tired thing",
+   "start": 115.04,
+   "end": 118.88
+  },
+  {
+   "text": "that doesn't know where else to go.",
+   "start": 119.12,
+   "end": 122.34
+  },
+  {
+   "text": "Sleep it off (sleep it off), that's what you said,",
+   "start": 122.36,
+   "end": 125.46
+  },
+  {
+   "text": "then you rolled over in the bed.",
+   "start": 125.46,
+   "end": 127.42
+  },
+  {
+   "text": "I'm not sad and I'm not drunk,",
+   "start": 127.42,
+   "end": 129.7
+  },
+  {
+   "text": "I'm just mad at the sun for coming up.",
+   "start": 129.7,
+   "end": 133.38
+  },
+  {
+   "text": "Wide awake,",
+   "start": 133.78,
+   "end": 135.16
+  },
+  {
+   "text": "maybe I'll sleep it off, for the morning's sake.",
+   "start": 135.28,
+   "end": 141.48
+  },
+  {
+   "text": "(sleep it off)",
+   "start": 141.86,
+   "end": 146.74
+  }
+ ]
+}

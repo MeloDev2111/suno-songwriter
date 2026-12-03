@@ -2,7 +2,7 @@
 
 > Identidad musical ficticia y original. Hereda las reglas de P1 y de la ficha *Inglés atmosférico* (`guia-suno.md`); aquí va solo lo propio. Aprobada por el usuario el 2026-12-02 (eligió el nombre entre dos).
 
-- **Estado:** en prueba (1 canción)
+- **Estado:** en prueba (Pinch Me, Move On y Sleep It Off)
 - **Perfil de voz:** P1 · **Familia:** inglés atmosférico (emo punk)
 - **Nace de:** Pinch Me (recomendada 2)
 
@@ -13,9 +13,9 @@ Una banda de emo punk con un borde psicodélico que canta lo que pasa por dentro
 Cuarteto: voz principal (masculina, tensa, dentro de la mezcla), guitarra (arpegios limpios que se vuelven fuzz), bajo melódico y batería en vivo. Los coros gritados del gancho los hacen los cuatro.
 
 ## Sonido fijo
-El estilo de Pinch Me con tres ajustes: sin `minor key` (salió en mayor y gustó), 130 BPM para que quede cerca de 140 (v6-mini aceleró a 152) y voces que responden en vez de `gang shouts` (en Move On v1, los gritos la llevaron al emo metal).
+El estilo que Suno escribió para Pinch Me v1a (la favorita), usado tal cual por el MCP, con tres ajustes: voces que responden en vez de `gang shouts` (en Move On v1, los gritos la llevaron al emo metal), sin `minor-key` (Pinch Me salió en mayor y gustó) y 130 BPM para que quede cerca de 140 (v6-mini acelera). Probado en Sleep It Off (2026-12-03). Pasa de 300 caracteres a propósito: por el MCP se aceptan 1000, y recortarlo (Move On v3, sin `psychedelic edge`) cambió el ritmo.
 ```
-restless bittersweet emo punk, psychedelic edge, 130 BPM, twinkly clean guitars into fuzz on the chorus, phaser and tape delay, driving live drums, melodic bass, strained male vocals sitting in the mix, backing voices answer the hook, small-room tape-saturated recording
+Emo punk, small-room tape-saturated recording with a psychedelic edge from phaser and tape delay; twinkly clean guitars into fuzz on the chorus, melodic bass and driving live drums; strained male vocals hushed and close-mic, climbing through a wide range into top notes while sitting in the mix, with backing voices answering the hook; restless bittersweet drive at 130 BPM
 ```
 - **Los gritos, acotados:** nunca en el intro ni en el outro; el gancho entre paréntesis y sin exclamación, salvo que una canción pida un grito puntual.
 - **Vocal gender:** Male
@@ -37,4 +37,6 @@ restless bittersweet emo punk, psychedelic edge, 130 BPM, twinkly clean guitars 
 |---|---|---|---|
 | Pinch Me | recomendada 2 | — (origen) | salió a 152 BPM y en mayor pidiendo 140 y menor; gustó igual |
 | Move On v1 | descartada | ánimo *defiant*, gritos en el intro y en cada gancho | los gritos, casi guturales, la sacaron de la línea de Pinch Me: sonó a emo metal |
-| Move On v2 | por decidir (favorita v2a) | *restless* y voces que responden, sin gritos en el intro ni en el outro | sin el metal y menos IA, pero la voz no es la de Pinch Me: aquella venía del estilo que reescribió Variety (*hushed and close-mic, climbing … into top notes*), no del prompt |
+| Move On v2 | catálogo (favorita v2a) | *restless* y voces que responden, sin gritos en el intro ni en el outro | sin el metal y menos IA, pero la voz no es la de Pinch Me: aquella venía del estilo que reescribió Variety (*hushed and close-mic, climbing … into top notes*), no del prompt |
+| Sleep It Off | catálogo (favorita v1b) | el estilo de Pinch Me v1a tal como lo escribió Suno (373 caracteres), con voces que responden, sin *minor-key* y a 130 BPM | aceptable; voz cerca de Pinch Me en las dos tomas; la B, con el coro más impactante y más vibra de la banda. **Este estilo pasa a ser el sonido fijo** |
+| Move On v3 | no se baja | la voz de Pinch Me (*hushed close-mic, climbing into top notes*) y sin `psychedelic edge` | **la voz funcionó**, pero el ritmo gustó más en la v2. ¿Por quitar `psychedelic edge`? |
