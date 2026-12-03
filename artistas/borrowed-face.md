@@ -37,4 +37,4 @@ restless bittersweet emo punk, psychedelic edge, 130 BPM, twinkly clean guitars 
 |---|---|---|---|
 | Pinch Me | recomendada 2 | — (origen) | salió a 152 BPM y en mayor pidiendo 140 y menor; gustó igual |
 | Move On v1 | descartada | ánimo *defiant*, gritos en el intro y en cada gancho | los gritos, casi guturales, la sacaron de la línea de Pinch Me: sonó a emo metal |
-| Move On v2 | por valorar | *restless* y voces que responden, sin gritos en el intro ni en el outro | — |
+| Move On v2 | por decidir (favorita v2a) | *restless* y voces que responden, sin gritos en el intro ni en el outro | sin el metal y menos IA, pero la voz no es la de Pinch Me: aquella venía del estilo que reescribió Variety (*hushed and close-mic, climbing … into top notes*), no del prompt |

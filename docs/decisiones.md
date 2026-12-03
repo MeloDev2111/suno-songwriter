@@ -5,18 +5,37 @@ Registro vivo. Lo más reciente, arriba.
 ## Pendientes (próximos pasos)
 
 1. **Revisar con el análisis de Suno las lecciones de «salió en mayor aunque se pidió menor»** (ノイズ, 乗り遅れろ, へたくそ, Llegaste tarde v1a, Pinch Me): salen de la tonalidad de `analizar_audio.py`, que en Always Good no coincidió con la de Suno. Es gratis y sin créditos. Si Suno dice otra cosa, corregir la lección.
-2. **Escuchar y valorar Move On v2 (Borrowed Face) y Repítela** (reguetón), generadas por el MCP el 2026-12-02; ids en sus `notas.md`. Las dos tomas de Move On v2 duran lo mismo: al bajarlas, hay que decir cuál es cuál. Los créditos del mes se agotaron.
-3. **Cumbia nueva, «No soy celoso»** (`docs/ideas.md`), con la voz y la instrumental de No me sale: cuando vuelva a haber créditos.
-4. **Fable (le quedan unos 3 USD):** guardarlo para analizar los resultados de los experimentos y del piloto, cuando haya datos nuevos.
-5. **Escuchar la letra sincronizada de 空を砕いて:** el puente no se alineó (sus dos líneas caen pegadas al segundo estribillo). Si molesta, borrar su `v1a.mp3.lyrics.json`.
-6. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
-7. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
-8. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Ya están Entre pisos, Dime con quién, Llegaste tarde, Bailo por ti, Still One y Te quedaste.
-9. **Sincronizar la letra de las tomas nuevas** (Move On, Repítela) al guardarlas, salvo las que vayan al archivo.
-10. **Comprobar de oído el inicio de la letra sincronizada de へたくそ v1a:** la estrofa arranca en el segundo 1 (en la B, a los 15 s).
-11. **Pasar el detector de Impeccable por la web:** no está instalado en este equipo y los cambios para el coreano no pasaron por él.
+2. **Escuchar y valorar Move On v3 (Borrowed Face) y Louder Than My Head (electro house),** generadas por el MCP el 2026-12-03; ids en sus `notas.md`. Al guardar las descargas, emparejar las tomas como dice *Toma A y toma B* en `guia-suno.md`. Si Move On v3 no convence, va al archivo con la v2a. Créditos: 70.
+3. **Una K-pop nueva que llegue al nivel de Same Pose,** el estándar del género según el usuario. Not Your Type y Still One, las dos alegres sobre *TT*, quedaron por debajo y están en el archivo. Partir de lo que funcionó en Same Pose (lo-fi, voz aireada dentro de la mezcla, coros en unísono).
+4. **Cumbia nueva, «No soy celoso»** (`docs/ideas.md`), con la voz y la instrumental de No me sale: cuando vuelva a haber créditos.
+5. **Fable (le quedan unos 3 USD):** guardarlo para analizar los resultados de los experimentos y del piloto, cuando haya datos nuevos.
+6. **Escuchar la letra sincronizada de 空を砕いて:** el puente no se alineó (sus dos líneas caen pegadas al segundo estribillo). Si molesta, borrar su `v1a.mp3.lyrics.json`.
+7. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
+8. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
+9. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Ya están Entre pisos, Dime con quién, Llegaste tarde, Bailo por ti, Still One y Te quedaste.
+10. **Sincronizar la letra de la favorita** de las tomas nuevas (Move On v3, Louder Than My Head) al guardarlas, salvo si van al archivo.
+11. **Comprobar de oído el inicio de la letra sincronizada de へたくそ v1a:** la estrofa arranca en el segundo 1 (en la B, a los 15 s).
+12. **Pasar el detector de Impeccable por la web:** no está instalado en este equipo y los cambios para el coreano no pasaron por él.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-12-03 · Hoy te lo digo, guardada
+
+- **Aceptable, con cosas que afinar;** la base y el beat funcionaron. Favorita, la v1b (la «B» de la web): suena más natural, y la A tiene detalles en la voz que delatan la IA. El reguetón romántico con autotune suma un caso más en la ficha del urbano.
+- **Letra sincronizada, solo en la favorita** (propuesta del usuario, para ahorrar): pasa a ser la regla para todas las canciones (`paquete-cancion.md`). Las demás tomas se ven por secciones en la web.
+
+## 2026-12-03 · Move On v3, Not Your Type al archivo y Louder Than My Head
+
+- **Move On v2:** mucho mejor que la v1 (sin la voz de metal, menos IA), pero la voz no se parece a la de Pinch Me. Favorita, la v2a, guardada con su análisis y su letra. **Diagnóstico:** la voz de Pinch Me salió del estilo que reescribió Variety en la web (*hushed and close-mic, climbing … into top notes*), no del prompt. **Move On v3,** con solo ese cambio en la voz: es la última generación permitida.
+- **Not Your Type, al archivo:** no pasó el último filtro del usuario. Same Pose queda como el estándar del K-pop, y una K-pop nueva a ese nivel pasa a pendientes.
+- **Louder Than My Head, electro house** (propuesta de la IA, generada por el MCP): perfil P1, voz femenina aireada como gancho y *drops* instrumentales. Acotado contra «rápido, denso y brillante = IA»: 126 BPM y una sola palabra de intensidad. Tema: salir a bailar para que algo suene más fuerte que tu cabeza.
+- Créditos: de 90 a 70.
+
+## 2026-12-03 · Repítela, al archivo; Hoy te lo digo, generada
+
+- **Repítela:** gustó más la v1b (esta vez la «B» de la web sí era la v1b; las duraciones se distinguían). La letra no ayudó: *repítela* sonaba 9 veces, demasiado incluso para un reguetón. Se guardan las tomas, con análisis y sin letra sincronizada, y va al archivo (decisión del usuario).
+- **Hoy te lo digo,** la sustituta. El usuario delegó en la IA el tema y la generación. Mismo estilo, palabra por palabra, y un tema nuevo: querer a tu mejor amiga y decírselo esta noche. Con un tope de repetición: el gancho, como mucho dos veces por estribillo, y una autocorrección como en No me sale. Generada por el MCP: 10 créditos, quedan 90.
+- **Regla corregida:** la «A» y la «B» de la web no van siempre cruzadas respecto al MCP; a veces sí y a veces no. Si las duraciones se separan más de medio segundo, deciden ellas; si no, las secciones de `audio-analysis`.
 
 ## 2026-12-03 · Como que no y Not Your Type, guardadas
 

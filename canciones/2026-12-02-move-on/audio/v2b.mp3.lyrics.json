@@ -1,0 +1,186 @@
+{
+ "model": "whisper-small",
+ "language": "en",
+ "lines": [
+  {
+   "text": "Walking home the long way round,",
+   "start": 14.16,
+   "end": 16.26
+  },
+  {
+   "text": "'cause the short way goes right past your door,",
+   "start": 17.08,
+   "end": 19.94
+  },
+  {
+   "text": "the bakery, the bus, the bar,",
+   "start": 20.68,
+   "end": 23.2
+  },
+  {
+   "text": "every street in this whole town",
+   "start": 23.22,
+   "end": 25.04
+  },
+  {
+   "text": "is keeping score.",
+   "start": 25.4,
+   "end": 28.32
+  },
+  {
+   "text": "Every corner, every light,",
+   "start": 28.32,
+   "end": 31.5
+  },
+  {
+   "text": "somebody turn them off tonight.",
+   "start": 31.72,
+   "end": 36.02
+  },
+  {
+   "text": "Move on (move on), that's what they say,",
+   "start": 36.22,
+   "end": 39.38
+  },
+  {
+   "text": "so I'd move the whole city away.",
+   "start": 39.46,
+   "end": 43.1
+  },
+  {
+   "text": "Rip up the streets, sell off the park,",
+   "start": 43.1,
+   "end": 45.8
+  },
+  {
+   "text": "I know every place you left a mark.",
+   "start": 46.22,
+   "end": 50.3
+  },
+  {
+   "text": "Move on (move on), I'm trying, I swear,",
+   "start": 50.48,
+   "end": 53.92
+  },
+  {
+   "text": "but you left your face everywhere.",
+   "start": 54.0,
+   "end": 59.52
+  },
+  {
+   "text": "Your friends still wave like nothing's wrong,",
+   "start": 59.52,
+   "end": 64.38
+  },
+  {
+   "text": "the corner store got a brand-new sign,",
+   "start": 64.58,
+   "end": 68.06
+  },
+  {
+   "text": "I'm mad they changed it, mad it stayed,",
+   "start": 68.06,
+   "end": 71.86
+  },
+  {
+   "text": "mad at a city doing fine.",
+   "start": 71.86,
+   "end": 75.1
+  },
+  {
+   "text": "Every corner, every light,",
+   "start": 75.1,
+   "end": 78.1
+  },
+  {
+   "text": "somebody turn them off tonight.",
+   "start": 78.14,
+   "end": 82.34
+  },
+  {
+   "text": "Move on (move on), that's what they say,",
+   "start": 82.36,
+   "end": 85.72
+  },
+  {
+   "text": "so I'd move the whole city away.",
+   "start": 85.76,
+   "end": 89.36
+  },
+  {
+   "text": "Rip up the streets, sell off the park,",
+   "start": 89.36,
+   "end": 92.38
+  },
+  {
+   "text": "I know every place you left a mark.",
+   "start": 92.54,
+   "end": 96.56
+  },
+  {
+   "text": "Move on (move on), I'm trying, I swear,",
+   "start": 96.72,
+   "end": 100.04
+  },
+  {
+   "text": "but you left your face everywhere.",
+   "start": 100.22,
+   "end": 107.94
+  },
+  {
+   "text": "Up on the roof the town's a map,",
+   "start": 107.94,
+   "end": 110.54
+  },
+  {
+   "text": "every light's a place you've been.",
+   "start": 110.54,
+   "end": 113.86
+  },
+  {
+   "text": "I could blow them out like candles,",
+   "start": 113.86,
+   "end": 117.32
+  },
+  {
+   "text": "make a wish... and stay again.",
+   "start": 117.32,
+   "end": 121.4
+  },
+  {
+   "text": "Move on (move on), that's what they say,",
+   "start": 121.4,
+   "end": 124.78
+  },
+  {
+   "text": "so I'd move the whole city away.",
+   "start": 124.78,
+   "end": 128.32
+  },
+  {
+   "text": "Rip up the streets, sell off the park,",
+   "start": 128.32,
+   "end": 131.12
+  },
+  {
+   "text": "I know every place you left a mark.",
+   "start": 131.3,
+   "end": 135.52
+  },
+  {
+   "text": "Move on (move on), I'm packing, I swear,",
+   "start": 135.6,
+   "end": 139.18
+  },
+  {
+   "text": "just one more walk past everywhere.",
+   "start": 139.22,
+   "end": 143.92
+  },
+  {
+   "text": "(move on)",
+   "start": 146.56,
+   "end": 148.34
+  }
+ ]
+}

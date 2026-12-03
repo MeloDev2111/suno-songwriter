@@ -9,7 +9,7 @@ Move On
 
 ## Estilo
 ```
-restless bittersweet emo punk, psychedelic edge, 130 BPM, twinkly clean guitars into fuzz on the chorus, phaser and tape delay, driving live drums, melodic bass, strained male vocals sitting in the mix, backing voices answer the hook, small-room tape-saturated recording
+restless bittersweet emo punk, 130 BPM, twinkly clean guitars into fuzz on the chorus, phaser and tape delay, driving live drums, melodic bass, strained male vocals, hushed close-mic, climbing into top notes, sitting in the mix, backing voices answer the hook, small-room tape-saturated recording
 ```
 
 ## Opciones avanzadas

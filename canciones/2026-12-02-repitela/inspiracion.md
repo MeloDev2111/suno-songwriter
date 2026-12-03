@@ -5,6 +5,7 @@
 - **Modo:** charla; tema propuesto por la IA a pedido del usuario (otro tema para el reguetón que ya sonaba bien)
 - **Género:** reggaeton
 - **Fecha:** 2026-12-02
+- **Estado:** archivo. Según el usuario, la letra no ayudó: repetía *repítela* en exceso, incluso para un reguetón. La sustituye Hoy te lo digo (2026-12-03), con el mismo estilo
 
 ## Referencias
 | Canción · artista (año; créditos) | Fuente | Qué se pudo recuperar | Papel y qué tomamos |

@@ -5,6 +5,7 @@
 - **Modo:** referencias, nivel A (sin audio). Sustituye a Still One, que pasó al archivo: el usuario pidió otra K-pop sobre *TT* que sí se parezca a la referencia. El tema y lo musical los decidió la IA
 - **Género:** K-pop
 - **Fecha:** 2026-12-01
+- **Estado:** archivo. No pasó el último filtro de valoración del usuario (2026-12-03). La K-pop que marca el estándar del género en el catálogo es Same Pose
 
 ## Referencias
 | Canción · artista (año; créditos) | Fuente | Qué se pudo recuperar | Papel y qué tomamos |

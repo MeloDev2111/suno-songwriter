@@ -77,16 +77,17 @@ Vuelta entera, Nunca la mano, Casualidad, Que no pase nada.
 - Gustó la voz suave y sedosa; la ronca no encajó. `[A]`
 
 ### K-pop · P1 · probada
-Same Pose y Not Your Type (catálogo), Still One (archivo).
-- **Plantillas:** `canciones/2026-11-29-same-pose/suno.md` (oscura, Baltimore club) y `canciones/2026-12-01-not-your-type/suno.md` (alegre, en mayor). Not Your Type se acercó más a *TT* al cambiar la instrumental, aunque todavía le falta algo. `[A]`
+Same Pose (catálogo; el estándar del género según el usuario), Not Your Type y Still One (archivo).
+- **Plantillas:** `canciones/2026-11-29-same-pose/suno.md` (oscura, Baltimore club) y `canciones/2026-12-01-not-your-type/suno.md` (alegre, en mayor; archivo). Not Your Type se acercó más a *TT* al cambiar la instrumental, pero no pasó el último filtro: las dos K-pop alegres sobre *TT* quedaron por debajo de Same Pose. `[H · n=2]`
 - Lo-fi, voz aireada dentro de la mezcla y coros en unísono funcionaron (Same Pose). `[A]`
 - Si la referencia es alegre, `major key` explícito (Still One salió en menor y oscura). `[A]`
 - Gancho corto, como mucho dos veces por estribillo (`oficio-letra.md`). `[A]`
 - Si el estilo trae *clipped* o *staccato*, contar con efectos de voz (repeticiones, boca). `[A · (Variety)]`
 
 ### Urbano en español · P2 · probada
-Como que no (catálogo, muy buen resultado). Que se entere y Ridículo (borradas: la voz sonó a IA). Tu mamá ya me quiere (borrada: falló el tema de la letra, no el sonido). Repítela, por valorar.
+Como que no (catálogo, muy buen resultado). Que se entere y Ridículo (borradas: la voz sonó a IA). Tu mamá ya me quiere (borrada: falló el tema de la letra, no el sonido). Repítela (archivo: gustó el sonido, la letra repetía de más). Hoy te lo digo (catálogo: aceptable, buena base; la B, más natural).
 - **Plantillas:** `canciones/2026-12-01-como-que-no/suno.md` (sesión, dembow electrónico) y `canciones/2026-12-02-repitela/suno.md` (reguetón romántico de los 2010, el estilo de Tu mamá ya me quiere).
+- **Repetición en el reguetón:** el coro se repite, pero no la misma orden en cada verso. Repítela dijo *repítela* 9 veces y al usuario le pareció excesivo. El tope del K-pop también vale aquí: el gancho, como mucho 2 veces por estribillo. `[H · n=2: Still One, Repítela]`
 - **Voz con autotune,** que es parte del género: con ella, la voz dejó de sonar a IA en las tres generaciones que la llevaban (Como que no y las dos de Tu mamá). `[R · n=3, 2 en contra sin autotune]`
 - **Si el sonido gustó y la letra no, se cambia el tema, no solo las palabras** (Tu mamá v2 redujo la palabra repetida y siguió sin convencer). `[A]`
 - Pedir la base del género (dembow, 808), no *dance-pop*. `[H · n=2]`
@@ -101,6 +102,7 @@ Bailo por ti (v1 y v3) y A ver si aguantas: el 6/8 llegó a salir, pero nunca so
 | dance-punk en español | Entre pisos | muy mal: estilo gastado por la IA, voz inexpresiva y medio hablada. `[A]` |
 | pop rock latino | Esta noche no | por debajo de lo esperado: voz femenina expuesta y aguda. Confirma P2. `[A]` |
 | soul en inglés | Call It Even | gustó como experimento; el tema no sostuvo. `[A]` |
+| electro house | Louder Than My Head | por valorar: P1 con voz femenina como gancho, *drops* instrumentales, 126 BPM y una sola palabra de intensidad. |
 
 ## 4. Artistas
 Una capa sobre las fichas, a partir de lo que funcionó: **un artista fija un sonido probado y define qué varía**, para hacer varias canciones con la misma identidad sin caer en la copia (la lección de Dime con quién).
@@ -125,8 +127,8 @@ Suno tiene un MCP oficial (`https://api.suno.com/mcp`). Se conecta iniciando ses
 
 **Toma A y toma B** (`v1a`, `v1b`)
 - Por el MCP: la primera toma que devuelve `audio-create` es la A. En la biblioteca (`library-search`), las dos tomas de una generación tienen la misma hora y la A sale primero. `[R · n=2: Same Pose, Always Good]`
-- Archivos bajados de la web: **la «A» y la «B» de la web no son las del MCP.** En Como que no y en Not Your Type venían cruzadas: la «A» de la web era v1b. `[H · n=2, 2026-12-03]` Como el usuario dice cuál prefiere con las letras de la web, se traducen antes de anotar la favorita.
-- Para emparejarlos, la duración no basta: puede coincidir al centésimo y el mp3 añade unas décimas. Lo que decide son los **cortes de sección** de `audio-analysis` (gratis), comparados con la letra sincronizada de cada archivo. El estribillo cae en el mismo segundo, ±0.5 s. La tonalidad de librosa sirve de apoyo cuando coincide con la de Suno. Los archivos se nombran según el orden del MCP. `[R · n=2]`
+- Archivos bajados de la web: **la «A» y la «B» de la web no siempre son las del MCP.** En Como que no y en Not Your Type venían cruzadas (la «A» de la web era v1b), y en Repítela no. `[R · n=3, 2026-12-03]` Como el usuario dice cuál prefiere con las letras de la web, se traducen antes de anotar la favorita.
+- Para emparejarlos, la duración sirve si las dos se separan más de medio segundo (Repítela: 180.00 y 179.20 s). Si no, porque puede coincidir al centésimo y el mp3 añade unas décimas, lo que decide son los **cortes de sección** de `audio-analysis` (gratis), comparados con la letra sincronizada de cada archivo. El estribillo cae en el mismo segundo, ±1 s. La tonalidad de librosa sirve de apoyo cuando coincide con la de Suno. Los archivos se nombran según el orden del MCP. `[R · n=2]`
 
 **Descargar**
 - **Con créditos de descarga:** `audio-download`; si responde `requires_credit`, pedir permiso antes de gastarlo.
