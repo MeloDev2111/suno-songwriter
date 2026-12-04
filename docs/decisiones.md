@@ -4,9 +4,9 @@ Registro vivo. Lo más reciente, arriba.
 
 ## Pendientes (próximos pasos)
 
-1. **Revisar con el análisis de Suno las lecciones de «salió en mayor aunque se pidió menor»** (ノイズ, 乗り遅れろ, へたくそ, Llegaste tarde v1a, Pinch Me): salen de la tonalidad de `analizar_audio.py`, que en Always Good no coincidió con la de Suno. Es gratis y sin créditos. Si Suno dice otra cosa, corregir la lección.
-2. **Una K-pop nueva que llegue al nivel de Same Pose,** el estándar del género según el usuario. Not Your Type y Still One, las dos alegres sobre *TT*, quedaron por debajo y están en el archivo. Partir de lo que funcionó en Same Pose (lo-fi, voz aireada dentro de la mezcla, coros en unísono).
-3. **Cumbia nueva, «No soy celoso»** (`docs/ideas.md`), con la voz y la instrumental de No me sale. Pendiente de un arreglo para los metales, que sonaron sintéticos en Se me nota v2.
+1. **Valorar Blinking Twelve, First Try, Let It Go By, Can't Reach Me y No soy celoso** y decir la favorita de cada una. En Can't Reach Me, lo que se prueba es la forma del electro house (primer drop hacia los 0:45, drop instrumental). Did You Eat? pasó al archivo el 2026-12-04.
+2. **Una K-pop nueva que llegue al nivel de Same Pose,** el estándar del género según el usuario; Did You Eat? no llegó (demasiado suave, el tema no ayuda); en prueba con Let It Go By (más energía, voces de grupo, último metro de la noche). Not Your Type y Still One, las dos alegres sobre *TT*, quedaron por debajo y están en el archivo. Partir de lo que funcionó en Same Pose (lo-fi, voz aireada dentro de la mezcla, coros en unísono).
+3. **Tercera canción de la tanda (10 créditos):** un género nuevo o una K-pop; el usuario elige el tema entre tres propuestas.
 4. **Fable (le quedan unos 3 USD):** guardarlo para analizar los resultados de los experimentos y del piloto, cuando haya datos nuevos.
 5. **Escuchar la letra sincronizada de 空を砕いて:** el puente no se alineó (sus dos líneas caen pegadas al segundo estribillo). Si molesta, borrar su `v1a.mp3.lyrics.json`.
 6. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
@@ -16,6 +16,18 @@ Registro vivo. Lo más reciente, arriba.
 10. **Pasar el detector de Impeccable por la web:** no está instalado en este equipo y los cambios para el coreano no pasaron por él.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-12-04 · Forma del electro house; Can't Reach Me y No soy celoso
+- **Did You Eat?, al archivo** (decisión del usuario).
+- **Forma del electro house investigada** a pedido del usuario (Osborn, *Formal Functions and Rotations in Top-40 EDM*; EDMProd; guías de Suno): estrofa → subida con el gancho cantado → drop instrumental con la voz cortada, sin estribillo cantado aparte. Explica por qué el drop de Louder Than My Head tardaba. Va a `guia-suno.md` (*Sueltos*) y a `oficio-letra.md` como hipótesis.
+- **Generadas (20 créditos; quedan 80):** *Can't Reach Me* (electro house con esa forma, el alivio de dejar morir el móvil en la fiesta) y *No soy celoso* (cumbia con la instrumental y la voz de No me sale, a 100 BPM).
+
+## 2026-12-03 · Revisión de «salió en mayor»; tres canciones nuevas
+
+- **La tonalidad de librosa confunde la relativa mayor con la menor.** Con el análisis de Suno: ノイズ v1a es Fa menor (librosa: Sol♯ mayor, su relativa), Llegaste tarde v1a es Re menor (librosa: Fa mayor) y Sleep It Off v1a es Mi menor (librosa: Sol mayor). Solo 乗り遅れろ salió de verdad en mayor (Si♭ mayor en los dos). **La lección «v6-mini ignora el modo menor» queda desmentida en general:** ante un «mayor» de librosa, se confirma con `audio-analysis` antes de sacar conclusiones. El tempo sí corre (ノイズ v1a: 182 BPM según Suno, pedido 160).
+- **Pink Now:** la toma guardada es `3773c72e-…` (la que tiene «me gusta»), y su estilo final queda en su `notas.md`.
+- **Generadas, una toma doble cada una (30 créditos):** *Did You Eat?* (K-pop con el estilo de Same Pose v1a sin el *staccato*), *Blinking Twelve* (shoegaze con el estilo de Pink Now tal cual, misma mecánica de letra: objeto doméstico que guarda una pérdida) e *First Try* (indie folk, propuesta libre de la IA: estacionar perfecto a la primera sin que nadie lo vea). Pendientes de escuchar.
+- **Did You Eat? no convence** (valoración del usuario): demasiado suave, no se siente K-pop y el tema familiar no ayuda al género. **Let It Go By** (10 créditos más): otro tema (dejar pasar el último metro para no despedirse), el ADN de Same Pose con más energía (Jersey club a 136, voces de grupo, producción de idol-pop) y sin *wistful nostalgic*.
 
 ## 2026-12-03 · Sleep It Off, guardada; sonido fijo de Borrowed Face
 

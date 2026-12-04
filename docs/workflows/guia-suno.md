@@ -59,7 +59,7 @@ J-rock, anime rock, trance rock, indie rock, anime ballad. 空を砕いて, ノ�
 - **Plantillas:** `canciones/2026-11-27-hiraishin/suno.md` (避雷針) y `canciones/2026-11-29-hetakuso/suno.md` (へたくそ).
 - Tempo medio en baladas; en lo enérgico, pocas capas y una sola palabra de intensidad (ノイズ, a 172–185 BPM, sonó a IA). `[H · n=3]`
 - Sin palabras de intensidad, el rock crudo no aceleró (へたくそ). `[A]`
-- Tres casos de «mayor pidiendo menor» medidos con nuestra tonalidad: **sin verificar** (pendiente de revisar con el análisis de Suno).
+- Los casos de «mayor pidiendo menor», revisados con el análisis de Suno (2026-12-03): ノイズ v1a y Llegaste tarde v1a **sí estaban en menor** (librosa dio su relativa mayor); solo 乗り遅れろ salió en mayor de verdad. v6-mini no ignora el modo menor en general. `[A · 3 de 4 casos eran error de librosa]`
 
 ### Cumbia peruana · P2 · probada
 Mentira, No me sale (recomendada 3), Llegaste tarde, Dime con quién, Te quedaste. Se me nota, pendiente.
@@ -102,7 +102,7 @@ Bailo por ti (v1 y v3) y A ver si aguantas: el 6/8 llegó a salir, pero nunca so
 | dance-punk en español | Entre pisos | muy mal: estilo gastado por la IA, voz inexpresiva y medio hablada. `[A]` |
 | pop rock latino | Esta noche no | por debajo de lo esperado: voz femenina expuesta y aguda. Confirma P2. `[A]` |
 | soul en inglés | Call It Even | gustó como experimento; el tema no sostuvo. `[A]` |
-| electro house | Louder Than My Head | aceptable al primer intento (P1, voz femenina como gancho, 126 BPM, una sola palabra de intensidad), aunque el drop tarda. Una v2 con drop temprano y gancho acotado gustó menos. `[A]` |
+| electro house | Louder Than My Head · Can't Reach Me (pendiente de escuchar) | Louder: aceptable al primer intento (P1, voz femenina como gancho, 126 BPM, una sola palabra de intensidad), aunque el drop tarda: llevaba un `[Chorus]` cantado entre la subida y el drop. Su v2, con el drop antes de la primera estrofa, gustó menos. `[A]` **Forma investigada (2026-12-04, Osborn y EDMProd):** estrofa → `[Pre-Chorus - build-up, rising]` con el gancho cantado al final → `[Drop - instrumental, chopped vocal]` con el gancho cortado; dos vueltas, `[Breakdown]`, `[Build-Up]` y `[Final Drop]`; sin estribillo cantado aparte; primer drop hacia los 0:45. Se prueba en Can't Reach Me. `[H · fuentes, 0 casos]` |
 
 ## 4. Artistas
 Una capa sobre las fichas, a partir de lo que funcionó: **un artista fija un sonido probado y define qué varía**, para hacer varias canciones con la misma identidad sin caer en la copia (la lección de Dime con quién).
@@ -143,14 +143,14 @@ Suno tiene un MCP oficial (`https://api.suno.com/mcp`). Se conecta iniciando ses
 |---|---|---|---|
 | Cuándo | sin descargar, gratis, pero gasta mucho contexto (miles de pulsos) | con el archivo | siempre: decide |
 | Tempo | sí (coincide ±1) | sí | si se siente apurada |
-| Tonalidad | sí | menos fiable (Always Good: mayor frente a menor) | — |
+| Tonalidad | sí | menos fiable: confunde la relativa (mayor ↔ menor) en 3 de 4 casos revisados | — |
 | Compás, secciones, qué suena | **solo aquí** (detectó la chacarera) | no | sí |
 | Brillo, energía, densidad | no | **solo aquí** | — |
 | Audios de referencia | no | **sí** | sí |
 | Letra sincronizada | por palabra, ±1 s de la nuestra: de reserva | por línea: la que usa la web | — |
 
 - **El análisis de Suno se pide solo ante dudas de género o compás, o en los experimentos**, y se resume en 4 líneas en `notas.md` (compás, tonalidad, tempo, etiquetas de voz y género). No se guarda en archivos ni va a la web. Se reconsidera si anticipa el veredicto del oído en 3 casos o más (va 1).
-- **Si las dos tonalidades no coinciden,** se anotan las dos y no se saca lección del modo.
+- **Si las dos tonalidades no coinciden,** se anotan las dos y no se saca lección del modo. Un «mayor» de librosa en una canción pedida en menor se confirma siempre con `audio-analysis` (es gratis).
 
 **Lista por toma**
 1. **Voz, a ciegas (1–5, cuánto se nota la IA):** Claude presenta las tomas como X e Y sin decir qué cambió y lo revela tras la puntuación. En P2, si las dos tomas sacan 4 o más, la generación se descarta.
