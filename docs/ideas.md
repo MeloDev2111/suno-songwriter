@@ -83,6 +83,13 @@ Con Same Pose (oscura, Baltimore club) y Not Your Type (alegre, en mayor) como r
 Sustituye a Se me nota (borrada). **Tema:** admitir los celos sin admitirlos: «no soy celoso… pero me muero si te vas con ese que te mira tanto». Es una contradicción en presente, con hipérbole en el estribillo, y los celos son un tema de la cumbia sentimental. **Receta:** la instrumental y la voz de No me sale (`warm trumpets and saxophones … soft keyboard`, `solo lead vocal, heartfelt male vocals in mid register`, `warm natural mix`), cambiando algo audible (tempo o ánimo) para que no sea una copia.
 - **Estado:** usada en `canciones/2026-12-04-no-soy-celoso/` (No soy celoso).
 
+## City pop: dos temas no elegidos (2026-12-04, propuesta de la IA)
+
+Se eligió el alivio con culpa para 平気みたい.
+- **La boda de tu mejor amiga:** feliz por ella y con la sensación de quedarte atrás. Amistad que incomoda.
+- **El viernes que te arreglas para nadie:** orgullo ligero, salir solo para ti.
+- **Estado:** sin usar.
+
 ## Borrowed Face: temas en cola
 
 - ~~**Envidia del mejor amigo**~~: retirada por el usuario (2026-12-03); no volver a proponerla.

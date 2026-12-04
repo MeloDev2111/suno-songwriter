@@ -102,6 +102,7 @@ Bailo por ti (v1 y v3) y A ver si aguantas: el 6/8 llegó a salir, pero nunca so
 | dance-punk en español | Entre pisos | muy mal: estilo gastado por la IA, voz inexpresiva y medio hablada. `[A]` |
 | pop rock latino | Esta noche no | por debajo de lo esperado: voz femenina expuesta y aguda. Confirma P2. `[A]` |
 | soul en inglés | Call It Even | gustó como experimento; el tema no sostuvo. `[A]` |
+| city pop japonés | 平気みたい (pendiente de escuchar) | P1, 104 BPM, bajo *slap*, Rhodes, guitarra funky y metales suaves; mayor explícito. Sin resultado aún. |
 | electro house | Louder Than My Head · Can't Reach Me (pendiente de escuchar) | Louder: aceptable al primer intento (P1, voz femenina como gancho, 126 BPM, una sola palabra de intensidad), aunque el drop tarda: llevaba un `[Chorus]` cantado entre la subida y el drop. Su v2, con el drop antes de la primera estrofa, gustó menos. `[A]` **Forma investigada (2026-12-04, Osborn y EDMProd):** estrofa → `[Pre-Chorus - build-up, rising]` con el gancho cantado al final → `[Drop - instrumental, chopped vocal]` con el gancho cortado; dos vueltas, `[Breakdown]`, `[Build-Up]` y `[Final Drop]`; sin estribillo cantado aparte; primer drop hacia los 0:45. Se prueba en Can't Reach Me. `[H · fuentes, 0 casos]` |
 
 ## 4. Artistas

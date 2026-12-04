@@ -4,23 +4,22 @@ Registro vivo. Lo más reciente, arriba.
 
 ## Pendientes (próximos pasos)
 
-1. **Valorar Blinking Twelve, First Try, Let It Go By, Can't Reach Me y No soy celoso** y decir la favorita de cada una. En Can't Reach Me, lo que se prueba es la forma del electro house (primer drop hacia los 0:45, drop instrumental). Did You Eat? pasó al archivo el 2026-12-04.
+1. **Valorar Blinking Twelve, First Try, Let It Go By, Can't Reach Me, No soy celoso y 平気みたい** y decir la favorita de cada una. En Can't Reach Me, lo que se prueba es la forma del electro house (primer drop hacia los 0:45, drop instrumental). Did You Eat? pasó al archivo el 2026-12-04.
 2. **Una K-pop nueva que llegue al nivel de Same Pose,** el estándar del género según el usuario; Did You Eat? no llegó (demasiado suave, el tema no ayuda); en prueba con Let It Go By (más energía, voces de grupo, último metro de la noche). Not Your Type y Still One, las dos alegres sobre *TT*, quedaron por debajo y están en el archivo. Partir de lo que funcionó en Same Pose (lo-fi, voz aireada dentro de la mezcla, coros en unísono).
-3. **Tercera canción de la tanda (10 créditos):** un género nuevo o una K-pop; el usuario elige el tema entre tres propuestas.
-4. **Fable (le quedan unos 3 USD):** guardarlo para analizar los resultados de los experimentos y del piloto, cuando haya datos nuevos.
-5. **Escuchar la letra sincronizada de 空を砕いて:** el puente no se alineó (sus dos líneas caen pegadas al segundo estribillo). Si molesta, borrar su `v1a.mp3.lyrics.json`.
-6. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
-7. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
-8. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Ya están Entre pisos, Dime con quién, Llegaste tarde, Bailo por ti, Still One y Te quedaste.
-9. **Comprobar de oído el inicio de la letra sincronizada de へたくそ v1a:** la estrofa arranca en el segundo 1 (en la B, a los 15 s).
-10. **Pasar el detector de Impeccable por la web:** no está instalado en este equipo y los cambios para el coreano no pasaron por él.
+3. **Fable (le quedan unos 3 USD):** guardarlo para analizar los resultados de los experimentos y del piloto, cuando haya datos nuevos.
+4. **Escuchar la letra sincronizada de 空を砕いて:** el puente no se alineó (sus dos líneas caen pegadas al segundo estribillo). Si molesta, borrar su `v1a.mp3.lyrics.json`.
+5. **Valorar Nunca la mano v1a de oído** (generada; lista en su `notas.md`) y compararla con Vuelta entera: ¿la letra nueva mejora lo que faltaba?
+6. **Valorar 星の時差 de oído** (pronunciación, unísono, cambio de tono; lista en su `notas.md`) e iterar si hace falta.
+7. **Revisar el catálogo y decir qué canciones van al archivo** (`- **Estado:** archivo`). Ya están Entre pisos, Dime con quién, Llegaste tarde, Bailo por ti, Still One y Te quedaste.
+8. **Comprobar de oído el inicio de la letra sincronizada de へたくそ v1a:** la estrofa arranca en el segundo 1 (en la B, a los 15 s).
+9. **Pasar el detector de Impeccable por la web:** no está instalado en este equipo y los cambios para el coreano no pasaron por él.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
 
 ## 2026-12-04 · Forma del electro house; Can't Reach Me y No soy celoso
 - **Did You Eat?, al archivo** (decisión del usuario).
 - **Forma del electro house investigada** a pedido del usuario (Osborn, *Formal Functions and Rotations in Top-40 EDM*; EDMProd; guías de Suno): estrofa → subida con el gancho cantado → drop instrumental con la voz cortada, sin estribillo cantado aparte. Explica por qué el drop de Louder Than My Head tardaba. Va a `guia-suno.md` (*Sueltos*) y a `oficio-letra.md` como hipótesis.
-- **Generadas (20 créditos; quedan 80):** *Can't Reach Me* (electro house con esa forma, el alivio de dejar morir el móvil en la fiesta) y *No soy celoso* (cumbia con la instrumental y la voz de No me sale, a 100 BPM).
+- **Generadas (30 créditos; quedan 70):** *Can't Reach Me* (electro house con esa forma, el alivio de dejar morir el móvil en la fiesta), *No soy celoso* (cumbia con la instrumental y la voz de No me sale, a 100 BPM) y *平気みたい* (city pop japonés, género nuevo: el alivio de ya no echar de menos a alguien, con culpa). El usuario aceptó la recomendación de city pop; el tema lo eligió la IA.
 
 ## 2026-12-03 · Revisión de «salió en mayor»; tres canciones nuevas
 
