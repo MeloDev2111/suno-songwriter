@@ -4,7 +4,7 @@ Registro de lo que pasó en Suno. Los audios descargados van en `audio/`.
 
 | Fecha | Archivo en audio/ | Modelo de Suno | Cambios respecto a suno.md | ¿Qué tal? |
 |---|---|---|---|---|
-| 2026-12-04 | — | v6-mini (gratis) | — (por el MCP, sin `controls`; Male, 150 s) | pendiente de escuchar |
+| 2026-12-04 | — | v6-mini (gratis) | — (por el MCP, sin `controls`; Male, 150 s) | un poco mejor (valoración general del usuario, sin favorita todavía) |
 
 **Tomas** (por el MCP; la A es la primera que devolvió Suno; el estilo de los metadatos es igual al prompt en las dos):
 - v1a: `63bb5396-1fea-48d3-b0d6-f730126873a5` · 150.00 s

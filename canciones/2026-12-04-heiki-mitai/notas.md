@@ -4,7 +4,7 @@ Registro de lo que pasó en Suno. Los audios descargados van en `audio/`.
 
 | Fecha | Archivo en audio/ | Modelo de Suno | Cambios respecto a suno.md | ¿Qué tal? |
 |---|---|---|---|---|
-| 2026-12-04 | — | v6-mini (gratis) | — (por el MCP, sin `controls`; Female, 180 s) | pendiente de escuchar |
+| 2026-12-04 | — | v6-mini (gratis) | — (por el MCP, sin `controls`; Female, 180 s) | **Favorita: v1b** (audio pendiente). El usuario pidió hacerle un remix más movido: *cover* en future funk en `canciones/2026-12-04-heiki-mitai-remix/` |
 
 **Tomas** (por el MCP; la A es la primera que devolvió Suno; el estilo de los metadatos es igual al prompt en las dos):
 - v1a: `153d5c6a-826b-4fe7-80d7-6cdb4ccc6423` · 179.96 s

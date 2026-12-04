@@ -4,7 +4,7 @@ Registro vivo. Lo más reciente, arriba.
 
 ## Pendientes (próximos pasos)
 
-1. **Valorar Blinking Twelve, First Try, Let It Go By, No soy celoso, 平気みたい y Not Even Mad** y decir la favorita de cada una. Can't Reach Me ya está valorada (favorita v1b); falta que el usuario pase el audio.
+1. **Valorar Blinking Twelve, First Try, Let It Go By, No soy celoso, Not Even Mad, 平気みたい (Future Funk Remix) y だれのためでもない** y decir la favorita de cada una. En los dos future funk, comparar las rutas *cover* y directa. Ya valoradas, falta el audio: Can't Reach Me (v1b) y 平気みたい (v1b).
 2. **Una K-pop nueva que llegue al nivel de Same Pose,** el estándar del género según el usuario; Did You Eat? no llegó (demasiado suave, el tema no ayuda); en prueba con Let It Go By (más energía, voces de grupo, último metro de la noche). Not Your Type y Still One, las dos alegres sobre *TT*, quedaron por debajo y están en el archivo. Partir de lo que funcionó en Same Pose (lo-fi, voz aireada dentro de la mezcla, coros en unísono).
 3. **Fable (le quedan unos 3 USD):** guardarlo para analizar los resultados de los experimentos y del piloto, cuando haya datos nuevos.
 4. **Escuchar la letra sincronizada de 空を砕いて:** el puente no se alineó (sus dos líneas caen pegadas al segundo estribillo). Si molesta, borrar su `v1a.mp3.lyrics.json`.
@@ -15,6 +15,12 @@ Registro vivo. Lo más reciente, arriba.
 9. **Pasar el detector de Impeccable por la web:** no está instalado en este equipo y los cambios para el coreano no pasaron por él.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-12-04 · Future funk: remix de 平気みたい y だれのためでもない
+- **El usuario quiere un city pop más movido, «tipo remix»,** a partir de los remixes famosos del género. Investigado: la mezcla se llama **future funk** (city pop recortado sobre house francés de filtros; el remix de Night Tempo de *Plastic Love* es el ejemplo de referencia). Se descarta city pop con phonk: oscuro y menor, choca con el género.
+- **Dos rutas, comparables:** *cover* en future funk de 平気みたい v1b (la favorita del usuario) y una canción nueva escrita como future funk desde el principio, a propuesta de la IA (más barata que city pop + *cover*). Mismo estilo en las dos.
+- **El *cover* por el MCP cuesta 10 créditos,** como una generación, y no hereda la letra: hay que pasarla. Quedan 40.
+- Not Even Mad: «un poco mejor» (valoración general, sin favorita).
 
 ## 2026-12-04 · Can't Reach Me, valorada; Not Even Mad (phonk)
 - **Can't Reach Me:** ligeramente mejor que Louder Than My Head; la voz del modelo sigue delatando la IA en partes. Favorita v1b. La forma investigada del electro house no empeoró el resultado; queda como hipótesis con un caso a favor, débil.
