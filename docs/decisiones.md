@@ -4,7 +4,7 @@ Registro vivo. Lo más reciente, arriba.
 
 ## Pendientes (próximos pasos)
 
-1. **Valorar Blinking Twelve, First Try, Let It Go By, Can't Reach Me, No soy celoso y 平気みたい** y decir la favorita de cada una. En Can't Reach Me, lo que se prueba es la forma del electro house (primer drop hacia los 0:45, drop instrumental). Did You Eat? pasó al archivo el 2026-12-04.
+1. **Valorar Blinking Twelve, First Try, Let It Go By, No soy celoso, 平気みたい y Not Even Mad** y decir la favorita de cada una. Can't Reach Me ya está valorada (favorita v1b); falta que el usuario pase el audio.
 2. **Una K-pop nueva que llegue al nivel de Same Pose,** el estándar del género según el usuario; Did You Eat? no llegó (demasiado suave, el tema no ayuda); en prueba con Let It Go By (más energía, voces de grupo, último metro de la noche). Not Your Type y Still One, las dos alegres sobre *TT*, quedaron por debajo y están en el archivo. Partir de lo que funcionó en Same Pose (lo-fi, voz aireada dentro de la mezcla, coros en unísono).
 3. **Fable (le quedan unos 3 USD):** guardarlo para analizar los resultados de los experimentos y del piloto, cuando haya datos nuevos.
 4. **Escuchar la letra sincronizada de 空を砕いて:** el puente no se alineó (sus dos líneas caen pegadas al segundo estribillo). Si molesta, borrar su `v1a.mp3.lyrics.json`.
@@ -15,6 +15,10 @@ Registro vivo. Lo más reciente, arriba.
 9. **Pasar el detector de Impeccable por la web:** no está instalado en este equipo y los cambios para el coreano no pasaron por él.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-12-04 · Can't Reach Me, valorada; Not Even Mad (phonk)
+- **Can't Reach Me:** ligeramente mejor que Louder Than My Head; la voz del modelo sigue delatando la IA en partes. Favorita v1b. La forma investigada del electro house no empeoró el resultado; queda como hipótesis con un caso a favor, débil.
+- **Not Even Mad** (10 créditos; quedan 60): drift phonk, género nuevo, a pedido del usuario, que delegó el subgénero y el tema. La voz va cantada, grave y recortada, como textura, para que la IA se note menos (nada de rap ni voz hablada). Tema: la rabia fría tras una traición.
 
 ## 2026-12-04 · Forma del electro house; Can't Reach Me y No soy celoso
 - **Did You Eat?, al archivo** (decisión del usuario).

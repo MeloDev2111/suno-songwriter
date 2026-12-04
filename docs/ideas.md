@@ -90,6 +90,13 @@ Se eligió el alivio con culpa para 平気みたい.
 - **El viernes que te arreglas para nadie:** orgullo ligero, salir solo para ti.
 - **Estado:** sin usar.
 
+## Phonk: dos temas no elegidos (2026-12-04, propuesta de la IA)
+
+Se eligió la rabia fría para Not Even Mad.
+- **Revancha:** los que no creyeron en ti te ven pasar ahora; actitud, no rencor.
+- **Adrenalina:** ir demasiado rápido y que te guste, sabiendo que no deberías.
+- **Estado:** sin usar.
+
 ## Borrowed Face: temas en cola
 
 - ~~**Envidia del mejor amigo**~~: retirada por el usuario (2026-12-03); no volver a proponerla.

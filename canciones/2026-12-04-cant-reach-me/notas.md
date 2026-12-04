@@ -4,7 +4,7 @@ Registro de lo que pasó en Suno. Los audios descargados van en `audio/`.
 
 | Fecha | Archivo en audio/ | Modelo de Suno | Cambios respecto a suno.md | ¿Qué tal? |
 |---|---|---|---|---|
-| 2026-12-04 | — | v6-mini (gratis) | — (por el MCP, sin `controls`; Female, 170 s) | pendiente de escuchar |
+| 2026-12-04 | — | v6-mini (gratis) | — (por el MCP, sin `controls`; Female, 170 s) | ligeramente mejor que Louder Than My Head; la voz del modelo no ayuda y en algunas partes se nota la IA. **Favorita: v1b** (audio pendiente de que el usuario lo pase) |
 
 **Tomas** (por el MCP; la A es la primera que devolvió Suno; el estilo de los metadatos es igual al prompt en las dos):
 - v1a: `a10d5949-5b04-47a6-9e5a-18f45bcb8084` · 169.80 s
