@@ -4,7 +4,7 @@ Registro vivo. Lo más reciente, arriba.
 
 ## Pendientes (próximos pasos)
 
-0. **Tour de sonido de techno, ronda 3** (todo el recorrido en el estilo, 6 colores, instrumental): el usuario escucha las 2 tomas (`tours/2026-12-05-techno/tour.md`), dice si se distinguen los colores y elige uno. Si suenan igual, el tour pasa a comparar 2 tomas de un estilo elegido por referencias. La ronda 2 falló: sus tres partes sonaban igual. Después, la letra sobre esa pista y las dos rutas para completarla (unos 20 créditos).
+0. **Pista primero, techno:** elegir el subestilo sin gastar (por referencias o con canciones conocidas), luego una generación instrumental para comparar 2 tomas (10 créditos) y seguir con la letra y la extensión. Quedan 50 créditos este mes. Después, la letra sobre esa pista y las dos rutas para completarla (unos 20 créditos).
 1. **Valorar Blinking Twelve, First Try, Let It Go By, No soy celoso, Not Even Mad, 平気みたい (Future Funk Remix) y だれのためでもない** y decir la favorita de cada una. En los dos future funk, comparar las rutas *cover* y directa. Ya valoradas, falta el audio: Can't Reach Me (v1b) y 平気みたい (v1b).
 2. **Una K-pop nueva que llegue al nivel de Same Pose,** el estándar del género según el usuario; Did You Eat? no llegó (demasiado suave, el tema no ayuda); en prueba con Let It Go By (más energía, voces de grupo, último metro de la noche). Not Your Type y Still One, las dos alegres sobre *TT*, quedaron por debajo y están en el archivo. Partir de lo que funcionó en Same Pose (lo-fi, voz aireada dentro de la mezcla, coros en unísono).
 3. **Fable (le quedan unos 3 USD):** guardarlo para analizar los resultados de los experimentos y del piloto, cuando haya datos nuevos.
@@ -23,7 +23,8 @@ Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
 - Para completar se prueban dos rutas sobre la misma toma, extensión con letra y cover con letra, y la que gane queda por defecto.
 - Límite asumido: asegura el sonido, no la melodía del estribillo; rinde más en géneros donde el gancho es la pista.
 - Primer tour: techno melódico, oscuro con línea ácida y minimal, 30 créditos (quedan 70).
-- **Corrección del usuario, el mismo día:** tres generaciones fue un mal reparto. Las dos tomas de cada una repetían estilo y cada pista era el mismo bucle durante 2 minutos. Desde ahora el tour es **una sola generación** con los tres estilos seguidos, separados por una palabra hablada y al mismo tempo (10 créditos; cada toma es otro intento de los tres). Sin probar todavía; ver el workflow.
+- **Corrección del usuario, el mismo día:** tres generaciones fue un mal reparto. Las dos tomas de cada una repetían estilo y cada pista era el mismo bucle durante 2 minutos. Desde ahora el tour es **una sola generación** con los tres estilos seguidos, separados por una palabra hablada y al mismo tempo (10 créditos; cada toma es otro intento de los tres). 
+- **Resultado de las rondas 2 y 3:** ni con un estilo por sección ni con el recorrido descrito en el campo de estilo cambió el sonido dentro de una pista (oído del usuario). En v6-mini, una generación da un solo sonido. El tour pasa a ser una generación del subestilo elegido sin gastar, para comparar sus 2 tomas.
 
 ## 2026-12-04 · Web: una dirección y una imagen para redes por canción
 

@@ -29,6 +29,18 @@ Toda letra se escribe con `docs/workflows/oficio-letra.md`. En `guia-suno.md` se
 - No descargar audio de YouTube ni de otras plataformas; los audios los aporta el usuario.
 - Idioma: documentación y conversación en español. **El código va en inglés** (nombres, comentarios y textos de la interfaz); las rutas del repo y el contenido de los paquetes siguen en español.
 
+## MCP de Suno
+
+Generar por el MCP es **una alternativa que Claude ofrece**, no una obligación: pegar `suno.md` a mano en la web sigue valiendo. Detalle operativo en `docs/workflows/guia-suno.md` (*Generar y descargar con el MCP de Suno*).
+
+- **Solo el MCP oficial** (`https://api.suno.com/mcp`, conectado con `/mcp`). Nada de wrappers con cookies, automatizar la web de Suno ni scripts propios contra su API. Si el MCP no está conectado, dilo y ofrece la conexión o el pegado a mano.
+- **Lo que gasta créditos se pide antes, cada vez:** generar (`audio-create`), cover, extensión, mashup, stems, sonidos, voz hablada, imágenes y vídeo, y la descarga si responde `requires_credit`. Al pedir permiso, di qué se genera, cuántos créditos cuesta y cuántos quedan (`account-usage`). Un permiso vale para esa llamada, no para las siguientes.
+- **Saca el máximo de cada crédito:** cada generación da 2 tomas del mismo prompt; una pista da un solo sonido (v6-mini). Antes de proponer varias generaciones, comprueba que no quepa en una y propón la opción más barata que responda la pregunta.
+- **Sin pedir permiso** (no gasta ni cambia nada): `account-usage`, `audio-retrieve`, `audio-wait`, `audio-analysis`, `audio-lyrics-alignment`, la biblioteca (`library-*`) y unir una extensión con `audio-full-song`.
+- **Nunca sin que el usuario lo pida:** publicar o cambiar quién ve una canción (`audio-settings`) y editar el título o la letra de una canción de su biblioteca (`audio-edit`).
+- Modelo: el que permita el plan (`allowed_models`); di cuál se usa. Sin `controls` salvo en experimentos. Siempre con `idempotency_key`, y como mucho 2 generaciones a la vez en la cuenta gratis.
+- Tras generar, apunta los ids en `notas.md` (o en `tour.md`) y compara el estilo de los metadatos con el prompt.
+
 ## Mapa
 
 | Ruta | Qué es |

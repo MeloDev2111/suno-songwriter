@@ -17,10 +17,12 @@ Techno instrumental, three-minute exploratory sound showcase with many distinct 
 
 | Toma | Id de Suno | Duración | ¿Se distinguen los colores? Dónde empieza cada uno | Oído del usuario |
 |---|---|---|---|---|
-| A | `4ad34a10-043a-463d-aacc-fc872f6ed82b` | 2:59.96 | (medidas pendientes) | |
-| B | `7174c934-1209-472b-91fe-74a4a8f6235c` | 2:59.92 | (medidas pendientes) | |
+| A | `4ad34a10-043a-463d-aacc-fc872f6ed82b` | 2:59.96 | — | apenas se distinguen los colores |
+| B | `7174c934-1209-472b-91fe-74a4a8f6235c` | 2:59.92 | — | ídem |
 
 Suno no reescribió el estilo.
+
+**Veredicto del usuario:** no encuentra mucha diferencia entre los colores. Con la ronda 2, queda establecido que en v6-mini una sola generación no recorre sonidos distintos. El workflow pasa a elegir el subestilo sin gastar y a usar una generación para comparar 2 tomas.
 
 ## Ronda 2 · una sola generación (formato vigente)
 
@@ -99,6 +101,7 @@ Se escuchan en `https://suno.com/song/<id>`.
 | Cover con letra | | | |
 
 ## Lecciones
+- **En v6-mini, una sola generación no recorre sonidos distintos,** tampoco con el recorrido descrito en el campo de estilo (ronda 3). `[A · n=2 tomas, oído del usuario]`
 - **En v6-mini, un estilo distinto dentro de cada etiqueta de sección no cambia el sonido:** la pista sigue con el estilo global de principio a fin. `[A · n=2 tomas, oído del usuario]`
 - Las marcas habladas sí suenan (alineadas en 0:12–1:37), pero *three* se repite o se trocea hasta el final. `[A · n=2]`
 - Con `instrumental: true`, las etiquetas de sección en `lyrics` se aceptan y quedan en los metadatos. `[A · n=6]`
