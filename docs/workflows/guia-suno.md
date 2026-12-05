@@ -30,6 +30,7 @@ La historia canción a canción está en el `notas.md` de cada una, y lo de las 
 - **Nombrar el compás cuando el género lo define** (6/8): con A ver si aguantas salió ternario, pero el género tampoco salió. `[H · n=1]`
 - **Lo rápido, denso y brillante suena más a IA;** lo lento, corto y con pocas capas, más natural. `[H · n≈5]`
 - **Un mismo estilo se reproduce fiable, pero repetirlo no da otra canción buena:** hay que cambiar algo audible (tempo, instrumento líder, voz o arco) o la letra. `[A · Dime con quién]` (base de la capa de artistas, sección 4).
+- **Un estilo dentro de una etiqueta de sección no cambia el sonido:** v6-mini sigue el estilo global en toda la pista (tour de techno, tres subgéneros en `[Part N - …]`: sonaron igual). Para que cambie, el contraste tiene que estar en el campo de estilo. `[A · n=2 tomas, 2026-12-05]`
 - **v6-mini no imita bien la percusión poco común** (la quijada sonó a resortes). `[A]`
 - **El brillo metálico de la voz** es del modelo; en el plan gratis, regenerar. `[A · comunidad]`
 

@@ -4,6 +4,7 @@ Registro vivo. Lo más reciente, arriba.
 
 ## Pendientes (próximos pasos)
 
+0. **Tour de sonido de techno, ronda 3** (todo el recorrido en el estilo, 6 colores, instrumental): el usuario escucha las 2 tomas (`tours/2026-12-05-techno/tour.md`), dice si se distinguen los colores y elige uno. Si suenan igual, el tour pasa a comparar 2 tomas de un estilo elegido por referencias. La ronda 2 falló: sus tres partes sonaban igual. Después, la letra sobre esa pista y las dos rutas para completarla (unos 20 créditos).
 1. **Valorar Blinking Twelve, First Try, Let It Go By, No soy celoso, Not Even Mad, 平気みたい (Future Funk Remix) y だれのためでもない** y decir la favorita de cada una. En los dos future funk, comparar las rutas *cover* y directa. Ya valoradas, falta el audio: Can't Reach Me (v1b) y 平気みたい (v1b).
 2. **Una K-pop nueva que llegue al nivel de Same Pose,** el estándar del género según el usuario; Did You Eat? no llegó (demasiado suave, el tema no ayuda); en prueba con Let It Go By (más energía, voces de grupo, último metro de la noche). Not Your Type y Still One, las dos alegres sobre *TT*, quedaron por debajo y están en el archivo. Partir de lo que funcionó en Same Pose (lo-fi, voz aireada dentro de la mezcla, coros en unísono).
 3. **Fable (le quedan unos 3 USD):** guardarlo para analizar los resultados de los experimentos y del piloto, cuando haya datos nuevos.
@@ -15,6 +16,20 @@ Registro vivo. Lo más reciente, arriba.
 9. **Pasar el detector de Impeccable por la web:** no está instalado en este equipo y los cambios para el coreano no pasaron por él.
 
 Al completar un pendiente, se borra de aquí y se anota en el registro de abajo.
+
+## 2026-12-05 · Modo pista primero y primer tour de sonido (techno)
+
+- Modo nuevo a propuesta del usuario: primero se elige la pista entre instrumentales de varios subestilos y después se escribe la letra encima y se completa la canción (método *track and hook*). La fase de exploración conserva el nombre que le dio el usuario, **tour de sonido**. Workflow en `docs/workflows/modo-pista-primero.md`, skill `/cancion-pista-primero`.
+- Para completar se prueban dos rutas sobre la misma toma, extensión con letra y cover con letra, y la que gane queda por defecto.
+- Límite asumido: asegura el sonido, no la melodía del estribillo; rinde más en géneros donde el gancho es la pista.
+- Primer tour: techno melódico, oscuro con línea ácida y minimal, 30 créditos (quedan 70).
+- **Corrección del usuario, el mismo día:** tres generaciones fue un mal reparto. Las dos tomas de cada una repetían estilo y cada pista era el mismo bucle durante 2 minutos. Desde ahora el tour es **una sola generación** con los tres estilos seguidos, separados por una palabra hablada y al mismo tempo (10 créditos; cada toma es otro intento de los tres). Sin probar todavía; ver el workflow.
+
+## 2026-12-04 · Web: una dirección y una imagen para redes por canción
+
+- Las canciones pasan de `#/song/2026-11-27-lane-ropes` a `songs/lane-ropes/` en el sitio publicado. Los buscadores y las redes no leen lo que va tras `#` ni ejecutan JavaScript, así que la única forma de tener una vista previa por canción en GitHub Pages es escribir una página estática por ruta en el build.
+- La imagen de cada canción se dibuja con Pillow en el build, no con capturas del navegador: no añade Playwright al despliegue y tarda segundos. Las fuentes van en el repo (`herramientas/fuentes/`, OFL, unos 3,8 MB) para que el resultado no dependa de descargas.
+- Abierta desde el disco sigue con `#`. Los enlaces viejos redirigen. Detalle en `docs/diseno-web.md`, *Rutas*.
 
 ## 2026-12-04 · Future funk: remix de 平気みたい y だれのためでもない
 - **El usuario quiere un city pop más movido, «tipo remix»,** a partir de los remixes famosos del género. Investigado: la mezcla se llama **future funk** (city pop recortado sobre house francés de filtros; el remix de Night Tempo de *Plastic Love* es el ejemplo de referencia). Se descarta city pop con phonk: oscuro y menor, choca con el género.

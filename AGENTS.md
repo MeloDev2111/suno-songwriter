@@ -12,9 +12,10 @@ Lee `docs/traspaso.md` (nota de la última sesión) y `docs/decisiones.md` (empi
 |---|---|---|---|
 | Referencias | el usuario trae canciones que le gustan (links, nombres o audios) | `docs/workflows/modo-referencias.md` | `/cancion-referencias` |
 | Charla | el usuario trae un tema o quiere conversar | `docs/workflows/modo-charla.md` | `/cancion-charla` |
+| Pista primero | el usuario parte de un género y quiere elegir el sonido antes de escribir (fase 1: **tour de sonido**) | `docs/workflows/modo-pista-primero.md` | `/cancion-pista-primero` |
 | Importar | documentar una canción ya hecha en Suno | `docs/workflows/importar-cancion.md` | — |
 
-Toda letra se escribe con `docs/workflows/oficio-letra.md`. En `guia-suno.md` se leen las reglas comunes, el perfil de voz y la ficha de la familia que toque; si la canción es de un artista, también su archivo en `artistas/`. Ambos terminan en un **paquete** (`docs/workflows/paquete-cancion.md`) y siguen `docs/workflows/guia-suno.md`.
+Toda letra se escribe con `docs/workflows/oficio-letra.md`. En `guia-suno.md` se leen las reglas comunes, el perfil de voz y la ficha de la familia que toque; si la canción es de un artista, también su archivo en `artistas/`. Todos los modos terminan en un **paquete** (`docs/workflows/paquete-cancion.md`) y siguen `docs/workflows/guia-suno.md`.
 
 ## Reglas
 
@@ -33,11 +34,13 @@ Toda letra se escribe con `docs/workflows/oficio-letra.md`. En `guia-suno.md` se
 | Ruta | Qué es |
 |---|---|
 | `canciones/AAAA-MM-DD-slug/` | un paquete por canción |
-| `plantillas/` | plantillas del paquete |
+| `plantillas/` | plantillas del paquete (y `tour.md`, la del tour de sonido) |
+| `tours/AAAA-MM-DD-género/` | tours de sonido del modo pista primero: subestilos, ids de las instrumentales y elección |
 | `referencias/` | audios de referencia (ignorados por git) |
 | `herramientas/analizar_audio.py` | BPM, tonalidad, energía, brillo y densidad rítmica (librosa). Con `--save` escribe `<audio>.analysis.json` junto a la toma |
 | `herramientas/sincronizar_letra.py` | sincroniza la letra de una toma por línea (stable-ts + Whisper, en local) y escribe `<audio>.lyrics.json`; la web resalta la línea que suena. Solo la toma favorita la lleva |
-| `herramientas/build_web.py` | genera `web/data.js` y `web/covers/` (ignorados por git) a partir de los paquetes |
+| `herramientas/build_web.py` | genera `web/data.js` y `web/covers/` (ignorados por git) a partir de los paquetes. Con `--out` arma el sitio publicado: una página por canción (`songs/<slug>/`) con su imagen para redes (`og/<slug>.png`) |
+| `herramientas/fuentes/` | fuentes OFL con las que se dibujan las imágenes para redes |
 | `web/` | web estática del taller (inicio, canción con letra y tomas, proceso). Se abre con doble clic en `web/index.html`, sin servidor |
 | `web/og.png` · `web/og-card.html` | imagen para compartir en redes (1200×630) y la página con la que se genera (captura a ese tamaño) |
 | `.github/workflows/pages.yml` | despliegue en GitHub Pages (`build_web.py --out _site`) en cada push a `main` |
