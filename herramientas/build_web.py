@@ -31,8 +31,9 @@ import time
 import unicodedata
 from difflib import SequenceMatcher
 from pathlib import Path
+from urllib.parse import urlparse
 
-from PIL import Image
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 SONGS = ROOT / "canciones"
@@ -42,7 +43,7 @@ COVERS = WEB / "covers"
 AUDIO_EXT = {".mp3", ".wav", ".m4a", ".ogg", ".flac"}
 NUL = b"\x00"
 LANGUAGES = {"japonés": "ja", "coreano": "ko", "español": "es", "inglés": "en", "portugués": "pt"}
-MODES = {"referencias": "references", "charla": "conversation", "importada": "imported"}
+MODES = {"referencias": "references", "charla": "conversation", "importada": "imported", "pista": "track-first"}
 
 
 # ---------- Markdown ----------
@@ -419,7 +420,8 @@ def load_song(folder: Path) -> dict:
     takes.sort(key=lambda t: t["name"] != (fav.group(1) if fav else ""))
     rank, pick = recommended(inspiration, takes)
     return {
-        "slug": folder.name,
+        "slug": folder.name[11:],  # the address: songs/<slug>/; the date stays in the folder
+        "folder": folder.name,
         "recommended": rank,
         "pick": pick,
         # `- **Estado:** archivo` in inspiracion.md: kept as an example of the process, out of the main list
@@ -463,10 +465,13 @@ def main(out: str | None = None) -> None:
     folders.sort(key=lambda f: (f.name[:10], created(f)), reverse=True)
     songs = [load_song(f) for f in folders]
     # songs without a cover yet: a hue of their own (golden angle over creation order)
-    order = sorted(s["slug"] for s in songs)
+    order = sorted(s["folder"] for s in songs)
     for s in songs:
         if not s["colors"]:
-            s["colors"] = palette(0.09, (order.index(s["slug"]) * 137.508 + 25) % 360)
+            s["colors"] = palette(0.09, (order.index(s["folder"]) * 137.508 + 25) % 360)
+    slugs = [s["slug"] for s in songs]
+    if dupes := sorted({x for x in slugs if slugs.count(x) > 1}):
+        raise SystemExit(f"two songs share an address (folder name without the date): {', '.join(dupes)}")
     takes = sum(len(s["takes"]) for s in songs)
     if out:
         site = Path(out).resolve()
@@ -482,18 +487,199 @@ def write_data(songs: list[dict], target: Path) -> None:
     target.write_text("window.WORKSHOP = " + payload.replace("</", "<\\/") + ";\n", encoding="utf-8")
 
 
+# ---------- Share cards (Open Graph) ----------
+
+FONTS = ROOT / "herramientas" / "fuentes"
+LANGUAGE_NAMES = {"ja": "Japanese", "ko": "Korean", "es": "Spanish", "en": "English", "pt": "Portuguese"}
+CARD_W, CARD_H = 1200, 630
+
+
+def _font(name: str, size: int, *axes: float) -> ImageFont.FreeTypeFont:
+    font = ImageFont.truetype(str(FONTS / name), size)
+    if axes:
+        font.set_variation_by_axes(list(axes))
+    return font
+
+
+def _title_font(song: dict, size: int) -> ImageFont.FreeTypeFont:
+    """The site's display faces: Dela Gothic One for Japanese, Black Han Sans for Korean, narrow Anybody otherwise."""
+    if not song["title"].isascii() and song["language"] == "ja":
+        return _font("DelaGothicOne.ttf", size)
+    if not song["title"].isascii() and song["language"] == "ko":
+        return _font("BlackHanSans.ttf", size)
+    return _font("Anybody.ttf", size, 76, 820)
+
+
+def _wrap(draw: ImageDraw.ImageDraw, text: str, font, width: int) -> list[str]:
+    """Greedy wrap by words; text without spaces (Japanese) wraps by character."""
+    spaced = " " in text
+    units = text.split(" ") if spaced else list(text)
+    lines, line = [], ""
+    for unit in units:
+        trial = f"{line} {unit}" if line and spaced else line + unit
+        if line and draw.textlength(trial, font=font) > width:
+            lines.append(line)
+            line = unit
+        else:
+            line = trial
+    return lines + [line]
+
+
+def _hex(colour: str) -> tuple[int, int, int]:
+    return tuple(int(colour[i:i + 2], 16) for i in (1, 3, 5))
+
+
+def _mark(size: int, label: tuple[int, int, int], ink: tuple[int, int, int]) -> Image.Image:
+    """The brand's record, drawn at 4x and scaled down for clean edges."""
+    s = size * 4
+    img = Image.new("RGBA", (s, s), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    k = s / 32
+    d.ellipse([0.5 * k, 0.5 * k, 31.5 * k, 31.5 * k], fill=(20, 19, 23))
+    for r in (12.2, 9):
+        d.ellipse([(16 - r) * k, (16 - r) * k, (16 + r) * k, (16 + r) * k], outline=ink + (190,), width=round(1.6 * k))
+    d.ellipse([10.8 * k, 10.8 * k, 21.2 * k, 21.2 * k], fill=label)
+    d.ellipse([14.7 * k, 14.7 * k, 17.3 * k, 17.3 * k], fill=(20, 19, 23))
+    return img.resize((size, size), Image.LANCZOS)
+
+
+def share_card(song: dict, target: Path) -> None:
+    """1200x630 preview for social networks: the song's room colour, its cover and its title."""
+    colours = song["colors"]
+    bg, accent, muted = _hex(colours["bg"]), _hex(colours["accent"]), _hex(colours["muted"])
+    card = Image.new("RGB", (CARD_W, CARD_H), bg)
+    # the take the site plays first (the favourite, or the recommended one), else any with a cover
+    takes = sorted(song["takes"], key=lambda t: t is not song["takes"][song["pick"]]) if song["takes"] else []
+    cover_path = next((WEB / t["cover"] for t in takes if t["cover"]), None)
+    cover = Image.open(cover_path).convert("RGB") if cover_path else None
+
+    if cover:  # the same blurred cover the song page sits on
+        glow = cover.resize((CARD_W // 4, CARD_W // 4)).filter(ImageFilter.GaussianBlur(14))
+        glow = glow.resize((CARD_W, CARD_W)).crop((0, (CARD_W - CARD_H) // 2, CARD_W, (CARD_W + CARD_H) // 2))
+        card = Image.blend(card, glow, 0.38)
+    veil = Image.linear_gradient("L").rotate(90).resize((CARD_W, CARD_H))  # dark behind the text, fading right
+    card = Image.composite(Image.new("RGB", card.size, bg), card, veil.point(lambda v: int(v * 0.78)))
+
+    size, x0, top = 456, 672, (CARD_H - 456) // 2
+    shadow = Image.new("L", card.size, 0)
+    ImageDraw.Draw(shadow).rounded_rectangle([x0 + 6, top + 22, x0 + size - 6, top + size + 18], 28, fill=170)
+    card.paste((8, 8, 10), mask=shadow.filter(ImageFilter.GaussianBlur(26)))
+    mask = Image.new("L", (size * 2, size * 2), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, size * 2 - 1, size * 2 - 1], 36, fill=255)
+    mask = mask.resize((size, size), Image.LANCZOS)
+    if cover:
+        card.paste(cover.resize((size, size), Image.LANCZOS), (x0, top), mask)
+    else:  # no cover yet: the record in the song's own colour
+        art = Image.new("RGB", (size, size), _hex(colours["raised"]))
+        disc = _mark(size - 120, accent, (246, 242, 236))
+        art.paste(disc, (60, 60), disc)
+        card.paste(art, (x0, top), mask)
+
+    draw = ImageDraw.Draw(card)
+    left, width = 76, x0 - 76 - 64
+    brand = _mark(44, (240, 177, 90), (246, 242, 236))
+    card.paste(brand, (left, 72), brand)
+    draw.text((left + 60, 94), "Song Workshop", font=_font("Anybody.ttf", 34, 78, 800), fill=(246, 242, 236), anchor="lm")
+
+    for px in range(96, 40, -4):  # the largest title that fits in three lines
+        font = _title_font(song, px)
+        lines = _wrap(draw, song["title"], font, width)
+        if len(lines) <= 3 and all(draw.textlength(l, font=font) <= width for l in lines):
+            break
+    lead = round(px * 1.02)
+    sub = _font("HankenGrotesk.ttf", 32, 500)
+    meta = _font("HankenGrotesk.ttf", 27, 600)
+    block = len(lines) * lead + (52 if song["subtitle"] else 0)
+    y = 92 + (CARD_H - 92 - 96 - block) // 2 + px // 2 + 16
+    for line in lines:
+        draw.text((left, y), line, font=font, fill=(246, 242, 236), anchor="ls")
+        y += lead
+    if song["subtitle"]:
+        draw.text((left, y - lead + 50), song["subtitle"], font=sub, fill=muted, anchor="ls")
+    detail = " · ".join(x for x in (song["genre"][:1].upper() + song["genre"][1:], LANGUAGE_NAMES.get(song["language"], "")) if x)
+    while draw.textlength(detail, font=meta) > width and " " in detail:
+        detail = detail.rsplit(" ", 1)[0].rstrip(" ·,")
+    draw.text((left, CARD_H - 76), detail, font=meta, fill=accent, anchor="ls")
+    target.parent.mkdir(parents=True, exist_ok=True)
+    card.save(target, optimize=True)
+
+
+# ---------- Static pages (one address per song) ----------
+
+SITE_URL = "https://melodev2111.github.io/suno-songwriter/"
+
+
+def _meta(page: str, values: dict[str, str]) -> str:
+    """Sets <title> and the description/Open Graph/Twitter tags of the index.html template."""
+    esc = lambda v: html.escape(v, quote=True)
+    page = re.sub(r"<title>.*?</title>", f"<title>{esc(values['title'])}</title>", page)
+    page = re.sub(r'<base href="[^"]*">', f'<base href="{values["base"]}">', page)
+    if "url" in values:
+        page = re.sub(r'(<link rel="canonical" href=")[^"]*', rf"\g<1>{values['url']}", page)
+    else:
+        page = re.sub(r'<link rel="canonical"[^>]*>\n', "", page)
+    keys = {"description": "description", "og:title": "title", "twitter:title": "title",
+            "og:description": "description", "twitter:description": "description", "og:url": "url",
+            "og:image": "image", "twitter:image": "image", "og:image:alt": "alt", "og:type": "type"}
+    for key, field_name in keys.items():
+        if field_name in values:
+            page = re.sub(rf'(<meta (?:name|property)="{re.escape(key)}" content=")[^"]*',
+                          lambda m: m.group(1) + esc(values[field_name]), page)
+    return page
+
+
+def song_description(song: dict) -> str:
+    language = LANGUAGE_NAMES.get(song["language"], "")
+    genre = song["genre"][:1].upper() + song["genre"][1:]
+    lead = f"{genre} sung in {language}." if genre and language else f"An original song in {language or 'several languages'}."
+    takes = len(song["takes"])
+    extra = {0: "Lyrics with translations and the prompt behind it.",
+             1: "Lyrics with translations, Suno's take and the prompt behind it."}.get(
+        takes, f"Lyrics with translations, {takes} takes from Suno and the prompt behind it.")
+    name = f"{song['title']} ({song['subtitle']}). " if song["subtitle"] else ""
+    return f"{name}{lead} {extra}"
+
+
+def write_pages(songs: list[dict], site: Path) -> None:
+    template = (site / "index.html").read_text(encoding="utf-8")
+    for song in songs:
+        share_card(song, site / "og" / f"{song['slug']}.png")
+        url = f"{SITE_URL}songs/{song['slug']}/"
+        page = _meta(template, {
+            "base": "../../", "url": url, "type": "music.song",
+            "title": f"{song['title']} · Song Workshop",
+            "description": song_description(song),
+            "image": f"{SITE_URL}og/{song['slug']}.png",
+            "alt": f"{song['title']}: cover and title on Song Workshop",
+        })
+        (site / "songs" / song["slug"]).mkdir(parents=True, exist_ok=True)
+        (site / "songs" / song["slug"] / "index.html").write_text(page, encoding="utf-8")
+    process = _meta(template, {"base": "../", "url": f"{SITE_URL}process/", "title": "Process · Song Workshop"})
+    (site / "process").mkdir(exist_ok=True)
+    (site / "process" / "index.html").write_text(process, encoding="utf-8")
+    # GitHub Pages serves 404.html at any depth: an absolute base keeps its assets in place
+    missing = _meta(template, {"base": urlparse(SITE_URL).path, "title": "Not found · Song Workshop"})
+    missing = missing.replace("<meta charset=\"utf-8\">", "<meta charset=\"utf-8\">\n<meta name=\"robots\" content=\"noindex\">", 1)
+    (site / "404.html").write_text(missing, encoding="utf-8")
+    urls = [SITE_URL, f"{SITE_URL}process/"] + [f"{SITE_URL}songs/{s['slug']}/" for s in songs]
+    (site / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
+
+
 def build_site(songs: list[dict], site: Path) -> None:
-    """Self-contained copy of the website, for GitHub Pages: page, data, covers and audio."""
+    """Self-contained copy of the website, for GitHub Pages: pages, data, covers, share cards and audio."""
     if site.exists():
         shutil.rmtree(site)
     shutil.copytree(WEB, site, ignore=shutil.ignore_patterns("data.js", "*.md", "og-card.html"))
     for song in songs:
         for take in song["takes"]:
             source = (WEB / take["src"]).resolve()
-            take["src"] = source.relative_to(ROOT).as_posix()  # canciones/<slug>/audio/<file>
+            take["src"] = source.relative_to(ROOT).as_posix()  # canciones/<folder>/audio/<file>
             (site / take["src"]).parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(source, site / take["src"])
     write_data(songs, site / "data.js")
+    write_pages(songs, site)
 
 
 if __name__ == "__main__":

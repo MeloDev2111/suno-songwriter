@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<base href="./">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Song Workshop</title>
 <meta name="description" content="Original songs written with Claude and sung by Suno: lyrics in every language, the takes, and the prompt behind each one.">
@@ -29,7 +30,7 @@
 <body>
 <a class="skip" href="#view">Skip to content</a>
 <header class="top">
-  <a class="brand" href="#/" aria-label="Song Workshop, home">
+  <a class="brand" href="#/" data-route="" aria-label="Song Workshop, home">
     <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
       <circle class="disc" cx="16" cy="16" r="15.5"/>
       <g class="grooves">
@@ -42,8 +43,8 @@
     <span>Song Workshop</span>
   </a>
   <nav class="nav" aria-label="Sections">
-    <a href="#/" data-nav="home">Songs</a>
-    <a href="#/process" data-nav="process">Process</a>
+    <a href="#/" data-route="" data-nav="home">Songs</a>
+    <a href="#/process" data-route="process" data-nav="process">Process</a>
   </nav>
 </header>
 

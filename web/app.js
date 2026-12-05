@@ -58,10 +58,12 @@ const ICON = {
   repeatOne: svg('<path d="M4.5 11.5v-1A3.5 3.5 0 0 1 8 7h11.5"/><path d="m16.5 4 3 3-3 3"/><path d="M19.5 12.5v1A3.5 3.5 0 0 1 16 17H4.5"/><path d="m7.5 20-3-3 3-3"/><path d="M11 11l1.3-.9v4.4"/>'),
 };
 
-const songBySlug = (slug) => SONGS.find((s) => s.slug === slug);
+const songBySlug = (slug) => SONGS.find((s) => s.slug === slug || s.folder === slug); // folder: old links carried the date
 /* Archived songs stay listenable from their card, but Play all and next/previous skip them. */
 const playable = SONGS.filter((s) => s.takes.length && !s.archived);
-const catalog = SONGS.filter((s) => !s.archived);
+/* Songs with no audio yet wait "In the studio": a compact, folded list, so the grid opens with what can be heard. */
+const catalog = SONGS.filter((s) => !s.archived && s.takes.length);
+const studio = SONGS.filter((s) => !s.archived && !s.takes.length);
 const archive = SONGS.filter((s) => s.archived);
 const coverOf = (song, take) => (take && take.cover) || (song.takes.find((t) => t.cover) || {}).cover || "";
 const takeLabel = (t) => "Take " + t.name.replace(/^v/i, "").toUpperCase();
@@ -162,7 +164,7 @@ function step(dir, { auto = false } = {}) {
   if (!nextSong) { if (dir < 0) audio.currentTime = 0; return; }
   if (dir > 0) history.push(player.song);
   load(nextSong, 0);
-  if (route().name === "song") go(`#/song/${nextSong.slug}`);
+  if (route().name === "song") go(`songs/${nextSong.slug}`);
 }
 
 function renderModes() {
@@ -269,6 +271,7 @@ function syncSong() {
   const song = songBySlug(page.dataset.slug);
   const current = player.song === song;
   const shown = current ? player.take : pageTake;
+  if (route().name === "song") replaceAddress(songHref(song, shown)); // switching takes edits the link, not the history
   $$("[data-take]", page).forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.take === shown)));
   const info = $("#takeinfo", page);
   if (info) info.innerHTML = takeInfo(song.takes[shown]);
@@ -292,7 +295,7 @@ function mediaSession() {
   const s = player.song, t = s.takes[player.take], src = coverOf(s, t);
   navigator.mediaSession.metadata = new MediaMetadata({
     title: s.title, artist: "Song Workshop", album: `${s.genre} · ${takeLabel(t)}`,
-    artwork: src ? [{ src: new URL(src, location.href).href, sizes: "360x360" }] : [],
+    artwork: src ? [{ src: new URL(src, document.baseURI).href, sizes: "360x360" }] : [],
   });
 }
 if ("mediaSession" in navigator) {
@@ -305,20 +308,79 @@ if ("mediaSession" in navigator) {
 
 /* ---------- Router ---------- */
 
-function route() {
-  const h = decodeURIComponent(location.hash.slice(1));
-  if (h.startsWith("/song/")) return { name: "song", slug: h.slice(6) };
-  if (h === "/process") return { name: "process" };
-  if (h && !h.startsWith("/") && songBySlug(h)) return { name: "song", slug: h }; // links from the old player
+/* Two ways to address a page. Opened from disk (file://) the site routes by hash: #/songs/lane-ropes.
+   Served over http it uses real paths, songs/lane-ropes/, which the build writes as static pages with
+   their own preview card. The <base> in every page points at the site root; it is frozen here as an
+   absolute URL so relative assets keep resolving after pushState moves the address. */
+const HASH_ROUTING = location.protocol === "file:";
+const SITE_ROOT = new URL(".", document.baseURI).href;
+/* From disk the base is the page itself: same folder for the assets, and "#/…" links stay on index.html
+   instead of opening the folder. */
+if (document.querySelector("base")) document.querySelector("base").href = HASH_ROUTING ? location.href.split("#")[0] : SITE_ROOT;
+const href = (path) => {
+  const [p, query] = path.split("?");
+  return (HASH_ROUTING ? `#/${p}` : SITE_ROOT + (p ? p + "/" : "")) + (query ? "?" + query : "");
+};
+
+/* The take is part of the address (?take=1b, the label the page shows), so a link can point at the take
+   being heard. Only the content goes in the link: shuffle, repeat and pause are the listener's settings
+   (kept in localStorage), and browsers would not autoplay from a link anyway. The default take carries
+   no parameter, and every take of a song shares the song's canonical page and preview card. */
+const takeSlug = (t) => t.name.replace(/^v/i, "").toLowerCase();
+const songHref = (song, take = 0) => {
+  const base = href(`songs/${song.slug}`);
+  return take > 0 && song.takes[take] ? `${base}?take=${takeSlug(song.takes[take])}` : base;
+};
+function takeFromUrl(song) {
+  const query = HASH_ROUTING ? location.hash.split("?")[1] || "" : location.search.slice(1);
+  const wanted = new URLSearchParams(query).get("take");
+  const i = wanted ? song.takes.findIndex((t) => takeSlug(t) === wanted.toLowerCase()) : -1;
+  return Math.max(0, i);
+}
+
+function parsePath(p) {
+  const [kind, slug] = p.split("?")[0].replace(/^\/+|\/+$/g, "").split("/");
+  if ((kind === "songs" || kind === "song") && slug) return { name: "song", slug };
+  if (kind === "process") return { name: "process" };
+  if (kind && !slug && songBySlug(kind)) return { name: "song", slug: kind }; // links from the old player
   return { name: "home" };
 }
-const go = (hash) => { if (location.hash !== hash) location.hash = hash; else render(); };
+function route() {
+  const hash = decodeURIComponent(location.hash.slice(1));
+  if (HASH_ROUTING || hash.startsWith("/") || songBySlug(hash)) return parsePath(hash);
+  const here = location.href.split(/[?#]/)[0];
+  return parsePath(here.startsWith(SITE_ROOT) ? decodeURIComponent(here.slice(SITE_ROOT.length)) : "");
+}
+const pathOf = (r) => (r.name === "song" ? `songs/${songBySlug(r.slug)?.slug || r.slug}` : r.name === "process" ? "process" : "");
+/* Old links (#/song/2026-11-27-lane-ropes, or a hash on the served site) become the current address. */
+function canonicalize() {
+  const r = route(), song = r.name === "song" && songBySlug(r.slug);
+  replaceAddress(song ? songHref(song, takeFromUrl(song)) : href(pathOf(r)));
+}
+function replaceAddress(target) {
+  if (target === (HASH_ROUTING ? location.hash || "#/" : location.href)) return;
+  // Chrome refuses replaceState on file://; replacing the hash does the same without a reload.
+  // window.history: the bare name is the player's list of songs left behind
+  if (HASH_ROUTING) location.replace(target);
+  else window.history.replaceState(null, "", target);
+}
+function go(path) {
+  if (HASH_ROUTING) location.hash = `/${path}`;
+  else if (location.href !== href(path)) window.history.pushState(null, "", href(path));
+  render(); // synchronous in both modes, so callers can focus what the new page shows
+}
 
 let lastKey = "";
-function render() {
+/* Back and forward return to where the list was; a link always opens the new page at the top. */
+const scrollMemory = new Map();
+function render({ restore = false } = {}) {
+  canonicalize();
   const r = route();
-  const key = r.name + (r.slug || "");
+  const key = r.name + (songBySlug(r.slug)?.slug || r.slug || "");
   if (key === lastKey) return;
+  if (lastKey) scrollMemory.set(lastKey, Math.max(view.scrollTop, window.scrollY));
+  const song = r.name === "song" && songBySlug(r.slug);
+  document.title = song ? `${song.title} · Song Workshop` : r.name === "process" ? "Process · Song Workshop" : "Song Workshop";
   $$("[data-nav]").forEach((a) => a.toggleAttribute("aria-current", a.dataset.nav === (r.name === "song" ? "home" : r.name)));
   document.body.dataset.view = r.name;
   closeMenu();
@@ -326,7 +388,8 @@ function render() {
   else if (r.name === "process") renderProcess();
   else renderHome();
   paintForRoute();
-  view.scrollTop = 0; window.scrollTo(0, 0);
+  const top = (restore && scrollMemory.get(key)) || 0;
+  view.scrollTop = top; window.scrollTo(0, top);
   if (lastKey) view.focus({ preventScroll: true });
   lastKey = key;
   syncSong();
@@ -373,9 +436,14 @@ function renderHome() {
     </div>
     <ol class="grid">${catalog.map((s) => card(s)).join("")}</ol>
     <p class="empty" id="empty" hidden>No songs match. <button class="link" id="clear">Clear filters</button></p>
-    ${archive.length ? `<details class="archive" id="archive">
+    ${studio.length ? `<details class="shelf" id="studio">
+      <summary>${ICON.plus}<span>In the studio</span><small class="num">${studio.length}</small></summary>
+      <p class="shelf-note">Written and generated, waiting for their audio. Lyrics and prompt are already up.</p>
+      <ol class="rows">${studio.map((s) => row(s)).join("")}</ol>
+    </details>` : ""}
+    ${archive.length ? `<details class="shelf" id="archive">
       <summary>${ICON.plus}<span>Archive</span><small class="num">${archive.length}</small></summary>
-      <p class="archive-note">Earlier attempts that didn't make the cut, kept to show the process. Play all skips them.</p>
+      <p class="shelf-note">Earlier attempts that didn't make the cut, kept to show the process. Play all skips them.</p>
       <ol class="grid">${archive.map((s) => card(s)).join("")}</ol>
     </details>` : ""}
   </section>`;
@@ -407,7 +475,7 @@ function applyFilters() {
     (filters.genre === "all" || s.genre === filters.genre) &&
     (!q || norm([s.title, s.subtitle, s.reading, ...s.title_parts, s.genre, s.style, LANG_NAME[s.language]].join(" ")).includes(q)));
   queue = visible.filter((s) => s.takes.length && !s.archived);
-  const shown = visible.filter((s) => !s.archived);
+  const shown = visible.filter((s) => catalog.includes(s));
   if (route().name !== "home") return;
   $$("[data-genre]", view).forEach((b) => b.setAttribute("aria-checked", String(b.dataset.genre === filters.genre)));
   const more = $("#moregenre", view);
@@ -416,25 +484,39 @@ function applyFilters() {
     more.value = inRest ? filters.genre : "";
     more.parentElement.classList.toggle("active", inRest);
   }
-  $$(".grid .card", view).forEach((li) => { li.hidden = !visible.some((s) => s.slug === li.dataset.slug); });
+  $$(".grid .card, .rows li", view).forEach((li) => { li.hidden = !visible.some((s) => s.slug === li.dataset.slug); });
   /* The picks are a way in, not a search result: they step aside while filtering. */
   const picks = $("#picks", view);
   if (picks) picks.hidden = filters.genre !== "all" || q !== "";
-  $("#count", view).textContent = shown.length === catalog.length ? `${catalog.length} songs` : `${shown.length} of ${catalog.length}`;
+  const waiting = visible.filter((s) => studio.includes(s)).length;
+  $("#count", view).textContent = (shown.length === catalog.length ? `${catalog.length} songs` : `${shown.length} of ${catalog.length}`)
+    + (waiting && (q || filters.genre !== "all") ? ` · ${waiting} in the studio` : "");
   $("#empty", view).hidden = visible.length > 0;
-  /* the archive answers a search too, but only shows up when something in it matches */
-  const arch = $("#archive", view);
-  if (arch) {
-    const hits = visible.filter((s) => s.archived).length;
-    arch.hidden = hits === 0;
-    if (q || filters.genre !== "all") arch.open = hits > 0;
-  }
+  /* the folded shelves answer a search too, but only show up when something in them matches */
+  [["#studio", studio], ["#archive", archive]].forEach(([id, songs]) => {
+    const shelf = $(id, view);
+    if (!shelf) return;
+    const hits = visible.filter((s) => songs.includes(s)).length;
+    shelf.hidden = hits === 0;
+    if (q || filters.genre !== "all") shelf.open = hits > 0;
+  });
+}
+
+function row(s) {
+  return `<li data-slug="${esc(s.slug)}" style="--c-ac:${s.colors.accent}">
+    <a href="${esc(songHref(s))}" class="row">
+      <span class="row-dot" aria-hidden="true"></span>
+      <b lang="${titleLang(s)}">${esc(s.title)}</b>
+      <span class="row-sub">${esc(s.subtitle)}</span>
+      <small>${esc(s.genre)} · ${LANG_NAME[s.language] || ""}</small>
+    </a>
+  </li>`;
 }
 
 function card(s) {
   const has = s.takes.length > 0;
   return `<li class="card" data-slug="${esc(s.slug)}" style="--c-ac:${s.colors.accent}">
-    <a href="#/song/${esc(s.slug)}" class="card-link" data-card="${esc(s.slug)}">
+    <a href="${esc(songHref(s, s.pick))}" class="card-link" data-card="${esc(s.slug)}">
       <span class="card-art">
         ${cover(s, s.takes[s.pick])}
         ${has ? `<button class="quick" data-quickplay="${esc(s.slug)}" aria-label="Play ${esc(s.title)}">${ICON.play}<span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button>`
@@ -663,8 +745,8 @@ function takeInfo(t) {
 }
 
 function renderSong(song) {
-  if (!song) { view.innerHTML = `<section class="missing"><h1>Song not found</h1><a class="btn" href="#/">Back to songs</a></section>`; return; }
-  pageTake = player.song === song ? player.take : 0;
+  if (!song) { view.innerHTML = `<section class="missing"><h1>Song not found</h1><a class="btn" href="${href("")}">Back to songs</a></section>`; return; }
+  pageTake = player.song === song ? player.take : takeFromUrl(song);
   const { scripts, translations, script, translation, romajiAvailable, romaji, roman } = lyricOptions(song);
   const has = song.takes.length > 0;
   const options = song.options.filter((o) => OPTION_NAME[o.label.toLowerCase()]);
@@ -674,13 +756,13 @@ function renderSong(song) {
   <article class="song${focus ? " focus" : ""}" data-slug="${esc(song.slug)}">
     <div class="ambient ${coverOf(song) ? "" : "flat"}" aria-hidden="true" style="${coverOf(song) ? `background-image:url('${esc(coverOf(song, song.takes[pageTake]))}')` : `--c-ac:${song.colors.accent}`}"></div>
     <div class="song-side">
-      <a class="back" href="#/">${ICON.back}<span>Songs</span></a>
+      <a class="back" href="${href("")}">${ICON.back}<span>Songs</span></a>
       <div class="song-art">${cover(song, song.takes[pageTake], "big")}</div>
       <header class="song-titles">
         <h1 lang="${titleLang(song)}">${esc(song.title)}</h1>
         ${song.reading ? `<p class="reading" lang="${esc(song.language)}-Latn">${esc(song.reading)}</p>` : ""}
         <p class="subtitle">${esc(song.subtitle)}</p>
-        <p class="meta">${esc(song.genre)} · ${LANG_NAME[song.language]} · ${longDate(song.date)}${song.archived ? " · From the archive" : ""}</p>
+        <p class="meta">${esc(song.genre)} · ${LANG_NAME[song.language]} · ${longDate(song.date)}${song.archived ? " · From the archive" : song.takes.length ? "" : " · In the studio"}</p>
       </header>
 
       ${has ? `
@@ -704,7 +786,7 @@ function renderSong(song) {
 
       ${song.references.length ? `
       <section class="block">
-        <h2>${song.mode === "conversation" ? "Starting point" : "References"}</h2>
+        <h2>${song.mode === "conversation" || song.mode === "track-first" ? "Starting point" : "References"}</h2>
         <ul class="refs">${song.references.map((r) => `<li>${r.url
           ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)}${ICON.out}</a>`
           : `<span>${esc(r.name)}</span>`}</li>`).join("")}</ul>
@@ -975,15 +1057,15 @@ function toast(msg) {
 
 function showLyrics() {
   if (!player.song) return;
-  const target = `#/song/${player.song.slug}`;
+  const target = `songs/${player.song.slug}`;
   const focus = () => {
     const l = $("#lyrics", view);
     if (!l) return;
     if (matchMedia("(max-width: 820px)").matches) $(".lyrics", view).scrollIntoView({ behavior: "smooth" });
     l.focus({ preventScroll: true });
   };
-  if (location.hash === target) focus();
-  else { window.addEventListener("hashchange", () => requestAnimationFrame(focus), { once: true }); go(target); }
+  if (pathOf(route()) !== target) go(target);
+  requestAnimationFrame(focus);
 }
 
 $("#play").onclick = toggle;
@@ -992,7 +1074,7 @@ $("#next").innerHTML = ICON.next; $("#next").onclick = () => step(1);
 $("#shuffle").onclick = toggleShuffle;
 $("#repeat").onclick = cycleRepeat;
 $("#lyricsbtn").innerHTML = ICON.mic; $("#lyricsbtn").onclick = showLyrics;
-$("#now").onclick = () => player.song && go(`#/song/${player.song.slug}`);
+$("#now").onclick = () => player.song && go(`songs/${player.song.slug}`);
 $("#seek").addEventListener("input", (e) => { seeking = true; if (audio.duration) audio.currentTime = (e.target.value / 1000) * audio.duration; renderBar(); });
 $("#seek").addEventListener("change", () => { seeking = false; });
 
@@ -1030,7 +1112,7 @@ document.addEventListener("keydown", (e) => {
   else if (k === "/") {
     e.preventDefault();
     if (route().name === "home") $("#search", view).focus();
-    else { window.addEventListener("hashchange", () => requestAnimationFrame(() => $("#search", view)?.focus()), { once: true }); go("#/"); }
+    else { go(""); requestAnimationFrame(() => $("#search", view)?.focus()); }
   }
   else if (k === "m") $("#mute").click();
   else if (k === "t") { pageTake = (player.take + 1) % (player.song?.takes.length || 1); selectTake(); }
@@ -1045,7 +1127,25 @@ document.addEventListener("keydown", (e) => {
   }
 });
 
-window.addEventListener("hashchange", render);
+/* In-site links move without reloading, so the music keeps playing. */
+document.addEventListener("click", (e) => {
+  const a = e.target.closest("a[href]");
+  if (!a || e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+  if (a.target || a.hasAttribute("download")) return;
+  const raw = a.getAttribute("href");
+  if (raw.startsWith("#") && !raw.startsWith("#/")) { // in-page anchor such as "Skip to content", not a route
+    e.preventDefault();
+    document.getElementById(raw.slice(1))?.focus();
+    return;
+  }
+  if (HASH_ROUTING || !a.href.startsWith(SITE_ROOT) || /\.\w+$/.test(a.pathname)) return;
+  e.preventDefault();
+  go(pathOf(parsePath(decodeURIComponent(a.href.split(/[?#]/)[0].slice(SITE_ROOT.length)))) + a.search);
+});
+$$("[data-route]").forEach((a) => { a.href = href(a.dataset.route); });
+if ("scrollRestoration" in window.history) window.history.scrollRestoration = "manual"; // the list lives in .view, not the window
+window.addEventListener("hashchange", () => render({ restore: true }));
+window.addEventListener("popstate", () => render({ restore: true }));
 paint(null);
 renderNow(); renderWave(); renderBar(); renderVolume(); renderModes();
 if (!SONGS.length) view.innerHTML = `<section class="missing"><h1>No songs yet</h1><p>Run <code>uv run herramientas/build_web.py</code> to build the data.</p></section>`;
